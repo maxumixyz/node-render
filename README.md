@@ -1,22 +1,33 @@
 # Node Render
 
-**Render one Cycles image on multiple computers, or share an animation frame by frame.**
+**Reduce idle time across your Blender render farm with automatic load balancing.**
+
+Select up to 32 computers from your Flamenco farm. Node Render measures how fast each one renders your Cycles scene and gives faster machines more work. That helps computers with different GPUs finish closer together and spend less time waiting.
 
 [Download 0.4.4 · Public Beta](https://github.com/maxumixyz/node-render/releases/download/v0.4.4/node_render-0.4.4.zip) · [Installation](docs/INSTALLATION.md) · [简体中文](README.zh-CN.md) · [Contribute](CONTRIBUTING.md)
 
-I built Node Render to put my desktop to work while my laptop was rendering. The two machines have different GPUs and finish samples at different speeds. Node Render measures that difference and gives each machine a share of the work.
+## Why the split matters
 
-The add-on runs on an **existing [Flamenco](https://flamenco.blender.org/) farm**. You need the official Flamenco add-on, a Manager, a Worker on each machine, and storage they can all access.
+In one Barbershop test, **automatic allocation cut job time by 30.6% compared with an equal split**. The same two computers rendered the same 800-sample frame. Giving the faster laptop 194 extra samples narrowed the gap in sampling times from 107.13 seconds to 8.67 seconds.
+
+| Allocation | Laptop | Desktop | Total job time |
+| --- | ---: | ---: | ---: |
+| Equal split | 400 samples · 65.41 s | 400 samples · 172.54 s | 212.99 s |
+| Automatic with saved timings | 594 samples · 90.23 s | 206 samples · 98.90 s | **147.77 s** |
+
+The machines sampled in parallel. Total time includes transfer and merging. The laptop alone took 138.22 s on this scene. [Compare the single-machine runs](#when-does-a-second-computer-help).
 
 ## How it works
 
-- **Stills.** Each computer renders a different range of samples across the entire image. For one 800-sample frame, the laptop rendered 594 samples and the desktop rendered 206. Node Render checks coverage and merges both contributions into one image.
-- **Scheduling.** Completed calibration samples count toward the final image. The scheduler reuses compatible timing history and checks the current device configuration before assigning work.
-- **Animation.** Each Worker takes the next available frame when it finishes. Enable **Share Each Frame** to split samples within a compatible frame. Output is an image sequence.
+- **Automatic scheduling.** Node Render checks each computer's current device settings and reuses compatible timings from earlier jobs. When a machine needs a speed test, its calibration samples contribute to the image.
+- **Stills.** Each participating computer renders a distinct range of samples across the entire image. The scheduler aims for a common finish time. Node Render checks that the ranges cover the full sample budget before merging.
+- **Animation.** Workers claim the next frame as soon as they finish, so faster machines naturally render more frames. Enable **Share Each Frame** to split samples within a compatible frame. Output is an image sequence.
 
 Each computer must fit the full scene in memory. Settings such as adaptive sampling and Cryptomatte can require native whole-frame rendering. The panel explains why. [See the compatibility table](docs/COMPATIBILITY.md).
 
 ## First render
+
+Node Render runs on an **existing [Flamenco](https://flamenco.blender.org/) farm**. You need the official Flamenco add-on, a Manager, a Worker on each machine, and storage they can all access.
 
 1. Confirm a standard Flamenco job works. Use matching Blender builds on the Workers and enable **Allow Online Access** on the submitting computer.
 2. In Blender, choose **Install from Disk**, select `node_render-0.4.4.zip` and enable Node Render.
@@ -25,7 +36,7 @@ Each computer must fit the full scene in memory. Settings such as adaptive sampl
 
 ## When does a second computer help?
 
-These Windows 11 runs used Blender 4.4.3, Flamenco 3.9.3, an RTX 3070 Ti Laptop GPU (OptiX) and an Intel Arc A750 (oneAPI). Times run from the first active task to job completion, including the final merge. Each cell represents one run.
+We tested two physical computers on Windows 11 with Blender 4.4.3 and Flamenco 3.9.3, using an RTX 3070 Ti Laptop GPU (OptiX) and an Intel Arc A750 (oneAPI). Each time below covers one run from the first active task to job completion. [Automated tests](tests/test_compiler.js) check job creation for up to 32 computers. Larger physical farms still need field testing.
 
 | Scene | Laptop only | Two computers | Time saved |
 | --- | ---: | ---: | ---: |
