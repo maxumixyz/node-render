@@ -1,0 +1,74 @@
+{
+  "runtime_version": "0.4.3",
+  "blender_version": "4.4.3",
+  "blender_build_hash": "802179c51ccc",
+  "device": "CPU",
+  "platform": "linux",
+  "cases": [
+    {
+      "name": "silent_truncated_save_retries_without_rerender",
+      "status": "passed",
+      "renders": 1,
+      "sha256": "2b543384572c3ed950f6a66ade03b9b5846b11bae5320e881e5902f8c3fd9337",
+      "checkpoint_valid": true,
+      "save_attempts": 2,
+      "transfer_attempts": 1,
+      "reused_local_result": false
+    },
+    {
+      "name": "permanent_invalid_save_never_checkpoints",
+      "status": "passed",
+      "renders": 1,
+      "save_attempts": 2,
+      "checkpoint_written": false,
+      "invalid_result_published": false,
+      "rejected_with": "Local render output could not be saved and validated after 2 attempts: /workspace/scratch/44ac9c681f80/validation/local-io-043-package/local-cache/1f/1faad5fab235e42eb13f0658da5a5fd26b27667ed66e72f9ccef25f26601825e/samples.exr. Truncated EXR attribute; Truncated EXR attribute"
+    },
+    {
+      "name": "partial_shared_copy_retries_without_rerender",
+      "status": "passed",
+      "renders": 1,
+      "sha256": "c93608717bce0e17e805b71365f6b4c6f71c3b6b10514cbc32678dfbc86f1081",
+      "checkpoint_valid": true,
+      "save_attempts": 1,
+      "transfer_attempts": 2,
+      "reused_local_result": false
+    },
+    {
+      "name": "exhausted_transfer_reuses_validated_local_result",
+      "status": "passed",
+      "renders_across_two_attempts": 1,
+      "retained_sha256": "88d2faa7f2f179d1446102f44d2f42380217fa37ee517c23fc77dad15d983633",
+      "sha256": "88d2faa7f2f179d1446102f44d2f42380217fa37ee517c23fc77dad15d983633",
+      "checkpoint_valid": true,
+      "save_attempts": 1,
+      "transfer_attempts": 1,
+      "reused_local_result": true
+    },
+    {
+      "name": "worker_profile_configuration_cache_isolation",
+      "status": "passed",
+      "distinct_scopes": 4,
+      "renders": 4,
+      "same_scope_retry_rendered": false,
+      "sha256": "a078dc327aa5d2a901af64db4879330e52c5fffb2929f0d3175b54763d2d7523"
+    },
+    {
+      "name": "native_frame_transfer_retry_avoids_rerender",
+      "status": "passed",
+      "renders_across_two_attempts": 1,
+      "files": 1,
+      "reused_local_result": true,
+      "sha256": "99ca060d26d2f0b940e5b9b30c4fd31e8eabb32bd082d4d616db3752ac5a8c0b"
+    },
+    {
+      "name": "merge_publication_retry_reuses_final_image",
+      "status": "passed",
+      "merges_across_two_attempts": 1,
+      "composites_across_two_attempts": 1,
+      "published_sha256": "e7ad3b1973202447495205ef8c9fc0d26475ea6ac50eb5ae7d28674394b21ae3",
+      "completion_written_after_publication": true
+    }
+  ],
+  "scope": "Real Blender rendering with deterministic filesystem fault injection; no physical SMB or Windows test"
+}

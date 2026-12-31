@@ -1,0 +1,105 @@
+{
+  "blender": "4.4.3",
+  "samples": 800,
+  "size": [
+    2048,
+    858
+  ],
+  "sha256": "642f3c99d04c9ef65db216d7a57fd35d49b25a5d257a3201dd75f70f4d28b475",
+  "image": {
+    "dimensions": [
+      2048,
+      858
+    ],
+    "bytes": 3679841,
+    "validation": "native-decoder-and-png-crc"
+  },
+  "method": {
+    "method": "native-weighted",
+    "output_scope": "beauty",
+    "corrected_passes": [],
+    "removed_auxiliary_channels": [],
+    "ignored_output_channels": [
+      "RenderLayer.AO.B",
+      "RenderLayer.AO.G",
+      "RenderLayer.AO.R",
+      "RenderLayer.Depth.Z",
+      "RenderLayer.DiffCol.B",
+      "RenderLayer.DiffCol.G",
+      "RenderLayer.DiffCol.R",
+      "RenderLayer.DiffDir.B",
+      "RenderLayer.DiffDir.G",
+      "RenderLayer.DiffDir.R",
+      "RenderLayer.DiffInd.B",
+      "RenderLayer.DiffInd.G",
+      "RenderLayer.DiffInd.R",
+      "RenderLayer.Emit.B",
+      "RenderLayer.Emit.G",
+      "RenderLayer.Emit.R",
+      "RenderLayer.Env.B",
+      "RenderLayer.Env.G",
+      "RenderLayer.Env.R",
+      "RenderLayer.GlossCol.B",
+      "RenderLayer.GlossCol.G",
+      "RenderLayer.GlossCol.R",
+      "RenderLayer.GlossDir.B",
+      "RenderLayer.GlossDir.G",
+      "RenderLayer.GlossDir.R",
+      "RenderLayer.GlossInd.B",
+      "RenderLayer.GlossInd.G",
+      "RenderLayer.GlossInd.R",
+      "RenderLayer.Normal.X",
+      "RenderLayer.Normal.Y",
+      "RenderLayer.Normal.Z",
+      "RenderLayer.TransCol.B",
+      "RenderLayer.TransCol.G",
+      "RenderLayer.TransCol.R",
+      "RenderLayer.TransDir.B",
+      "RenderLayer.TransDir.G",
+      "RenderLayer.TransDir.R",
+      "RenderLayer.TransInd.B",
+      "RenderLayer.TransInd.G",
+      "RenderLayer.TransInd.R"
+    ],
+    "validated_output_channels": [
+      "RenderLayer.Combined.A",
+      "RenderLayer.Combined.B",
+      "RenderLayer.Combined.G",
+      "RenderLayer.Combined.R"
+    ]
+  },
+  "intervals": [
+    [
+      0,
+      50
+    ],
+    [
+      50,
+      50
+    ],
+    [
+      100,
+      469
+    ],
+    [
+      569,
+      231
+    ]
+  ],
+  "nonfinite_by_input_channel": {
+    "2/RenderLayer.DiffDir.B": 7,
+    "2/RenderLayer.DiffDir.G": 7,
+    "2/RenderLayer.DiffDir.R": 7,
+    "2/RenderLayer.DiffInd.B": 7,
+    "2/RenderLayer.DiffInd.G": 7,
+    "2/RenderLayer.DiffInd.R": 7,
+    "2/RenderLayer.GlossDir.B": 7,
+    "2/RenderLayer.GlossDir.G": 7,
+    "2/RenderLayer.GlossDir.R": 7,
+    "2/RenderLayer.GlossInd.B": 7,
+    "2/RenderLayer.GlossInd.G": 7,
+    "2/RenderLayer.GlossInd.R": 7
+  },
+  "weighted_max_abs": 2.4843215911118932e-06,
+  "weighted_rms": 7.0587008328798605e-09
+}

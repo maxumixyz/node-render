@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "version": "0.4.0",
+  "release_status": "beta",
+  "validation_date": "2026-12-05",
+  "date_timezone": "America/Vancouver",
+  "status": "passed",
+  "python_tests": 105,
+  "compiler_test_groups": 15,
+  "blender_version": "4.4.3",
+  "blender_build": "802179c51ccc",
+  "actual_worker_pipeline_cases": 33,
+  "independent_light_pass_cases": 9,
+  "manager_version_tested": "3.9.2",
+  "real_animation_frames": 8,
+  "real_animation_worker_frame_counts": [
+    4,
+    4
+  ],
+  "physical_test_hosts": 1,
+  "logical_workers": 2,
+  "operating_system_tested": "Linux x86_64",
+  "render_backend_tested": "CPU",
+  "installation_package_sha256": "8426c18caa663c69a4b1280fc7824d6488469aa142bb2a98e7fa6264880fdbe7",
+  "installed_code_matches_workspace": true,
+  "release_source_sha256": {
+    "addon/node_render/__init__.py": "b9996a44184936f709e963b177740b741ab142b67e24c699b5c86f48bc2ef166",
+    "addon/node_render/blender_manifest.toml": "e536ae6009fd0d190e125733c4c2a6ce51b0b2f635edeb38f0d210748f4afebe",
+    "addon/node_render/compat.py": "7cc1ecc8de6d0c4bd3a6076ad75e15ce62a78e212dd3973d64b97d5b58c78334",
+    "addon/node_render/core/learning.py": "5cb7bb603a621aec8f4367a15c9fe662d90bc0d587581a2da9da3d8796d5e8cc",
+    "addon/node_render/flamenco.py": "af329f7440a66453594543cdca170237f50f41f3f609bd53f3cd27684f79b5d2",
+    "addon/node_render/resources/node_render.js": "6940e562946bf0c59fe4c631ca9bdddd33694b5970f482a0e7a12ec6fdd0f8d8",
+    "addon/node_render/runtime/compat.py": "7cc1ecc8de6d0c4bd3a6076ad75e15ce62a78e212dd3973d64b97d5b58c78334",
+    "addon/node_render/runtime/core/learning.py": "5cb7bb603a621aec8f4367a15c9fe662d90bc0d587581a2da9da3d8796d5e8cc",
+    "addon/node_render/runtime/exr.py": "f0d5e85a9fb11a2bb36fda048452be62d31d78e3a388e19e8b680e65969a0653",
+    "addon/node_render/runtime/exr_zip.py": "85f7151f13d01986318c9a48e0d39b45dbbbaab0ca2b566b062c55c9dc4982fc",
+    "addon/node_render/runtime/postprocess.py": "aebc0ae4cddc08f05430d310089a55653e91368815b105e84d901cf21117a828",
+    "addon/node_render/runtime/reporting.py": "b78bd162a651cc6b7b3a1593fefddb8aff69784d588c535be3ade4aa8e0a0b1b",
+    "addon/node_render/runtime/sequence.py": "45149feafc444a065ee8da64e65ee7d7b2aea29394c170dcc0aba65ec190c01d",
+    "addon/node_render/runtime/state.py": "604f6441caddf17111f33a56aeb05024e344d5443b06f276eb65edae34c970fb",
+    "addon/node_render/runtime/worker.py": "8609a7e218aee90c9cd7c710f1e4751ae35cc876f28f0b82efe8c7f375f6c58a",
+    "addon/node_render/ui.py": "787f849208fb9036a6f3461c157a15695a1ba168b0ddd89b8797a186477346a7",
+    "scripts/node_render.js": "6940e562946bf0c59fe4c631ca9bdddd33694b5970f482a0e7a12ec6fdd0f8d8",
+    "tools/build_release.py": "fbeaf46803c58cb8f7f07aab7598c6c994e906846a279d0c130a718055cc7b43"
+  },
+  "evidence": [
+    "integration/validated_results.json",
+    "integration/light_pass_results.json",
+    "integration/timing_results.json",
+    "integration/feature_results.json",
+    "integration/installation_results.json",
+    "integration/flamenco_results.json"
+  ],
+  "provenance_note": "Scene, still/cache, animation and installed-package evidence retain their actual phase hashes. The final source snapshot and portable test gate do not imply every earlier scenario was rerun after metadata-only/reporting changes. See each phase delta.",
+  "unverified": [
+    "Windows/macOS execution",
+    "Physical multi-host speedup and network filesystems",
+    "GPU backend equivalence and timing",
+    "Flamenco 3.9.3 runtime",
+    "Arbitrary production scenes and external cache pipelines"
+  ]
+}

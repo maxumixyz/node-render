@@ -1,0 +1,28 @@
+name: Bug report
+description: Report a reproducible rendering or setup problem
+body:
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Blender and Flamenco versions, operating systems, Cycles backends, number of physical computers
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps and expected result
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Actual result and error
+      description: Include the relevant task error and cooperative/fallback mode; remove private paths or credentials
+    validations:
+      required: true
+  - type: textarea
+    id: fixture
+    attributes:
+      label: Small reproduction
+      description: Provide a minimal scene or describe how to create one without private production assets

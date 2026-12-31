@@ -1,0 +1,20 @@
+{
+  "failed_attempt_reassigned": true,
+  "committed_task_idempotent": true,
+  "merge_idempotent": true,
+  "damaged_published_output_rebuilt": true,
+  "png_max_code_difference": 0.0,
+  "png_rms_code_difference": 0.0,
+  "corrupted_input_rejected_before_publish": true,
+  "pilot_checkpoint": {
+    "bytes_reused": true,
+    "producer_attribution_preserved": true,
+    "reassigned_production_only": true,
+    "sample_coverage": 128,
+    "png_max_code_difference": 1.0,
+    "png_rms_code_difference": 0.00318943976924893,
+    "linear_max_abs_difference": 1.9073486328125e-06,
+    "combined_max_abs_difference": 1.9073486328125e-06,
+    "linear_channels": 4
+  }
+}

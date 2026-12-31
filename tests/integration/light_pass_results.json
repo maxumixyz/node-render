@@ -1,0 +1,363 @@
+{
+  "version": "0.4.0",
+  "blender": "4.4.3",
+  "total_samples": 32,
+  "intervals": [
+    {
+      "offset": 0,
+      "length": 7
+    },
+    {
+      "offset": 7,
+      "length": 25
+    }
+  ],
+  "same_global_sample_sequence": true,
+  "linear_atol": 5e-06,
+  "linear_rtol": 5e-06,
+  "normalized_light_rtol": 2e-05,
+  "cases": [
+    {
+      "case": "diffuse",
+      "channels": 42,
+      "zip_roundtrip_exact": true,
+      "all_channels_equivalent": true,
+      "passes": [
+        {
+          "pass": "DiffDir",
+          "naive_max_abs": 0.2777399346232414,
+          "corrected_max_abs": 1.430511474609375e-06
+        },
+        {
+          "pass": "DiffInd",
+          "naive_max_abs": 0.09098541457206011,
+          "corrected_max_abs": 2.384185791015625e-07
+        },
+        {
+          "pass": "GlossDir",
+          "naive_max_abs": 0.2788438927382231,
+          "corrected_max_abs": 5.7220458984375e-06
+        },
+        {
+          "pass": "GlossInd",
+          "naive_max_abs": 0.039480602921685204,
+          "corrected_max_abs": 4.172325134277344e-07
+        },
+        {
+          "pass": "TransDir",
+          "naive_max_abs": 0.0,
+          "corrected_max_abs": 0.0
+        },
+        {
+          "pass": "TransInd",
+          "naive_max_abs": 0.0,
+          "corrected_max_abs": 0.0
+        }
+      ]
+    },
+    {
+      "case": "glass",
+      "channels": 42,
+      "zip_roundtrip_exact": true,
+      "all_channels_equivalent": true,
+      "passes": [
+        {
+          "pass": "DiffDir",
+          "naive_max_abs": 0.5314729176461697,
+          "corrected_max_abs": 9.5367431640625e-07
+        },
+        {
+          "pass": "DiffInd",
+          "naive_max_abs": 0.843036312609911,
+          "corrected_max_abs": 2.384185791015625e-07
+        },
+        {
+          "pass": "GlossDir",
+          "naive_max_abs": 0.2788438927382231,
+          "corrected_max_abs": 7.62939453125e-06
+        },
+        {
+          "pass": "GlossInd",
+          "naive_max_abs": 0.055663765320787206,
+          "corrected_max_abs": 7.152557373046875e-07
+        },
+        {
+          "pass": "TransDir",
+          "naive_max_abs": 2.3910277455740925e-06,
+          "corrected_max_abs": 2.653888145687233e-06
+        },
+        {
+          "pass": "TransInd",
+          "naive_max_abs": 1.4548931270837784,
+          "corrected_max_abs": 4.76837158203125e-07
+        }
+      ]
+    },
+    {
+      "case": "metallic",
+      "channels": 42,
+      "zip_roundtrip_exact": true,
+      "all_channels_equivalent": true,
+      "passes": [
+        {
+          "pass": "DiffDir",
+          "naive_max_abs": 0.7464568465948105,
+          "corrected_max_abs": 1.6689300537109375e-06
+        },
+        {
+          "pass": "DiffInd",
+          "naive_max_abs": 0.1807121424935758,
+          "corrected_max_abs": 2.980232238769531e-07
+        },
+        {
+          "pass": "GlossDir",
+          "naive_max_abs": 0.2788438927382231,
+          "corrected_max_abs": 9.5367431640625e-06
+        },
+        {
+          "pass": "GlossInd",
+          "naive_max_abs": 0.03621792662306689,
+          "corrected_max_abs": 9.5367431640625e-07
+        },
+        {
+          "pass": "TransDir",
+          "naive_max_abs": 0.0,
+          "corrected_max_abs": 0.0
+        },
+        {
+          "pass": "TransInd",
+          "naive_max_abs": 0.0,
+          "corrected_max_abs": 0.0
+        }
+      ]
+    },
+    {
+      "case": "volume",
+      "channels": 48,
+      "zip_roundtrip_exact": true,
+      "all_channels_equivalent": true,
+      "passes": [
+        {
+          "pass": "DiffDir",
+          "naive_max_abs": 0.24854179937392473,
+          "corrected_max_abs": 1.430511474609375e-06
+        },
+        {
+          "pass": "DiffInd",
+          "naive_max_abs": 0.10255858674645424,
+          "corrected_max_abs": 2.384185791015625e-07
+        },
+        {
+          "pass": "GlossDir",
+          "naive_max_abs": 0.629236489534378,
+          "corrected_max_abs": 3.814697265625e-06
+        },
+        {
+          "pass": "GlossInd",
+          "naive_max_abs": 0.08201671624556184,
+          "corrected_max_abs": 4.76837158203125e-07
+        },
+        {
+          "pass": "TransDir",
+          "naive_max_abs": 0.0,
+          "corrected_max_abs": 0.0
+        },
+        {
+          "pass": "TransInd",
+          "naive_max_abs": 0.0,
+          "corrected_max_abs": 0.0
+        }
+      ]
+    },
+    {
+      "case": "transparent",
+      "channels": 42,
+      "zip_roundtrip_exact": true,
+      "all_channels_equivalent": true,
+      "passes": [
+        {
+          "pass": "DiffDir",
+          "naive_max_abs": 0.2777399346232414,
+          "corrected_max_abs": 1.430511474609375e-06
+        },
+        {
+          "pass": "DiffInd",
+          "naive_max_abs": 0.09098542015999556,
+          "corrected_max_abs": 2.384185791015625e-07
+        },
+        {
+          "pass": "GlossDir",
+          "naive_max_abs": 0.2788438927382231,
+          "corrected_max_abs": 4.76837158203125e-06
+        },
+        {
+          "pass": "GlossInd",
+          "naive_max_abs": 0.039480602921685204,
+          "corrected_max_abs": 4.76837158203125e-07
+        },
+        {
+          "pass": "TransDir",
+          "naive_max_abs": 0.0,
+          "corrected_max_abs": 0.0
+        },
+        {
+          "pass": "TransInd",
+          "naive_max_abs": 0.0,
+          "corrected_max_abs": 0.0
+        }
+      ]
+    },
+    {
+      "case": "dof",
+      "channels": 42,
+      "zip_roundtrip_exact": true,
+      "all_channels_equivalent": true,
+      "passes": [
+        {
+          "pass": "DiffDir",
+          "naive_max_abs": 0.27751703187823296,
+          "corrected_max_abs": 1.9073486328125e-06
+        },
+        {
+          "pass": "DiffInd",
+          "naive_max_abs": 0.09094713907688856,
+          "corrected_max_abs": 2.980232238769531e-07
+        },
+        {
+          "pass": "GlossDir",
+          "naive_max_abs": 0.2500695874914527,
+          "corrected_max_abs": 5.7220458984375e-06
+        },
+        {
+          "pass": "GlossInd",
+          "naive_max_abs": 0.044552932668011636,
+          "corrected_max_abs": 4.76837158203125e-07
+        },
+        {
+          "pass": "TransDir",
+          "naive_max_abs": 0.0,
+          "corrected_max_abs": 0.0
+        },
+        {
+          "pass": "TransInd",
+          "naive_max_abs": 0.0,
+          "corrected_max_abs": 0.0
+        }
+      ]
+    },
+    {
+      "case": "motion_blur",
+      "channels": 42,
+      "zip_roundtrip_exact": true,
+      "all_channels_equivalent": true,
+      "passes": [
+        {
+          "pass": "DiffDir",
+          "naive_max_abs": 0.24854179937392473,
+          "corrected_max_abs": 1.6689300537109375e-06
+        },
+        {
+          "pass": "DiffInd",
+          "naive_max_abs": 0.061772664077579975,
+          "corrected_max_abs": 1.7881393432617188e-07
+        },
+        {
+          "pass": "GlossDir",
+          "naive_max_abs": 0.2788438927382231,
+          "corrected_max_abs": 3.814697265625e-06
+        },
+        {
+          "pass": "GlossInd",
+          "naive_max_abs": 0.06258606165647507,
+          "corrected_max_abs": 4.76837158203125e-07
+        },
+        {
+          "pass": "TransDir",
+          "naive_max_abs": 0.0,
+          "corrected_max_abs": 0.0
+        },
+        {
+          "pass": "TransInd",
+          "naive_max_abs": 0.0,
+          "corrected_max_abs": 0.0
+        }
+      ]
+    },
+    {
+      "case": "zero_channels",
+      "channels": 42,
+      "zip_roundtrip_exact": true,
+      "all_channels_equivalent": true,
+      "passes": [
+        {
+          "pass": "DiffDir",
+          "naive_max_abs": 0.10590665347808681,
+          "corrected_max_abs": 1.430511474609375e-06
+        },
+        {
+          "pass": "DiffInd",
+          "naive_max_abs": 0.0077750952914357185,
+          "corrected_max_abs": 2.384185791015625e-07
+        },
+        {
+          "pass": "GlossDir",
+          "naive_max_abs": 0.20226179622113705,
+          "corrected_max_abs": 5.7220458984375e-06
+        },
+        {
+          "pass": "GlossInd",
+          "naive_max_abs": 0.01840575662208721,
+          "corrected_max_abs": 3.5762786865234375e-07
+        },
+        {
+          "pass": "TransDir",
+          "naive_max_abs": 0.0,
+          "corrected_max_abs": 0.0
+        },
+        {
+          "pass": "TransInd",
+          "naive_max_abs": 0.0,
+          "corrected_max_abs": 0.0
+        }
+      ]
+    },
+    {
+      "case": "black",
+      "channels": 42,
+      "zip_roundtrip_exact": true,
+      "all_channels_equivalent": true,
+      "passes": [
+        {
+          "pass": "DiffDir",
+          "naive_max_abs": 0.0,
+          "corrected_max_abs": 0.0
+        },
+        {
+          "pass": "DiffInd",
+          "naive_max_abs": 0.0,
+          "corrected_max_abs": 0.0
+        },
+        {
+          "pass": "GlossDir",
+          "naive_max_abs": 0.17146916361525655,
+          "corrected_max_abs": 5.7220458984375e-06
+        },
+        {
+          "pass": "GlossInd",
+          "naive_max_abs": 0.0016658020904287696,
+          "corrected_max_abs": 1.1920928955078125e-07
+        },
+        {
+          "pass": "TransDir",
+          "naive_max_abs": 0.0,
+          "corrected_max_abs": 0.0
+        },
+        {
+          "pass": "TransInd",
+          "naive_max_abs": 0.0,
+          "corrected_max_abs": 0.0
+        }
+      ]
+    }
+  ]
+}

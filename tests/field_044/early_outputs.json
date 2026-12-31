@@ -1,0 +1,88 @@
+[
+  {
+    "name": "0-0-640-360(1).exr",
+    "dimensions": [
+      656,
+      376
+    ],
+    "channels": 8
+  },
+  {
+    "name": "0-0-640-360.exr",
+    "dimensions": [
+      656,
+      376
+    ],
+    "channels": 8
+  },
+  {
+    "name": "0-360-640-720(1).exr",
+    "dimensions": [
+      656,
+      376
+    ],
+    "channels": 8
+  },
+  {
+    "name": "0-360-640-720.exr",
+    "dimensions": [
+      656,
+      376
+    ],
+    "channels": 8
+  },
+  {
+    "name": "640-0-1280-360(1).exr",
+    "dimensions": [
+      656,
+      376
+    ],
+    "channels": 8
+  },
+  {
+    "name": "640-0-1280-360.exr",
+    "dimensions": [
+      656,
+      376
+    ],
+    "channels": 8
+  },
+  {
+    "name": "640-360-1280-720(1).exr",
+    "dimensions": [
+      656,
+      376
+    ],
+    "channels": 8
+  },
+  {
+    "name": "640-360-1280-720.exr",
+    "dimensions": [
+      656,
+      376
+    ],
+    "channels": 8
+  },
+  {
+    "name": "Barcelona-restored.exr",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "channels": 8
+  },
+  {
+    "name": "Barcelona-restored.png",
+    "dimensions": [
+      1280,
+      720
+    ]
+  },
+  {
+    "name": "merged.webp",
+    "dimensions": [
+      1280,
+      720
+    ]
+  }
+]

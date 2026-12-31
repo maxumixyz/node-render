@@ -1,0 +1,207 @@
+{
+  "Adaptive_Sample_Render_V1": {
+    "members": 2,
+    "python": 0,
+    "js": 1,
+    "test_records": 0
+  },
+  "node_render-0.3.0": {
+    "members": 19,
+    "python": 12,
+    "js": 1,
+    "test_records": 0,
+    "changed_code": [
+      "__init__.py",
+      "blender_manifest.toml",
+      "compat.py",
+      "core/learning.py",
+      "flamenco.py",
+      "resources/node_render.js",
+      "runtime/compat.py",
+      "runtime/core/learning.py",
+      "runtime/exr.py",
+      "runtime/postprocess.py",
+      "runtime/sequence.py",
+      "runtime/state.py",
+      "runtime/worker.py",
+      "ui.py"
+    ],
+    "removed_code": [],
+    "installer_matches_release": true,
+    "source_code_differences": []
+  },
+  "node_render-0.3.1": {
+    "members": 19,
+    "python": 12,
+    "js": 1,
+    "test_records": 0,
+    "changed_code": [
+      "__init__.py",
+      "blender_manifest.toml",
+      "flamenco.py",
+      "resources/node_render.js",
+      "runtime/sequence.py",
+      "runtime/worker.py",
+      "ui.py"
+    ],
+    "removed_code": []
+  },
+  "node_render-0.4.0": {
+    "members": 21,
+    "python": 14,
+    "js": 1,
+    "test_records": 0,
+    "changed_code": [
+      "__init__.py",
+      "blender_manifest.toml",
+      "compat.py",
+      "core/learning.py",
+      "flamenco.py",
+      "resources/node_render.js",
+      "runtime/compat.py",
+      "runtime/core/learning.py",
+      "runtime/exr.py",
+      "runtime/exr_zip.py",
+      "runtime/postprocess.py",
+      "runtime/reporting.py",
+      "runtime/sequence.py",
+      "runtime/state.py",
+      "runtime/worker.py",
+      "ui.py"
+    ],
+    "removed_code": [],
+    "installer_matches_release": true,
+    "source_code_differences": []
+  },
+  "node_render-0.4.1": {
+    "members": 21,
+    "python": 14,
+    "js": 1,
+    "test_records": 0,
+    "changed_code": [
+      "__init__.py",
+      "blender_manifest.toml",
+      "flamenco.py",
+      "resources/node_render.js",
+      "runtime/reporting.py",
+      "runtime/sequence.py",
+      "runtime/worker.py"
+    ],
+    "removed_code": []
+  },
+  "node_render-0.4.2": {
+    "members": 22,
+    "python": 14,
+    "js": 1,
+    "test_records": 0,
+    "changed_code": [
+      "__init__.py",
+      "blender_manifest.toml",
+      "flamenco.py",
+      "resources/node_render.js",
+      "runtime/exr.py",
+      "runtime/exr_zip.py",
+      "runtime/reporting.py",
+      "runtime/sequence.py",
+      "runtime/worker.py",
+      "ui.py"
+    ],
+    "removed_code": [],
+    "installer_matches_release": true,
+    "source_code_differences": []
+  },
+  "node_render-0.4.3": {
+    "members": 26,
+    "python": 17,
+    "js": 1,
+    "test_records": 0,
+    "changed_code": [
+      "__init__.py",
+      "blender_manifest.toml",
+      "compat.py",
+      "flamenco.py",
+      "resources/node_render.js",
+      "runtime/compat.py",
+      "runtime/exr_container.py",
+      "runtime/exr_zip.py",
+      "runtime/image_io.py",
+      "runtime/postprocess.py",
+      "runtime/reporting.py",
+      "runtime/sequence.py",
+      "runtime/storage.py",
+      "runtime/worker.py"
+    ],
+    "removed_code": [],
+    "installer_matches_release": true,
+    "source_code_differences": []
+  },
+  "Node_Render_0.3.0_Release": {
+    "members": 63,
+    "python": 22,
+    "js": 3,
+    "test_records": 3
+  },
+  "Node_Render_0.4.0_Release": {
+    "members": 81,
+    "python": 32,
+    "js": 3,
+    "test_records": 7
+  },
+  "Node_Render_0.4.2_Release": {
+    "members": 99,
+    "python": 34,
+    "js": 3,
+    "test_records": 13
+  },
+  "Node_Render_0.4.3_Release": {
+    "members": 123,
+    "python": 43,
+    "js": 3,
+    "test_records": 21
+  },
+  "Node_Sample_Render_V2": {
+    "members": 2,
+    "python": 0,
+    "js": 1,
+    "test_records": 0
+  },
+  "single_image_render": {
+    "members": 1,
+    "python": 0,
+    "js": 1,
+    "test_records": 0
+  },
+  "single_image_render_fixed": {
+    "members": 1,
+    "python": 0,
+    "js": 1,
+    "test_records": 0
+  },
+  "worker_logs": {
+    "files": 53,
+    "lines": 67747,
+    "last_task_state": {
+      "early / completed": 25,
+      "0.3.1 / completed": 20,
+      "0.4.2 / completed": 2,
+      "0.4.2 / active": 1,
+      "0.4.3 / active": 1,
+      "early / failed": 1,
+      "0.4.2 / failed": 1,
+      "0.4.3 / failed": 1,
+      "early / no end marker": 1
+    }
+  },
+  "historical_docs": [
+    "Node_Render_0.3.0_Notes_zh-CN.md",
+    "Node_Render_0.3.2_Backlog.md",
+    "Node_Render_0.4.0_Acceptance.json",
+    "START_HERE.zh-CN.md"
+  ],
+  "screenshot_count": 101,
+  "early_artifacts": {
+    ".exr": 9,
+    ".png": 1,
+    ".webp": 1
+  }
+}

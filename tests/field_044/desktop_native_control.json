@@ -1,0 +1,14 @@
+{
+  "backend": "ONEAPI",
+  "enabled": [
+    "ONEAPI",
+    "CPU"
+  ],
+  "blender": "4.4.3",
+  "samples": 800,
+  "seconds": 339.17199999999866,
+  "completed": true,
+  "rms": 0.7289212977935544,
+  "p99": 3.0,
+  "maximum": 93
+}

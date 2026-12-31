@@ -1,0 +1,1224 @@
+[
+  {
+    "case": "Barbershop-cold",
+    "status": "completed",
+    "submit_to_finish_s": 208.73,
+    "first_active_to_finish_s": 204.73,
+    "logged_path_tracing_devices": [
+      "Intel(R) Arc(TM) A750 Graphics (oneAPI)",
+      "NVIDIA GeForce RTX 3070 Ti Laptop GPU (OptiX)"
+    ],
+    "frames": [
+      {
+        "frame": 1,
+        "mode": "samples",
+        "output_sha256": "02836d5be41f2d445226ae71d1ca639705a6cf9f9259221e01bd2dfec0461fc5",
+        "size": [
+          2048,
+          858
+        ],
+        "nodes": [
+          {
+            "backend": "OPTIX",
+            "enabled_device_types": [
+              "CPU",
+              "OPTIX"
+            ],
+            "native_render_s": null,
+            "partitions": [
+              {
+                "offset": 0,
+                "length": 50,
+                "phase": "pilot",
+                "sampling_seconds": 11.64,
+                "seconds": 19.937999999994645,
+                "save_seconds": 0.375,
+                "validation_seconds": 3.047000000020489,
+                "transfer_seconds": 6.702999999979511,
+                "transfer_attempts": 1
+              },
+              {
+                "offset": 100,
+                "length": 453,
+                "phase": "production",
+                "sampling_seconds": 67.28,
+                "seconds": 68.67199999999139,
+                "save_seconds": 0.32800000000861473,
+                "validation_seconds": 3.1719999999913853,
+                "transfer_seconds": 7.73399999999674,
+                "transfer_attempts": 1
+              }
+            ],
+            "production_prediction_s": 115.5834,
+            "planning_s": 0.5780000000086147,
+            "pilot_barrier_s": 5.7810000000172295
+          },
+          {
+            "backend": "ONEAPI",
+            "enabled_device_types": [
+              "CPU",
+              "ONEAPI"
+            ],
+            "native_render_s": null,
+            "partitions": [
+              {
+                "offset": 50,
+                "length": 50,
+                "phase": "pilot",
+                "sampling_seconds": 22.6,
+                "seconds": 32.07800000000134,
+                "save_seconds": 0.26599999999962165,
+                "validation_seconds": 2.061999999998079,
+                "transfer_seconds": 1.5,
+                "transfer_attempts": 1
+              },
+              {
+                "offset": 553,
+                "length": 247,
+                "phase": "production",
+                "sampling_seconds": 112.7,
+                "seconds": 114.40599999999904,
+                "save_seconds": 0.15700000000288128,
+                "validation_seconds": 2.1559999999990396,
+                "transfer_seconds": 1.5469999999986612,
+                "transfer_attempts": 1
+              }
+            ],
+            "production_prediction_s": 115.4719999999977,
+            "planning_s": 19.73400000000038,
+            "pilot_barrier_s": 0.046999999998661224
+          }
+        ],
+        "version": "0.4.4",
+        "intervals": [
+          [
+            0,
+            50
+          ],
+          [
+            50,
+            50
+          ],
+          [
+            100,
+            453
+          ],
+          [
+            553,
+            247
+          ]
+        ],
+        "samples_verified": 800,
+        "image_sha256": "02836d5be41f2d445226ae71d1ca639705a6cf9f9259221e01bd2dfec0461fc5",
+        "plan": "calibration",
+        "reasons": [
+          "performance_reset",
+          "performance_reset"
+        ],
+        "merge_and_publish_s": 19.05,
+        "native_reasons": [],
+        "display_codes": {
+          "size": [
+            2048,
+            858
+          ],
+          "mode": "RGBA",
+          "rms": 0.5336494984755382,
+          "p99": 2.0,
+          "max": 48,
+          "fraction_above_two": 0.005848277698863636
+        }
+      }
+    ]
+  },
+  {
+    "case": "Barbershop-history",
+    "status": "completed",
+    "submit_to_finish_s": 149.37,
+    "first_active_to_finish_s": 147.77,
+    "logged_path_tracing_devices": [
+      "Intel(R) Arc(TM) A750 Graphics (oneAPI)",
+      "NVIDIA GeForce RTX 3070 Ti Laptop GPU (OptiX)"
+    ],
+    "frames": [
+      {
+        "frame": 1,
+        "mode": "samples",
+        "output_sha256": "3d91bd079aeb6bb3c11fe04e74290e4599f67f3ac334c5c1a7803c07180fd3e2",
+        "size": [
+          2048,
+          858
+        ],
+        "nodes": [
+          {
+            "backend": "OPTIX",
+            "enabled_device_types": [
+              "CPU",
+              "OPTIX"
+            ],
+            "native_render_s": null,
+            "partitions": [
+              {
+                "offset": 0,
+                "length": 594,
+                "phase": "production",
+                "sampling_seconds": 90.23,
+                "seconds": 99.68700000000536,
+                "save_seconds": 0.42199999999138527,
+                "validation_seconds": 3.437999999994645,
+                "transfer_seconds": 7.0939999999827705,
+                "transfer_attempts": 1
+              }
+            ],
+            "production_prediction_s": 107.75345695363377,
+            "planning_s": 0.46900000001187436,
+            "pilot_barrier_s": 0
+          },
+          {
+            "backend": "ONEAPI",
+            "enabled_device_types": [
+              "CPU",
+              "ONEAPI"
+            ],
+            "native_render_s": null,
+            "partitions": [
+              {
+                "offset": 594,
+                "length": 206,
+                "phase": "production",
+                "sampling_seconds": 98.9,
+                "seconds": 108.59400000000096,
+                "save_seconds": 0.21900000000096043,
+                "validation_seconds": 3.2340000000003783,
+                "transfer_seconds": 1.9219999999986612,
+                "transfer_attempts": 1
+              }
+            ],
+            "production_prediction_s": 107.3307125506092,
+            "planning_s": 4.140999999999622,
+            "pilot_barrier_s": 0
+          }
+        ],
+        "version": "0.4.4",
+        "intervals": [
+          [
+            0,
+            594
+          ],
+          [
+            594,
+            206
+          ]
+        ],
+        "samples_verified": 800,
+        "image_sha256": "3d91bd079aeb6bb3c11fe04e74290e4599f67f3ac334c5c1a7803c07180fd3e2",
+        "plan": "history",
+        "reasons": [
+          "history_hit",
+          "history_hit"
+        ],
+        "merge_and_publish_s": 16.03,
+        "native_reasons": [],
+        "display_codes": {
+          "size": [
+            2048,
+            858
+          ],
+          "mode": "RGBA",
+          "rms": 0.4577116698136136,
+          "p99": 2.0,
+          "max": 47,
+          "fraction_above_two": 0.003989622031614219
+        }
+      }
+    ]
+  },
+  {
+    "case": "native-1",
+    "status": "completed",
+    "submit_to_finish_s": 141.68,
+    "first_active_to_finish_s": 138.22,
+    "logged_path_tracing_devices": [
+      "NVIDIA GeForce RTX 3070 Ti Laptop GPU (OptiX)"
+    ],
+    "frames": [
+      {
+        "frame": 1,
+        "mode": "whole",
+        "output_sha256": "9a3c688c3f464e0d24c11d18f1b0fe562e55600678f834661a6c6328215b09a1",
+        "size": [
+          2048,
+          858
+        ],
+        "nodes": [
+          {
+            "backend": "OPTIX",
+            "enabled_device_types": [
+              "CPU",
+              "OPTIX"
+            ],
+            "native_render_s": 129.5470000000205
+          }
+        ],
+        "native_reasons": []
+      }
+    ]
+  },
+  {
+    "case": "fixed-400-400",
+    "status": "completed",
+    "submit_to_finish_s": 229.4,
+    "first_active_to_finish_s": 212.99,
+    "logged_path_tracing_devices": [
+      "Intel(R) Arc(TM) A750 Graphics (oneAPI)",
+      "NVIDIA GeForce RTX 3070 Ti Laptop GPU (OptiX)"
+    ],
+    "frames": [
+      {
+        "frame": 1,
+        "mode": "samples",
+        "output_sha256": "9aab1e2a13c793692875361a885ee3c400be31e7ed5941fced7c051275386882",
+        "size": [
+          2048,
+          858
+        ],
+        "nodes": [
+          {
+            "backend": "OPTIX",
+            "enabled_device_types": [
+              "CPU",
+              "OPTIX"
+            ],
+            "native_render_s": null,
+            "partitions": [
+              {
+                "offset": 0,
+                "length": 400,
+                "phase": "production",
+                "sampling_seconds": 65.41,
+                "seconds": 72.92199999999139,
+                "save_seconds": 0.375,
+                "validation_seconds": 3.3439999999827705,
+                "transfer_seconds": 7.234000000025844,
+                "transfer_attempts": 1
+              }
+            ],
+            "production_prediction_s": 107.0,
+            "planning_s": 0.48499999998603016,
+            "pilot_barrier_s": 0
+          },
+          {
+            "backend": "ONEAPI",
+            "enabled_device_types": [
+              "CPU",
+              "ONEAPI"
+            ],
+            "native_render_s": null,
+            "partitions": [
+              {
+                "offset": 400,
+                "length": 400,
+                "phase": "production",
+                "sampling_seconds": 172.54,
+                "seconds": 181.68700000000172,
+                "save_seconds": 0.17199999999866122,
+                "validation_seconds": 2.1719999999986612,
+                "transfer_seconds": 1.5470000000022992,
+                "transfer_attempts": 1
+              }
+            ],
+            "production_prediction_s": 107.0,
+            "planning_s": 5.421999999998661,
+            "pilot_barrier_s": 0
+          }
+        ],
+        "version": "0.4.4",
+        "intervals": [
+          [
+            0,
+            400
+          ],
+          [
+            400,
+            400
+          ]
+        ],
+        "samples_verified": 800,
+        "image_sha256": "9aab1e2a13c793692875361a885ee3c400be31e7ed5941fced7c051275386882",
+        "plan": "history",
+        "display_codes": {
+          "size": [
+            2048,
+            858
+          ],
+          "mode": "RGBA",
+          "rms": 0.6107610751051212,
+          "p99": 2.0,
+          "max": 93,
+          "fraction_above_two": 0.008244725651952214
+        },
+        "reasons": [
+          "history_hit",
+          "history_hit"
+        ],
+        "merge_and_publish_s": 10.34,
+        "native_reasons": []
+      }
+    ]
+  },
+  {
+    "case": "Barbershop-reset-final",
+    "status": "completed",
+    "submit_to_finish_s": 188.31,
+    "first_active_to_finish_s": 185.16,
+    "logged_path_tracing_devices": [
+      "Intel(R) Arc(TM) A750 Graphics (oneAPI)",
+      "NVIDIA GeForce RTX 3070 Ti Laptop GPU (OptiX)"
+    ],
+    "frames": [
+      {
+        "frame": 1,
+        "mode": "samples",
+        "output_sha256": "a7bfc3f1fd7a32c336880e25f0a880c145603fb343420c97d0fc1b0cd49e64aa",
+        "size": [
+          2048,
+          858
+        ],
+        "nodes": [
+          {
+            "backend": "OPTIX",
+            "enabled_device_types": [
+              "CPU",
+              "OPTIX"
+            ],
+            "native_render_s": null,
+            "partitions": [
+              {
+                "offset": 0,
+                "length": 50,
+                "phase": "pilot",
+                "sampling_seconds": 11.64,
+                "seconds": 19.812000000005355,
+                "save_seconds": 0.35999999998603016,
+                "validation_seconds": 3.1560000000172295,
+                "transfer_seconds": 6.327999999979511,
+                "transfer_attempts": 1
+              },
+              {
+                "offset": 100,
+                "length": 452,
+                "phase": "production",
+                "sampling_seconds": 68.4,
+                "seconds": 69.79699999999139,
+                "save_seconds": 0.375,
+                "validation_seconds": 3.187000000005355,
+                "transfer_seconds": 6.85899999999674,
+                "transfer_attempts": 1
+              }
+            ],
+            "production_prediction_s": 115.06959999998277,
+            "planning_s": 0.5470000000204891,
+            "pilot_barrier_s": 5.953000000008615
+          },
+          {
+            "backend": "ONEAPI",
+            "enabled_device_types": [
+              "CPU",
+              "ONEAPI"
+            ],
+            "native_render_s": null,
+            "partitions": [
+              {
+                "offset": 50,
+                "length": 50,
+                "phase": "pilot",
+                "sampling_seconds": 22.4,
+                "seconds": 31.60900000000038,
+                "save_seconds": 0.17199999999866122,
+                "validation_seconds": 2.187000000001717,
+                "transfer_seconds": 1.5939999999973224,
+                "transfer_attempts": 1
+              },
+              {
+                "offset": 552,
+                "length": 248,
+                "phase": "production",
+                "sampling_seconds": 104.9,
+                "seconds": 106.61000000000058,
+                "save_seconds": 0.15599999999903957,
+                "validation_seconds": 2.2030000000013388,
+                "transfer_seconds": 1.5619999999980791,
+                "transfer_attempts": 1
+              }
+            ],
+            "production_prediction_s": 115.05699999999769,
+            "planning_s": 7.328000000001339,
+            "pilot_barrier_s": 0.046999999998661224
+          }
+        ],
+        "version": "0.4.4",
+        "intervals": [
+          [
+            0,
+            50
+          ],
+          [
+            50,
+            50
+          ],
+          [
+            100,
+            452
+          ],
+          [
+            552,
+            248
+          ]
+        ],
+        "samples_verified": 800,
+        "image_sha256": "a7bfc3f1fd7a32c336880e25f0a880c145603fb343420c97d0fc1b0cd49e64aa",
+        "plan": "calibration",
+        "display_codes": {
+          "size": [
+            2048,
+            858
+          ],
+          "mode": "RGBA",
+          "rms": 0.5338242287927172,
+          "p99": 2.0,
+          "max": 48,
+          "fraction_above_two": 0.005854537714889277
+        },
+        "reasons": [
+          "performance_reset",
+          "performance_reset"
+        ],
+        "merge_and_publish_s": 19.17,
+        "native_reasons": []
+      }
+    ]
+  },
+  {
+    "case": "Barcelona-reference",
+    "status": "completed",
+    "submit_to_finish_s": 41.04,
+    "first_active_to_finish_s": 37.22,
+    "logged_path_tracing_devices": [
+      "NVIDIA GeForce RTX 3070 Ti Laptop GPU (OptiX)"
+    ],
+    "frames": [
+      {
+        "frame": 1,
+        "mode": "whole",
+        "output_sha256": "b7be07db3bd4e84caea73eba5fb8c79dfbf034f596d8f4425d853e8831e96ca8",
+        "size": [
+          1280,
+          720
+        ],
+        "nodes": [
+          {
+            "backend": "OPTIX",
+            "enabled_device_types": [
+              "CPU",
+              "OPTIX"
+            ],
+            "native_render_s": 34.562000000005355
+          }
+        ],
+        "native_reasons": [
+          "Render regions retain their original behavior through whole-frame rendering."
+        ]
+      }
+    ]
+  },
+  {
+    "case": "Monster-reference",
+    "status": "completed",
+    "submit_to_finish_s": 90.65,
+    "first_active_to_finish_s": 70.92,
+    "logged_path_tracing_devices": [
+      "Intel(R) Arc(TM) A750 Graphics (oneAPI)"
+    ],
+    "frames": [
+      {
+        "frame": 1,
+        "mode": "whole",
+        "output_sha256": "927e396a176b74e8d9422116aa41b5268877bdbc33d0461b9b5e57c8647735ea",
+        "size": [
+          1024,
+          1024
+        ],
+        "nodes": [
+          {
+            "backend": "ONEAPI",
+            "enabled_device_types": [
+              "CPU",
+              "ONEAPI"
+            ],
+            "native_render_s": 69.59300000000076
+          }
+        ],
+        "native_reasons": []
+      }
+    ]
+  },
+  {
+    "case": "Animation",
+    "status": "completed",
+    "submit_to_finish_s": 12.33,
+    "first_active_to_finish_s": 11.67,
+    "logged_path_tracing_devices": [
+      "AMD Ryzen 9 9950X 16-Core Processor (CPU) (4 threads)"
+    ],
+    "frames": [
+      {
+        "frame": 1,
+        "mode": "whole",
+        "output_sha256": "d6d3d4a224e780012c5ecc6ebbca5714e7a75dad197671e38f65f682a4924d93",
+        "size": [
+          80,
+          64
+        ],
+        "nodes": [
+          {
+            "backend": "CPU",
+            "enabled_device_types": [
+              "CPU"
+            ],
+            "native_render_s": 0.10900000000037835
+          }
+        ],
+        "native_reasons": []
+      },
+      {
+        "frame": 3,
+        "mode": "whole",
+        "output_sha256": "03099cb425d869805b6900b3484ff7acad048b66de7a5496032f5dccfc1e6af7",
+        "size": [
+          80,
+          64
+        ],
+        "nodes": [
+          {
+            "backend": "CPU",
+            "enabled_device_types": [
+              "CPU"
+            ],
+            "native_render_s": 0.030999999999039574
+          }
+        ],
+        "native_reasons": []
+      },
+      {
+        "frame": 5,
+        "mode": "whole",
+        "output_sha256": "7b4989bcf6757aa33e2cf7caf416532959d28e6ad7334cfdaddb98a9c9516542",
+        "size": [
+          80,
+          64
+        ],
+        "nodes": [
+          {
+            "backend": "CPU",
+            "enabled_device_types": [
+              "CPU"
+            ],
+            "native_render_s": 0.0470000000022992
+          }
+        ],
+        "native_reasons": []
+      },
+      {
+        "frame": 7,
+        "mode": "whole",
+        "output_sha256": "6c3860dd4b8387ceb5acb583987dd6bc0deddfeaff9eda72dbd620a6e36ed303",
+        "size": [
+          80,
+          64
+        ],
+        "nodes": [
+          {
+            "backend": "CPU",
+            "enabled_device_types": [
+              "CPU"
+            ],
+            "native_render_s": 0.0319999999992433
+          }
+        ],
+        "native_reasons": []
+      }
+    ]
+  },
+  {
+    "case": "Share-each-frame",
+    "status": "completed",
+    "submit_to_finish_s": 52.46,
+    "first_active_to_finish_s": 50.86,
+    "logged_path_tracing_devices": [
+      "12th Gen Intel Core i7-12700H (CPU) (4 threads)",
+      "AMD Ryzen 9 9950X 16-Core Processor (CPU) (4 threads)"
+    ],
+    "frames": [
+      {
+        "frame": 1,
+        "mode": "samples",
+        "output_sha256": "8e13dc4b563c4fa40df8b2dca86a550eed6e546dfb7006f4191d3f03c5bdd81c",
+        "size": [
+          80,
+          64
+        ],
+        "nodes": [
+          {
+            "backend": "CPU",
+            "enabled_device_types": [
+              "CPU"
+            ],
+            "native_render_s": null,
+            "partitions": [
+              {
+                "offset": 0,
+                "length": 12,
+                "phase": "production",
+                "sampling_seconds": null,
+                "seconds": 0.20300000000861473,
+                "save_seconds": 0.0,
+                "validation_seconds": 0.01600000000325963,
+                "transfer_seconds": 0.01600000000325963,
+                "transfer_attempts": 1
+              }
+            ],
+            "production_prediction_s": null,
+            "planning_s": 15.672000000020489,
+            "pilot_barrier_s": 0
+          },
+          {
+            "backend": "CPU",
+            "enabled_device_types": [
+              "CPU"
+            ],
+            "native_render_s": null,
+            "partitions": [
+              {
+                "offset": 12,
+                "length": 12,
+                "phase": "production",
+                "sampling_seconds": null,
+                "seconds": 0.030999999999039574,
+                "save_seconds": 0.0,
+                "validation_seconds": 0.01599999999962165,
+                "transfer_seconds": 0.014999999999417923,
+                "transfer_attempts": 1
+              }
+            ],
+            "production_prediction_s": null,
+            "planning_s": 0.17199999999866122,
+            "pilot_barrier_s": 0
+          }
+        ],
+        "version": "0.4.4",
+        "intervals": [
+          [
+            0,
+            12
+          ],
+          [
+            12,
+            12
+          ]
+        ],
+        "samples_verified": 24,
+        "image_sha256": "8e13dc4b563c4fa40df8b2dca86a550eed6e546dfb7006f4191d3f03c5bdd81c",
+        "plan": "balanced",
+        "reasons": [
+          "project_changed",
+          "project_changed",
+          "small_budget"
+        ],
+        "merge_and_publish_s": 0.17,
+        "native_reasons": []
+      },
+      {
+        "frame": 3,
+        "mode": "samples",
+        "output_sha256": "e658f2fb2fc9b73162a9299f16449d35f75070ff66b4f59bdffb66f5f542ee8c",
+        "size": [
+          80,
+          64
+        ],
+        "nodes": [
+          {
+            "backend": "CPU",
+            "enabled_device_types": [
+              "CPU"
+            ],
+            "native_render_s": null,
+            "partitions": [
+              {
+                "offset": 0,
+                "length": 12,
+                "phase": "production",
+                "sampling_seconds": null,
+                "seconds": 0.20300000000861473,
+                "save_seconds": 0.0,
+                "validation_seconds": 0.014999999984866008,
+                "transfer_seconds": 0.07800000000861473,
+                "transfer_attempts": 1
+              }
+            ],
+            "production_prediction_s": null,
+            "planning_s": 0.25,
+            "pilot_barrier_s": 0
+          },
+          {
+            "backend": "CPU",
+            "enabled_device_types": [
+              "CPU"
+            ],
+            "native_render_s": null,
+            "partitions": [
+              {
+                "offset": 12,
+                "length": 12,
+                "phase": "production",
+                "sampling_seconds": null,
+                "seconds": 0.030999999999039574,
+                "save_seconds": 0.014999999999417923,
+                "validation_seconds": 0.0,
+                "transfer_seconds": 0.01600000000325963,
+                "transfer_attempts": 1
+              }
+            ],
+            "production_prediction_s": null,
+            "planning_s": 15.96900000000096,
+            "pilot_barrier_s": 0
+          }
+        ],
+        "version": "0.4.4",
+        "intervals": [
+          [
+            0,
+            12
+          ],
+          [
+            12,
+            12
+          ]
+        ],
+        "samples_verified": 24,
+        "image_sha256": "e658f2fb2fc9b73162a9299f16449d35f75070ff66b4f59bdffb66f5f542ee8c",
+        "plan": "balanced",
+        "reasons": [
+          "timing_proxy",
+          "timing_proxy",
+          "small_budget"
+        ],
+        "merge_and_publish_s": 0.17,
+        "native_reasons": []
+      }
+    ]
+  },
+  {
+    "case": "Monster-gpu-snapshot",
+    "status": "completed",
+    "submit_to_finish_s": 56.78,
+    "first_active_to_finish_s": 45.45,
+    "logged_path_tracing_devices": [
+      "Intel(R) Arc(TM) A750 Graphics (oneAPI)",
+      "NVIDIA GeForce RTX 3070 Ti Laptop GPU (OptiX)"
+    ],
+    "frames": [
+      {
+        "frame": 1,
+        "mode": "samples",
+        "output_sha256": "ab5613230c75f2030922d54252b5385b23c93e82c640e0b44cc30f7e38f5bcde",
+        "size": [
+          1024,
+          1024
+        ],
+        "nodes": [
+          {
+            "backend": "OPTIX",
+            "enabled_device_types": [
+              "OPTIX"
+            ],
+            "native_render_s": null,
+            "partitions": [
+              {
+                "offset": 0,
+                "length": 64,
+                "phase": "pilot",
+                "sampling_seconds": 2.81,
+                "seconds": 4.10899999999674,
+                "save_seconds": 0.046999999991385266,
+                "validation_seconds": 0.20300000000861473,
+                "transfer_seconds": 0.40599999998812564,
+                "transfer_attempts": 1
+              },
+              {
+                "offset": 128,
+                "length": 500,
+                "phase": "production",
+                "sampling_seconds": 21.41,
+                "seconds": 21.421999999991385,
+                "save_seconds": 0.03200000000651926,
+                "validation_seconds": 0.17100000000209548,
+                "transfer_seconds": 0.35999999998603016,
+                "transfer_attempts": 1
+              }
+            ],
+            "production_prediction_s": 22.609124999988126,
+            "planning_s": 3.9530000000086147,
+            "pilot_barrier_s": 0.4840000000258442
+          },
+          {
+            "backend": "ONEAPI",
+            "enabled_device_types": [
+              "ONEAPI"
+            ],
+            "native_render_s": null,
+            "partitions": [
+              {
+                "offset": 64,
+                "length": 64,
+                "phase": "pilot",
+                "sampling_seconds": 3.61,
+                "seconds": 4.859000000000378,
+                "save_seconds": 0.01599999999962165,
+                "validation_seconds": 0.13999999999941792,
+                "transfer_seconds": 0.125,
+                "transfer_attempts": 1
+              },
+              {
+                "offset": 628,
+                "length": 396,
+                "phase": "production",
+                "sampling_seconds": 22.34,
+                "seconds": 22.34400000000096,
+                "save_seconds": 0.01599999999962165,
+                "validation_seconds": 0.13999999999941792,
+                "transfer_seconds": 0.125,
+                "transfer_attempts": 1
+              }
+            ],
+            "production_prediction_s": 22.61787499999904,
+            "planning_s": 0.21899999999732245,
+            "pilot_barrier_s": 0.0319999999992433
+          }
+        ],
+        "version": "0.4.4",
+        "intervals": [
+          [
+            0,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            128,
+            500
+          ],
+          [
+            628,
+            396
+          ]
+        ],
+        "samples_verified": 1024,
+        "image_sha256": "ab5613230c75f2030922d54252b5385b23c93e82c640e0b44cc30f7e38f5bcde",
+        "plan": "calibration",
+        "reasons": [
+          "project_changed",
+          "project_changed"
+        ],
+        "merge_and_publish_s": 5.05,
+        "native_reasons": [],
+        "display_codes": {
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGB",
+          "rms": 0.28158210643791914,
+          "p99": 1.0,
+          "max": 21,
+          "fraction_above_two": 0.00029532114664713543
+        }
+      }
+    ]
+  },
+  {
+    "case": "Monster-mixed-snapshot",
+    "status": "completed",
+    "submit_to_finish_s": 55.67,
+    "first_active_to_finish_s": 54.4,
+    "logged_path_tracing_devices": [
+      "Intel(R) Arc(TM) A750 Graphics (oneAPI)",
+      "NVIDIA GeForce RTX 3070 Ti Laptop GPU (OptiX)"
+    ],
+    "frames": [
+      {
+        "frame": 1,
+        "mode": "samples",
+        "output_sha256": "29f84e49b8301686c5f53183e67b640e3dbb41b83798cdd16f381b3a0885e61b",
+        "size": [
+          1024,
+          1024
+        ],
+        "nodes": [
+          {
+            "backend": "OPTIX",
+            "enabled_device_types": [
+              "CPU",
+              "OPTIX"
+            ],
+            "native_render_s": null,
+            "partitions": [
+              {
+                "offset": 0,
+                "length": 64,
+                "phase": "pilot",
+                "sampling_seconds": 4.14,
+                "seconds": 5.375,
+                "save_seconds": 0.03200000000651926,
+                "validation_seconds": 0.2029999999795109,
+                "transfer_seconds": 0.7039999999979045,
+                "transfer_attempts": 1
+              },
+              {
+                "offset": 64,
+                "length": 452,
+                "phase": "production",
+                "sampling_seconds": 24.65,
+                "seconds": 24.671999999991385,
+                "save_seconds": 0.01600000000325963,
+                "validation_seconds": 0.1870000000053551,
+                "transfer_seconds": 0.6879999999946449,
+                "transfer_attempts": 1
+              }
+            ],
+            "production_prediction_s": 30.17774999998393,
+            "planning_s": 8.937999999994645,
+            "pilot_barrier_s": 0.0629999999946449
+          },
+          {
+            "backend": "ONEAPI",
+            "enabled_device_types": [
+              "ONEAPI"
+            ],
+            "native_render_s": null,
+            "partitions": [
+              {
+                "offset": 516,
+                "length": 508,
+                "phase": "production",
+                "sampling_seconds": 28.86,
+                "seconds": 30.156000000002678,
+                "save_seconds": 0.01599999999962165,
+                "validation_seconds": 0.125,
+                "transfer_seconds": 0.13999999999941792,
+                "transfer_attempts": 1
+              }
+            ],
+            "production_prediction_s": 30.18838383838326,
+            "planning_s": 0.25,
+            "pilot_barrier_s": 6.687999999998283
+          }
+        ],
+        "version": "0.4.4",
+        "intervals": [
+          [
+            0,
+            64
+          ],
+          [
+            64,
+            452
+          ],
+          [
+            516,
+            508
+          ]
+        ],
+        "samples_verified": 1024,
+        "image_sha256": "29f84e49b8301686c5f53183e67b640e3dbb41b83798cdd16f381b3a0885e61b",
+        "plan": "calibration",
+        "reasons": [
+          "hardware_changed",
+          "history_hit"
+        ],
+        "merge_and_publish_s": 4.12,
+        "native_reasons": [],
+        "display_codes": {
+          "size": [
+            1024,
+            1024
+          ],
+          "mode": "RGB",
+          "rms": 0.2803256067155411,
+          "p99": 1.0,
+          "max": 30,
+          "fraction_above_two": 0.000339508056640625
+        }
+      }
+    ]
+  },
+  {
+    "case": "Monster-reference-snapshot",
+    "status": "completed",
+    "submit_to_finish_s": 61.08,
+    "first_active_to_finish_s": 60.89,
+    "logged_path_tracing_devices": [
+      "NVIDIA GeForce RTX 3070 Ti Laptop GPU (OptiX)"
+    ],
+    "frames": [
+      {
+        "frame": 1,
+        "mode": "whole",
+        "output_sha256": "19e5dfd3edbe809feeb4f835daec2917675d225931dc780d0c4eda1239971fa3",
+        "size": [
+          1024,
+          1024
+        ],
+        "nodes": [
+          {
+            "backend": "OPTIX",
+            "enabled_device_types": [
+              "CPU",
+              "OPTIX"
+            ],
+            "native_render_s": 58.14100000000326
+          }
+        ],
+        "native_reasons": []
+      }
+    ]
+  },
+  {
+    "case": "Barcelona-snapshot",
+    "status": "completed",
+    "submit_to_finish_s": 52.22,
+    "first_active_to_finish_s": 51.06,
+    "logged_path_tracing_devices": [
+      "NVIDIA GeForce RTX 3070 Ti Laptop GPU (OptiX)"
+    ],
+    "frames": [
+      {
+        "frame": 1,
+        "mode": "whole",
+        "output_sha256": "03c140f3d33b137f7825dab1a43a094834ad0e5d99d10db98c0f2b31a57a87bd",
+        "size": [
+          1280,
+          720
+        ],
+        "nodes": [
+          {
+            "backend": "OPTIX",
+            "enabled_device_types": [
+              "CPU",
+              "OPTIX"
+            ],
+            "native_render_s": null
+          },
+          {
+            "backend": "ONEAPI",
+            "enabled_device_types": [
+              "CPU",
+              "ONEAPI"
+            ],
+            "native_render_s": null
+          }
+        ],
+        "native_reasons": [
+          "Render regions retain their original behavior through whole-frame rendering."
+        ],
+        "display_codes": {
+          "size": [
+            1280,
+            720
+          ],
+          "mode": "RGB",
+          "rms": 0.1687489283230717,
+          "p99": 1.0,
+          "max": 8,
+          "fraction_above_two": 0.0009078414351851851
+        }
+      }
+    ]
+  },
+  {
+    "case": "Barcelona-reference-snapshot",
+    "status": "completed",
+    "submit_to_finish_s": 38.59,
+    "first_active_to_finish_s": 37.47,
+    "logged_path_tracing_devices": [
+      "NVIDIA GeForce RTX 3070 Ti Laptop GPU (OptiX)"
+    ],
+    "frames": [
+      {
+        "frame": 1,
+        "mode": "whole",
+        "output_sha256": "467540e6b2204e92f55026a013d7f4c1536249675557e774c3f60e66aa789d75",
+        "size": [
+          1280,
+          720
+        ],
+        "nodes": [
+          {
+            "backend": "OPTIX",
+            "enabled_device_types": [
+              "CPU",
+              "OPTIX"
+            ],
+            "native_render_s": 34.84299999999348
+          }
+        ],
+        "native_reasons": [
+          "Render regions retain their original behavior through whole-frame rendering."
+        ]
+      }
+    ]
+  },
+  {
+    "case": "native-2-repeat",
+    "status": "completed",
+    "submit_to_finish_s": 378.87,
+    "first_active_to_finish_s": 362.31,
+    "logged_path_tracing_devices": [
+      "Intel(R) Arc(TM) A750 Graphics (oneAPI)"
+    ],
+    "frames": [
+      {
+        "frame": 1,
+        "mode": "whole",
+        "output_sha256": "b67aa7d869e8cc4845ce9d81a5d50bd1c616a7416aa16d10489e54b30d324731",
+        "size": [
+          2048,
+          858
+        ],
+        "nodes": [
+          {
+            "backend": "ONEAPI",
+            "enabled_device_types": [
+              "CPU",
+              "ONEAPI"
+            ],
+            "native_render_s": 358.2029999999977
+          }
+        ],
+        "native_reasons": [],
+        "display_codes": {
+          "size": [
+            2048,
+            858
+          ],
+          "mode": "RGBA",
+          "rms": 0.8287759576215997,
+          "p99": 3.0,
+          "max": 93,
+          "fraction_above_two": 0.017805335127112472
+        }
+      }
+    ]
+  }
+]

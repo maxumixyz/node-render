@@ -1,0 +1,14 @@
+[
+  {
+    "backend": "OPTIX",
+    "display": "Estimate ~74%",
+    "reason": "Compatible measured production history is ready",
+    "samples": 594
+  },
+  {
+    "backend": "ONEAPI",
+    "display": "Estimate ~26%",
+    "reason": "Compatible measured production history is ready",
+    "samples": 206
+  }
+]

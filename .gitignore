@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+build/
+test-output/
+*.blend1
+*.blend2
+.node-render/

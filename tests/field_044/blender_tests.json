@@ -1,0 +1,1931 @@
+{
+  "installation": {
+    "status": "passed",
+    "addon_version": [
+      0,
+      4,
+      4
+    ],
+    "blender_version": [
+      4,
+      4,
+      3
+    ],
+    "blender_build": "802179c51ccc",
+    "operating_system": "Windows AMD64",
+    "installer": "Blender extension install-file (same package installer as Install from Disk)",
+    "package_installed": true,
+    "extension_namespace": "bl_ext.nr_release_gate.node_render",
+    "manager_component_install_operator": true,
+    "old_component_rejected_before_submit": true,
+    "component_refresh_contract": true,
+    "computer_discovery_http_contract": true,
+    "manager_http_fixture_only": true,
+    "manager_native_exit_overrides_running_receipt": true,
+    "enabled_after_install": true,
+    "scene_properties_registered": true,
+    "render_panel_registered": true,
+    "defaults": {
+      "mode": "STILL",
+      "output_root": "",
+      "use_output_override": false,
+      "advanced": false,
+      "cooperative_animation": false,
+      "sticky_relearn_present": false
+    },
+    "official_flamenco_addon_version": [
+      3,
+      9,
+      3
+    ],
+    "canonical_estimates": true,
+    "scoped_reset": true,
+    "snapshot_preserved_original": true,
+    "relative_assets_preserved": true,
+    "camera_and_frame_invalidation": true,
+    "copy_operator_executed": true,
+    "system_clipboard_verified": false,
+    "shared_default_inherited_by_new_scene": true,
+    "project_override_isolated": true,
+    "relative_output_rejected": true,
+    "portable_result_receipt": true,
+    "disable_reenable_successful": true,
+    "limitations": [
+      "Headless operator tests; no screenshot or OS clipboard assertion",
+      "Manager HTTP fixture in this installation test"
+    ],
+    "package_filename": "node_render-0.4.4.zip",
+    "upgraded_from": null,
+    "installed_package_sha256": "9fc5fd643b6120ae63c5ac38e464a2f6ed365286eae3a57b8de50765ecbc10f1",
+    "installed_code_sha256": {
+      "__init__.py": "978cd2ce81faaa5581a08ee2780b5733abeae7a60d0c5aa66da4df52daab4fac",
+      "blender_manifest.toml": "37a9a01727c5a871977e244fd7cd2e4e78e4f0d429fcb9342792ea1ec0a5e9c4",
+      "compat.py": "0267783a3f8713aac73501dfff10d828666c721a6e5448b2a5d4ee5f84cba8e7",
+      "core/learning.py": "5cb7bb603a621aec8f4367a15c9fe662d90bc0d587581a2da9da3d8796d5e8cc",
+      "flamenco.py": "2eba83132767f45bbcfaae268bd25043250cd7bcc9f3d5e2f56a0068fb50fe02",
+      "resources/node_render.js": "1e9c65e05b00d553360e9b75de4d92011e1fc8a01d1681411ee622f3f624ea6c",
+      "runtime/compat.py": "0267783a3f8713aac73501dfff10d828666c721a6e5448b2a5d4ee5f84cba8e7",
+      "runtime/core/learning.py": "5cb7bb603a621aec8f4367a15c9fe662d90bc0d587581a2da9da3d8796d5e8cc",
+      "runtime/exr.py": "55405883f6aa81a788b27696d7817354fcfd7113682ae5b7b57110165a5ddc63",
+      "runtime/exr_container.py": "40f2413d865bb5476a5bad66f6d2c6b06ee5c00d35c7fef51d1432a41227857a",
+      "runtime/exr_zip.py": "39de734528f132631138705f92c2fe31a5fc9c3bf9bc9f7a3017ee4d53ac6b2e",
+      "runtime/image_io.py": "45cf58b0900233e558602085ac4a7e20370a84a21b050f344a7ac8fa5a9ea340",
+      "runtime/postprocess.py": "37cb96d9438719950b72b7ece0d4404b15479f0bc8dc145011e3083934f8a742",
+      "runtime/reporting.py": "1a9e9f29529f0e016683ac02d5b3f84e268fdd3aa02bc5d31a47a9bbae56658e",
+      "runtime/sequence.py": "a66c794ec253569cc6e241c90e1f43ab40265b4f73d1d651917008f28f2a79da",
+      "runtime/state.py": "e9c17e5289cd8e55b463b5dc40e2820f563916d1aac06eee7d32241236c874a5",
+      "runtime/storage.py": "a50fa26608ec87ab4fb9d02a99d3eead358b403454e81ef2257ac32bd8407b99",
+      "runtime/worker.py": "9c114aa63545c03d11d622da376c5c9741a5a902f8ea1d86462e76cd63d849ba",
+      "ui.py": "4c10f5c3a0d9d57082a1faeda44c64df01fe3f339b70087b4778f82f153a7dc9"
+    },
+    "installed_code_matches_workspace": true,
+    "shared_default_persists_in_new_process": true,
+    "preferences_saved_only_in_temporary_config": true,
+    "test_configuration_isolated": true,
+    "manager_contacted": false,
+    "temporary_configuration_removed": true
+  },
+  "upgrade": {
+    "status": "passed",
+    "addon_version": [
+      0,
+      4,
+      4
+    ],
+    "blender_version": [
+      4,
+      4,
+      3
+    ],
+    "blender_build": "802179c51ccc",
+    "operating_system": "Windows AMD64",
+    "installer": "Blender extension install-file (same package installer as Install from Disk)",
+    "package_installed": true,
+    "extension_namespace": "bl_ext.nr_release_gate.node_render",
+    "manager_component_install_operator": true,
+    "old_component_rejected_before_submit": true,
+    "component_refresh_contract": true,
+    "computer_discovery_http_contract": true,
+    "manager_http_fixture_only": true,
+    "manager_native_exit_overrides_running_receipt": true,
+    "enabled_after_install": true,
+    "scene_properties_registered": true,
+    "render_panel_registered": true,
+    "defaults": {
+      "mode": "STILL",
+      "output_root": "",
+      "use_output_override": false,
+      "advanced": false,
+      "cooperative_animation": false,
+      "sticky_relearn_present": false
+    },
+    "official_flamenco_addon_version": [
+      3,
+      9,
+      3
+    ],
+    "canonical_estimates": true,
+    "scoped_reset": true,
+    "snapshot_preserved_original": true,
+    "relative_assets_preserved": true,
+    "camera_and_frame_invalidation": true,
+    "copy_operator_executed": true,
+    "system_clipboard_verified": false,
+    "shared_default_inherited_by_new_scene": true,
+    "project_override_isolated": true,
+    "relative_output_rejected": true,
+    "portable_result_receipt": true,
+    "disable_reenable_successful": true,
+    "limitations": [
+      "Headless operator tests; no screenshot or OS clipboard assertion",
+      "Manager HTTP fixture in this installation test"
+    ],
+    "package_filename": "node_render-0.4.4.zip",
+    "upgraded_from": "node_render-0.4.3.zip",
+    "installed_package_sha256": "9fc5fd643b6120ae63c5ac38e464a2f6ed365286eae3a57b8de50765ecbc10f1",
+    "installed_code_sha256": {
+      "__init__.py": "978cd2ce81faaa5581a08ee2780b5733abeae7a60d0c5aa66da4df52daab4fac",
+      "blender_manifest.toml": "37a9a01727c5a871977e244fd7cd2e4e78e4f0d429fcb9342792ea1ec0a5e9c4",
+      "compat.py": "0267783a3f8713aac73501dfff10d828666c721a6e5448b2a5d4ee5f84cba8e7",
+      "core/learning.py": "5cb7bb603a621aec8f4367a15c9fe662d90bc0d587581a2da9da3d8796d5e8cc",
+      "flamenco.py": "2eba83132767f45bbcfaae268bd25043250cd7bcc9f3d5e2f56a0068fb50fe02",
+      "resources/node_render.js": "1e9c65e05b00d553360e9b75de4d92011e1fc8a01d1681411ee622f3f624ea6c",
+      "runtime/compat.py": "0267783a3f8713aac73501dfff10d828666c721a6e5448b2a5d4ee5f84cba8e7",
+      "runtime/core/learning.py": "5cb7bb603a621aec8f4367a15c9fe662d90bc0d587581a2da9da3d8796d5e8cc",
+      "runtime/exr.py": "55405883f6aa81a788b27696d7817354fcfd7113682ae5b7b57110165a5ddc63",
+      "runtime/exr_container.py": "40f2413d865bb5476a5bad66f6d2c6b06ee5c00d35c7fef51d1432a41227857a",
+      "runtime/exr_zip.py": "39de734528f132631138705f92c2fe31a5fc9c3bf9bc9f7a3017ee4d53ac6b2e",
+      "runtime/image_io.py": "45cf58b0900233e558602085ac4a7e20370a84a21b050f344a7ac8fa5a9ea340",
+      "runtime/postprocess.py": "37cb96d9438719950b72b7ece0d4404b15479f0bc8dc145011e3083934f8a742",
+      "runtime/reporting.py": "1a9e9f29529f0e016683ac02d5b3f84e268fdd3aa02bc5d31a47a9bbae56658e",
+      "runtime/sequence.py": "a66c794ec253569cc6e241c90e1f43ab40265b4f73d1d651917008f28f2a79da",
+      "runtime/state.py": "e9c17e5289cd8e55b463b5dc40e2820f563916d1aac06eee7d32241236c874a5",
+      "runtime/storage.py": "a50fa26608ec87ab4fb9d02a99d3eead358b403454e81ef2257ac32bd8407b99",
+      "runtime/worker.py": "9c114aa63545c03d11d622da376c5c9741a5a902f8ea1d86462e76cd63d849ba",
+      "ui.py": "4c10f5c3a0d9d57082a1faeda44c64df01fe3f339b70087b4778f82f153a7dc9"
+    },
+    "installed_code_matches_workspace": true,
+    "shared_default_persists_in_new_process": true,
+    "preferences_saved_only_in_temporary_config": true,
+    "test_configuration_isolated": true,
+    "manager_contacted": false,
+    "temporary_configuration_removed": true
+  },
+  "timing": {
+    "source": "cycles-exr",
+    "available": true,
+    "usable_for_rates": true,
+    "reason": null,
+    "quantization_seconds": 0.01,
+    "aggregate_quantization_seconds": 0.02,
+    "layers": {
+      "Main": {
+        "render_seconds": 1.44,
+        "total_seconds": 1.44,
+        "synchronization_seconds": 0.0,
+        "raw": {
+          "render_time": "00:01.44",
+          "synchronization_time": "00:00.00",
+          "total_time": "00:01.44"
+        }
+      },
+      "Second": {
+        "render_seconds": 1.41,
+        "total_seconds": 1.41,
+        "synchronization_seconds": 0.0,
+        "raw": {
+          "render_time": "00:01.41",
+          "synchronization_time": "00:00.00",
+          "total_time": "00:01.41"
+        }
+      }
+    },
+    "render_seconds": 2.8499999999999996,
+    "total_seconds": 2.8499999999999996,
+    "synchronization_seconds": 0.0,
+    "blender": "4.4.3",
+    "global_samples": 64,
+    "subset_samples": 32,
+    "enabled_layers": 2,
+    "resolution": [
+      512,
+      320
+    ],
+    "render_call_seconds": 2.863108599998668,
+    "save_seconds": 0.008451400000922149
+  },
+  "features": {
+    "small_material_animation": {
+      "changed": false,
+      "reason": "compatible available scene features",
+      "distance": 0.0
+    },
+    "large_material_change": {
+      "changed": true,
+      "reason": "material_parameters changed substantially",
+      "distance": 1.0
+    },
+    "small_light_animation": {
+      "changed": false,
+      "reason": "compatible available scene features",
+      "distance": 0.0
+    },
+    "large_light_change": {
+      "changed": true,
+      "reason": "light_parameters changed substantially",
+      "distance": 1.0
+    },
+    "large_geometry_scale": {
+      "changed": true,
+      "reason": "geometry_summary changed substantially",
+      "distance": 1.0
+    },
+    "small_camera_animation": {
+      "changed": false,
+      "reason": "compatible available scene features",
+      "distance": 0.0
+    },
+    "large_camera_cut": {
+      "changed": true,
+      "reason": "camera position changed substantially",
+      "distance": 10.005
+    },
+    "dof_enabled": {
+      "changed": true,
+      "reason": "camera_dof changed substantially",
+      "distance": 1.0
+    },
+    "large_dof_change": {
+      "changed": true,
+      "reason": "camera_dof changed substantially",
+      "distance": 1.0
+    },
+    "bounded_features": {
+      "context_bytes": 20476,
+      "all_numeric_parameters": 5382,
+      "stored_entries": 508,
+      "validated_observation_bytes": 19821
+    },
+    "cooperative_eligible": true
+  },
+  "reliability": {
+    "failed_attempt_reassigned": true,
+    "committed_task_idempotent": true,
+    "merge_idempotent": true,
+    "damaged_published_output_rebuilt": true,
+    "png_max_code_difference": 0.0,
+    "png_rms_code_difference": 0.0,
+    "corrupted_input_rejected_before_publish": true,
+    "pilot_checkpoint": {
+      "bytes_reused": true,
+      "producer_attribution_preserved": true,
+      "reassigned_production_only": true,
+      "sample_coverage": 128,
+      "png_max_code_difference": 0.0,
+      "png_rms_code_difference": 0.0,
+      "linear_max_abs_difference": 2.1457672119140625e-06,
+      "combined_max_abs_difference": 2.1457672119140625e-06,
+      "linear_channels": 4
+    }
+  },
+  "merge_cases": [
+    {
+      "name": "unused_nan_passes_plain_png",
+      "status": "passed",
+      "method": {
+        "method": "native-weighted",
+        "output_scope": "beauty",
+        "corrected_passes": [],
+        "removed_auxiliary_channels": [],
+        "ignored_output_channels": [
+          "Main.Denoising Albedo.B",
+          "Main.Denoising Albedo.G",
+          "Main.Denoising Albedo.R",
+          "Main.Denoising Depth.Z",
+          "Main.Denoising Normal.X",
+          "Main.Denoising Normal.Y",
+          "Main.Denoising Normal.Z",
+          "Main.Depth.Z",
+          "Main.DiffCol.B",
+          "Main.DiffCol.G",
+          "Main.DiffCol.R",
+          "Main.DiffDir.B",
+          "Main.DiffDir.G",
+          "Main.DiffDir.R",
+          "Main.DiffInd.B",
+          "Main.DiffInd.G",
+          "Main.DiffInd.R",
+          "Main.GlossCol.B",
+          "Main.GlossCol.G",
+          "Main.GlossCol.R",
+          "Main.GlossDir.B",
+          "Main.GlossDir.G",
+          "Main.GlossDir.R",
+          "Main.GlossInd.B",
+          "Main.GlossInd.G",
+          "Main.GlossInd.R",
+          "Main.IndexOB.X",
+          "Main.Mist.Z",
+          "Main.Normal.X",
+          "Main.Normal.Y",
+          "Main.Normal.Z",
+          "Main.TransCol.B",
+          "Main.TransCol.G",
+          "Main.TransCol.R",
+          "Main.TransDir.B",
+          "Main.TransDir.G",
+          "Main.TransDir.R",
+          "Main.TransInd.B",
+          "Main.TransInd.G",
+          "Main.TransInd.R"
+        ],
+        "validated_output_channels": [
+          "Main.Combined.A",
+          "Main.Combined.B",
+          "Main.Combined.G",
+          "Main.Combined.R"
+        ]
+      },
+      "channels": 4,
+      "linear_max_abs": 0.0,
+      "png_max_abs": 0.0,
+      "sample_count": 32,
+      "source_unchanged": true
+    },
+    {
+      "name": "unused_nan_passes_disabled_compositor",
+      "status": "passed",
+      "method": {
+        "method": "native-weighted",
+        "output_scope": "beauty",
+        "corrected_passes": [],
+        "removed_auxiliary_channels": [],
+        "ignored_output_channels": [
+          "Main.Denoising Albedo.B",
+          "Main.Denoising Albedo.G",
+          "Main.Denoising Albedo.R",
+          "Main.Denoising Depth.Z",
+          "Main.Denoising Normal.X",
+          "Main.Denoising Normal.Y",
+          "Main.Denoising Normal.Z",
+          "Main.Depth.Z",
+          "Main.DiffCol.B",
+          "Main.DiffCol.G",
+          "Main.DiffCol.R",
+          "Main.DiffDir.B",
+          "Main.DiffDir.G",
+          "Main.DiffDir.R",
+          "Main.DiffInd.B",
+          "Main.DiffInd.G",
+          "Main.DiffInd.R",
+          "Main.GlossCol.B",
+          "Main.GlossCol.G",
+          "Main.GlossCol.R",
+          "Main.GlossDir.B",
+          "Main.GlossDir.G",
+          "Main.GlossDir.R",
+          "Main.GlossInd.B",
+          "Main.GlossInd.G",
+          "Main.GlossInd.R",
+          "Main.IndexOB.X",
+          "Main.Mist.Z",
+          "Main.Normal.X",
+          "Main.Normal.Y",
+          "Main.Normal.Z",
+          "Main.TransCol.B",
+          "Main.TransCol.G",
+          "Main.TransCol.R",
+          "Main.TransDir.B",
+          "Main.TransDir.G",
+          "Main.TransDir.R",
+          "Main.TransInd.B",
+          "Main.TransInd.G",
+          "Main.TransInd.R"
+        ],
+        "validated_output_channels": [
+          "Main.Combined.A",
+          "Main.Combined.B",
+          "Main.Combined.G",
+          "Main.Combined.R"
+        ]
+      },
+      "channels": 4,
+      "linear_max_abs": 0.0,
+      "png_max_abs": 0.0,
+      "sample_count": 32,
+      "source_unchanged": true
+    },
+    {
+      "name": "unused_nan_passes_beauty_compositor",
+      "status": "passed",
+      "method": {
+        "method": "native-weighted",
+        "output_scope": "compositor",
+        "corrected_passes": [],
+        "removed_auxiliary_channels": [],
+        "ignored_output_channels": [
+          "Main.Denoising Albedo.B",
+          "Main.Denoising Albedo.G",
+          "Main.Denoising Albedo.R",
+          "Main.Denoising Depth.Z",
+          "Main.Denoising Normal.X",
+          "Main.Denoising Normal.Y",
+          "Main.Denoising Normal.Z",
+          "Main.Depth.Z",
+          "Main.DiffCol.B",
+          "Main.DiffCol.G",
+          "Main.DiffCol.R",
+          "Main.DiffDir.B",
+          "Main.DiffDir.G",
+          "Main.DiffDir.R",
+          "Main.DiffInd.B",
+          "Main.DiffInd.G",
+          "Main.DiffInd.R",
+          "Main.GlossCol.B",
+          "Main.GlossCol.G",
+          "Main.GlossCol.R",
+          "Main.GlossDir.B",
+          "Main.GlossDir.G",
+          "Main.GlossDir.R",
+          "Main.GlossInd.B",
+          "Main.GlossInd.G",
+          "Main.GlossInd.R",
+          "Main.IndexOB.X",
+          "Main.Mist.Z",
+          "Main.Normal.X",
+          "Main.Normal.Y",
+          "Main.Normal.Z",
+          "Main.TransCol.B",
+          "Main.TransCol.G",
+          "Main.TransCol.R",
+          "Main.TransDir.B",
+          "Main.TransDir.G",
+          "Main.TransDir.R",
+          "Main.TransInd.B",
+          "Main.TransInd.G",
+          "Main.TransInd.R"
+        ],
+        "validated_output_channels": [
+          "Main.Combined.A",
+          "Main.Combined.B",
+          "Main.Combined.G",
+          "Main.Combined.R"
+        ]
+      },
+      "channels": 4,
+      "linear_max_abs": 0.0,
+      "png_max_abs": 0.0,
+      "sample_count": 32,
+      "source_unchanged": true
+    },
+    {
+      "name": "unused_nan_passes_single_input",
+      "status": "passed",
+      "method": {
+        "method": "native-weighted",
+        "output_scope": "beauty",
+        "corrected_passes": [],
+        "removed_auxiliary_channels": [],
+        "ignored_output_channels": [
+          "Main.Denoising Albedo.B",
+          "Main.Denoising Albedo.G",
+          "Main.Denoising Albedo.R",
+          "Main.Denoising Depth.Z",
+          "Main.Denoising Normal.X",
+          "Main.Denoising Normal.Y",
+          "Main.Denoising Normal.Z",
+          "Main.Depth.Z",
+          "Main.DiffCol.B",
+          "Main.DiffCol.G",
+          "Main.DiffCol.R",
+          "Main.DiffDir.B",
+          "Main.DiffDir.G",
+          "Main.DiffDir.R",
+          "Main.DiffInd.B",
+          "Main.DiffInd.G",
+          "Main.DiffInd.R",
+          "Main.GlossCol.B",
+          "Main.GlossCol.G",
+          "Main.GlossCol.R",
+          "Main.GlossDir.B",
+          "Main.GlossDir.G",
+          "Main.GlossDir.R",
+          "Main.GlossInd.B",
+          "Main.GlossInd.G",
+          "Main.GlossInd.R",
+          "Main.IndexOB.X",
+          "Main.Mist.Z",
+          "Main.Normal.X",
+          "Main.Normal.Y",
+          "Main.Normal.Z",
+          "Main.TransCol.B",
+          "Main.TransCol.G",
+          "Main.TransCol.R",
+          "Main.TransDir.B",
+          "Main.TransDir.G",
+          "Main.TransDir.R",
+          "Main.TransInd.B",
+          "Main.TransInd.G",
+          "Main.TransInd.R"
+        ],
+        "validated_output_channels": [
+          "Main.Combined.A",
+          "Main.Combined.B",
+          "Main.Combined.G",
+          "Main.Combined.R"
+        ]
+      },
+      "channels": 4,
+      "linear_max_abs": 0.0,
+      "png_max_abs": 0.0,
+      "sample_count": 25,
+      "source_unchanged": true
+    },
+    {
+      "name": "unused_infinite_light_pass_plain_png",
+      "status": "passed",
+      "method": {
+        "method": "native-weighted",
+        "output_scope": "beauty",
+        "corrected_passes": [],
+        "removed_auxiliary_channels": [],
+        "ignored_output_channels": [
+          "Main.Denoising Albedo.B",
+          "Main.Denoising Albedo.G",
+          "Main.Denoising Albedo.R",
+          "Main.Denoising Depth.Z",
+          "Main.Denoising Normal.X",
+          "Main.Denoising Normal.Y",
+          "Main.Denoising Normal.Z",
+          "Main.Depth.Z",
+          "Main.DiffCol.B",
+          "Main.DiffCol.G",
+          "Main.DiffCol.R",
+          "Main.DiffDir.B",
+          "Main.DiffDir.G",
+          "Main.DiffDir.R",
+          "Main.DiffInd.B",
+          "Main.DiffInd.G",
+          "Main.DiffInd.R",
+          "Main.GlossCol.B",
+          "Main.GlossCol.G",
+          "Main.GlossCol.R",
+          "Main.GlossDir.B",
+          "Main.GlossDir.G",
+          "Main.GlossDir.R",
+          "Main.GlossInd.B",
+          "Main.GlossInd.G",
+          "Main.GlossInd.R",
+          "Main.IndexOB.X",
+          "Main.Mist.Z",
+          "Main.Normal.X",
+          "Main.Normal.Y",
+          "Main.Normal.Z",
+          "Main.TransCol.B",
+          "Main.TransCol.G",
+          "Main.TransCol.R",
+          "Main.TransDir.B",
+          "Main.TransDir.G",
+          "Main.TransDir.R",
+          "Main.TransInd.B",
+          "Main.TransInd.G",
+          "Main.TransInd.R"
+        ],
+        "validated_output_channels": [
+          "Main.Combined.A",
+          "Main.Combined.B",
+          "Main.Combined.G",
+          "Main.Combined.R"
+        ]
+      },
+      "channels": 4,
+      "linear_max_abs": 0.0,
+      "png_max_abs": 0.0,
+      "sample_count": 32,
+      "source_unchanged": true
+    },
+    {
+      "name": "unused_nan_passes_denoised_png",
+      "status": "passed",
+      "method": {
+        "method": "native-weighted",
+        "output_scope": "beauty",
+        "corrected_passes": [],
+        "removed_auxiliary_channels": [],
+        "ignored_output_channels": [
+          "Main.Denoising Depth.Z",
+          "Main.Depth.Z",
+          "Main.DiffCol.B",
+          "Main.DiffCol.G",
+          "Main.DiffCol.R",
+          "Main.DiffDir.B",
+          "Main.DiffDir.G",
+          "Main.DiffDir.R",
+          "Main.DiffInd.B",
+          "Main.DiffInd.G",
+          "Main.DiffInd.R",
+          "Main.GlossCol.B",
+          "Main.GlossCol.G",
+          "Main.GlossCol.R",
+          "Main.GlossDir.B",
+          "Main.GlossDir.G",
+          "Main.GlossDir.R",
+          "Main.GlossInd.B",
+          "Main.GlossInd.G",
+          "Main.GlossInd.R",
+          "Main.IndexOB.X",
+          "Main.Mist.Z",
+          "Main.Normal.X",
+          "Main.Normal.Y",
+          "Main.Normal.Z",
+          "Main.TransCol.B",
+          "Main.TransCol.G",
+          "Main.TransCol.R",
+          "Main.TransDir.B",
+          "Main.TransDir.G",
+          "Main.TransDir.R",
+          "Main.TransInd.B",
+          "Main.TransInd.G",
+          "Main.TransInd.R"
+        ],
+        "validated_output_channels": [
+          "Main.Combined.A",
+          "Main.Combined.B",
+          "Main.Combined.G",
+          "Main.Combined.R",
+          "Main.Denoising Albedo.B",
+          "Main.Denoising Albedo.G",
+          "Main.Denoising Albedo.R",
+          "Main.Denoising Normal.X",
+          "Main.Denoising Normal.Y",
+          "Main.Denoising Normal.Z"
+        ]
+      },
+      "channels": 10,
+      "linear_max_abs": 0.0,
+      "png_max_abs": 0.0,
+      "sample_count": 32,
+      "source_unchanged": true
+    },
+    {
+      "name": "required_combined_nan_rejected",
+      "status": "passed",
+      "rejected_with": "Required output pass Main.Combined.R contains nan at x=7, y=1 in b-bad-beauty.exr. This result cannot be used; its invalid values were not replaced or hidden."
+    },
+    {
+      "name": "required_combined_nan_single_rejected",
+      "status": "passed",
+      "rejected_with": "Required output pass Main.Combined.R contains nan at x=7, y=1 in b-bad-beauty.exr. This result cannot be used; its invalid values were not replaced or hidden."
+    },
+    {
+      "name": "required_denoise_albedo_nan_rejected",
+      "status": "passed",
+      "rejected_with": "Required output pass Main.Denoising Albedo.R contains nan at x=7, y=1 in b-bad-albedo.exr. This result cannot be used; its invalid values were not replaced or hidden."
+    },
+    {
+      "name": "required_compositor_light_nan_rejected",
+      "status": "passed",
+      "rejected_with": "Required output pass Main.DiffDir.B contains nan at x=7, y=1 in b-bad-light.exr. This result cannot be used; its invalid values were not replaced or hidden."
+    },
+    {
+      "name": "requested_multilayer_nan_rejected",
+      "status": "passed",
+      "rejected_with": "Required output pass Main.DiffDir.B contains nan at x=7, y=1 in b-bad-light.exr. This result cannot be used; its invalid values were not replaced or hidden."
+    },
+    {
+      "name": "requested_multilayer_nan_single_rejected",
+      "status": "passed",
+      "rejected_with": "Required output pass Main.DiffDir.B contains nan at x=7, y=1 in b-bad-light.exr. This result cannot be used; its invalid values were not replaced or hidden."
+    },
+    {
+      "name": "missing_combined_r_rejected",
+      "status": "passed",
+      "rejected_with": "Missing required EXR channels: Main.Combined.R"
+    },
+    {
+      "name": "missing_denoise_albedo_g_rejected",
+      "status": "passed",
+      "rejected_with": "Missing required EXR channels: Main.Denoising Albedo.G"
+    },
+    {
+      "name": "multilayer_infinite_depth_sentinels_preserved",
+      "status": "passed",
+      "method": {
+        "method": "color-reconstructed-light-passes",
+        "output_scope": "multilayer",
+        "corrected_passes": [
+          "DiffDir",
+          "DiffInd",
+          "GlossDir",
+          "GlossInd",
+          "TransDir",
+          "TransInd"
+        ],
+        "removed_auxiliary_channels": [],
+        "ignored_output_channels": [],
+        "validated_output_channels": [
+          "Main.Combined.A",
+          "Main.Combined.B",
+          "Main.Combined.G",
+          "Main.Combined.R",
+          "Main.Denoising Albedo.B",
+          "Main.Denoising Albedo.G",
+          "Main.Denoising Albedo.R",
+          "Main.Denoising Normal.X",
+          "Main.Denoising Normal.Y",
+          "Main.Denoising Normal.Z",
+          "Main.DiffCol.B",
+          "Main.DiffCol.G",
+          "Main.DiffCol.R",
+          "Main.DiffDir.B",
+          "Main.DiffDir.G",
+          "Main.DiffDir.R",
+          "Main.DiffInd.B",
+          "Main.DiffInd.G",
+          "Main.DiffInd.R",
+          "Main.GlossCol.B",
+          "Main.GlossCol.G",
+          "Main.GlossCol.R",
+          "Main.GlossDir.B",
+          "Main.GlossDir.G",
+          "Main.GlossDir.R",
+          "Main.GlossInd.B",
+          "Main.GlossInd.G",
+          "Main.GlossInd.R",
+          "Main.Mist.Z",
+          "Main.TransCol.B",
+          "Main.TransCol.G",
+          "Main.TransCol.R",
+          "Main.TransDir.B",
+          "Main.TransDir.G",
+          "Main.TransDir.R",
+          "Main.TransInd.B",
+          "Main.TransInd.G",
+          "Main.TransInd.R"
+        ]
+      },
+      "positive_infinite_depth_components": 21,
+      "depth_values_preserved": true
+    },
+    {
+      "name": "early_validation_uses_original_output_contract",
+      "status": "passed",
+      "unused_fault_accepted": true,
+      "required_fault_rejected": "Required output pass Main.Combined.R contains nan at x=7, y=1 in b-bad-beauty.exr. This result cannot be used; its invalid values were not replaced or hidden.",
+      "original_output_contract_survives_temporary_exr_settings": true
+    },
+    {
+      "name": "clean_requested_multilayer_preserved",
+      "status": "passed",
+      "channels": 44,
+      "method": {
+        "method": "color-reconstructed-light-passes",
+        "output_scope": "multilayer",
+        "corrected_passes": [
+          "DiffDir",
+          "DiffInd",
+          "GlossDir",
+          "GlossInd",
+          "TransDir",
+          "TransInd"
+        ],
+        "removed_auxiliary_channels": [],
+        "ignored_output_channels": [],
+        "validated_output_channels": [
+          "Main.Combined.A",
+          "Main.Combined.B",
+          "Main.Combined.G",
+          "Main.Combined.R",
+          "Main.Denoising Albedo.B",
+          "Main.Denoising Albedo.G",
+          "Main.Denoising Albedo.R",
+          "Main.Denoising Normal.X",
+          "Main.Denoising Normal.Y",
+          "Main.Denoising Normal.Z",
+          "Main.DiffCol.B",
+          "Main.DiffCol.G",
+          "Main.DiffCol.R",
+          "Main.DiffDir.B",
+          "Main.DiffDir.G",
+          "Main.DiffDir.R",
+          "Main.DiffInd.B",
+          "Main.DiffInd.G",
+          "Main.DiffInd.R",
+          "Main.GlossCol.B",
+          "Main.GlossCol.G",
+          "Main.GlossCol.R",
+          "Main.GlossDir.B",
+          "Main.GlossDir.G",
+          "Main.GlossDir.R",
+          "Main.GlossInd.B",
+          "Main.GlossInd.G",
+          "Main.GlossInd.R",
+          "Main.Mist.Z",
+          "Main.TransCol.B",
+          "Main.TransCol.G",
+          "Main.TransCol.R",
+          "Main.TransDir.B",
+          "Main.TransDir.G",
+          "Main.TransDir.R",
+          "Main.TransInd.B",
+          "Main.TransInd.G",
+          "Main.TransInd.R"
+        ]
+      },
+      "combined_max_abs": 9.5367431640625e-07,
+      "native_reader_light_pass_max_abs": {
+        "DiffDir": 1.6689300537109375e-06,
+        "DiffInd": 2.384185791015625e-07,
+        "GlossDir": 5.7220458984375e-06,
+        "GlossInd": 4.76837158203125e-07,
+        "TransDir": 0.0,
+        "TransInd": 0.0
+      }
+    },
+    {
+      "name": "worker_unused_fault_commits_valid_samples",
+      "status": "passed",
+      "committed_samples": 32,
+      "parts": 1,
+      "scope": "beauty",
+      "checkpoint_validation_present": true,
+      "actual_cycles_render": true
+    },
+    {
+      "name": "worker_required_fault_never_checkpoints",
+      "status": "passed",
+      "rejected_with": "Fixture Worker production: Required output pass Main.Combined.R contains nan at x=7, y=1 in samples.exr. This result cannot be used; its invalid values were not replaced or hidden.",
+      "invalid_checkpoint_written": false,
+      "invalid_receipt_written": false,
+      "actual_cycles_render": true
+    },
+    {
+      "name": "all_original_sources_unchanged",
+      "status": "passed",
+      "source_files": 9,
+      "sha256_match": true
+    }
+  ],
+  "io_cases": [
+    {
+      "name": "silent_truncated_save_retries_without_rerender",
+      "status": "passed",
+      "renders": 1,
+      "sha256": "ac1d8f8f65ae316d34d9bd3a406e5bf0a1e44ed022bee581c06fafb895fad705",
+      "checkpoint_valid": true,
+      "save_attempts": 2,
+      "transfer_attempts": 1,
+      "reused_local_result": false
+    },
+    {
+      "name": "permanent_invalid_save_never_checkpoints",
+      "status": "passed",
+      "renders": 1,
+      "save_attempts": 2,
+      "checkpoint_written": false,
+      "invalid_result_published": false
+    },
+    {
+      "name": "partial_shared_copy_retries_without_rerender",
+      "status": "passed",
+      "renders": 1,
+      "sha256": "7ad34993499f1907bc5a9b3f7a1bf0956fb3846b9d802e9e97fbe038b953d5dc",
+      "checkpoint_valid": true,
+      "save_attempts": 1,
+      "transfer_attempts": 2,
+      "reused_local_result": false
+    },
+    {
+      "name": "exhausted_transfer_reuses_validated_local_result",
+      "status": "passed",
+      "renders_across_two_attempts": 1,
+      "retained_sha256": "2b89305f063ce86b6646d455a010c352c089b624f2b034774e10000d8e244c8b",
+      "sha256": "2b89305f063ce86b6646d455a010c352c089b624f2b034774e10000d8e244c8b",
+      "checkpoint_valid": true,
+      "save_attempts": 1,
+      "transfer_attempts": 1,
+      "reused_local_result": true
+    },
+    {
+      "name": "worker_profile_configuration_cache_isolation",
+      "status": "passed",
+      "distinct_scopes": 4,
+      "renders": 4,
+      "same_scope_retry_rendered": false,
+      "sha256": "a1dba20f80735a3004b697f420413498940c1c28e1814c2dbee3ff60788adb08"
+    },
+    {
+      "name": "native_frame_transfer_retry_avoids_rerender",
+      "status": "passed",
+      "renders_across_two_attempts": 1,
+      "files": 1,
+      "reused_local_result": true,
+      "sha256": "fac64e768d7d0518cca2fd357fda603cc45e4ac6b89893d7b3ffac3436d2cd87"
+    },
+    {
+      "name": "merge_publication_retry_reuses_final_image",
+      "status": "passed",
+      "merges_across_two_attempts": 1,
+      "composites_across_two_attempts": 1,
+      "published_sha256": "fd4b9c7fff9109346472cbb210edcd71f967212f7b9713113d358a2ee22f001e",
+      "completion_written_after_publication": true
+    }
+  ],
+  "matrix": [
+    {
+      "case": "diffuse",
+      "mode": "samples",
+      "samples": 24,
+      "source": "balanced",
+      "png_max_code_difference": 1.0,
+      "png_rms_code_difference": 0.006987712429686843,
+      "linear_max_abs_difference": 9.5367431640625e-07,
+      "combined_max_abs_difference": 9.5367431640625e-07,
+      "phases": {
+        "pilot": 0,
+        "production": 2
+      }
+    },
+    {
+      "case": "glass",
+      "mode": "samples",
+      "samples": 24,
+      "source": "balanced",
+      "png_max_code_difference": 1.0,
+      "png_rms_code_difference": 0.006987712429686843,
+      "linear_max_abs_difference": 5.960464477539062e-07,
+      "combined_max_abs_difference": 5.960464477539062e-07,
+      "phases": {
+        "pilot": 0,
+        "production": 2
+      }
+    },
+    {
+      "case": "metallic",
+      "mode": "samples",
+      "samples": 24,
+      "source": "balanced",
+      "png_max_code_difference": 0.0,
+      "png_rms_code_difference": 0.0,
+      "linear_max_abs_difference": 1.9073486328125e-06,
+      "combined_max_abs_difference": 1.9073486328125e-06,
+      "phases": {
+        "pilot": 0,
+        "production": 2
+      }
+    },
+    {
+      "case": "volume",
+      "mode": "samples",
+      "samples": 24,
+      "source": "balanced",
+      "png_max_code_difference": 0.0,
+      "png_rms_code_difference": 0.0,
+      "linear_max_abs_difference": 5.960464477539062e-07,
+      "combined_max_abs_difference": 5.960464477539062e-07,
+      "phases": {
+        "pilot": 0,
+        "production": 2
+      }
+    },
+    {
+      "case": "transparent",
+      "mode": "samples",
+      "samples": 24,
+      "source": "balanced",
+      "png_max_code_difference": 1.0,
+      "png_rms_code_difference": 0.006987712429686843,
+      "linear_max_abs_difference": 7.152557373046875e-07,
+      "combined_max_abs_difference": 7.152557373046875e-07,
+      "phases": {
+        "pilot": 0,
+        "production": 2
+      }
+    },
+    {
+      "case": "dof",
+      "mode": "samples",
+      "samples": 24,
+      "source": "balanced",
+      "png_max_code_difference": 1.0,
+      "png_rms_code_difference": 0.006987712429686843,
+      "linear_max_abs_difference": 7.152557373046875e-07,
+      "combined_max_abs_difference": 7.152557373046875e-07,
+      "phases": {
+        "pilot": 0,
+        "production": 2
+      }
+    },
+    {
+      "case": "motion_blur",
+      "mode": "samples",
+      "samples": 24,
+      "source": "balanced",
+      "png_max_code_difference": 0.0,
+      "png_rms_code_difference": 0.0,
+      "linear_max_abs_difference": 9.5367431640625e-07,
+      "combined_max_abs_difference": 9.5367431640625e-07,
+      "phases": {
+        "pilot": 0,
+        "production": 2
+      }
+    },
+    {
+      "case": "multiple_layers",
+      "mode": "samples",
+      "samples": 24,
+      "source": "balanced",
+      "png_max_code_difference": 1.0,
+      "png_rms_code_difference": 0.006987712429686843,
+      "linear_max_abs_difference": 9.5367431640625e-07,
+      "combined_max_abs_difference": 9.5367431640625e-07,
+      "phases": {
+        "pilot": 0,
+        "production": 2
+      }
+    },
+    {
+      "case": "custom_aov",
+      "mode": "samples",
+      "samples": 24,
+      "source": "balanced",
+      "png_max_code_difference": 1.0,
+      "png_rms_code_difference": 0.006987712429686843,
+      "linear_max_abs_difference": 7.152557373046875e-07,
+      "combined_max_abs_difference": 7.152557373046875e-07,
+      "phases": {
+        "pilot": 0,
+        "production": 2
+      }
+    },
+    {
+      "case": "unsafe_pass",
+      "mode": "whole",
+      "samples": 24,
+      "source": "native",
+      "png_max_code_difference": 0.0,
+      "png_rms_code_difference": 0.0
+    },
+    {
+      "case": "unsafe_adaptive",
+      "mode": "whole",
+      "samples": 24,
+      "source": "native",
+      "png_max_code_difference": 0.0,
+      "png_rms_code_difference": 0.0
+    },
+    {
+      "case": "stereo",
+      "mode": "whole",
+      "samples": 24,
+      "source": "native",
+      "views": {
+        "L": {
+          "png_max_code_difference": 0.0,
+          "png_rms_code_difference": 0.0
+        },
+        "R": {
+          "png_max_code_difference": 0.0,
+          "png_rms_code_difference": 0.0
+        }
+      }
+    },
+    {
+      "case": "compositor_only",
+      "mode": "whole",
+      "samples": 24,
+      "source": "native",
+      "png_max_code_difference": 0.0,
+      "png_rms_code_difference": 0.0
+    },
+    {
+      "case": "light_passes",
+      "mode": "samples",
+      "samples": 24,
+      "source": "balanced",
+      "png_max_code_difference": 1.0,
+      "png_rms_code_difference": 0.006987712429686843,
+      "linear_max_abs_difference": 1.9073486328125e-06,
+      "combined_max_abs_difference": 7.152557373046875e-07,
+      "phases": {
+        "pilot": 0,
+        "production": 2
+      }
+    },
+    {
+      "case": "light_passes_exr",
+      "mode": "samples",
+      "samples": 24,
+      "source": "balanced",
+      "final_exr": {
+        "linear_max_abs_difference": 2.288818359375e-05,
+        "combined_max_abs_difference": 7.152557373046875e-07,
+        "linear_channels": 55
+      },
+      "final_exr_encoding": {
+        "compression": "Compression.ZIP_COMPRESSION",
+        "channel_types": [
+          "float32"
+        ]
+      },
+      "linear_max_abs_difference": 2.288818359375e-05,
+      "combined_max_abs_difference": 7.152557373046875e-07,
+      "phases": {
+        "pilot": 0,
+        "production": 2
+      }
+    },
+    {
+      "case": "light_passes_layers",
+      "mode": "samples",
+      "samples": 24,
+      "source": "balanced",
+      "png_max_code_difference": 1.0,
+      "png_rms_code_difference": 0.006987712429686843,
+      "linear_max_abs_difference": 7.152557373046875e-07,
+      "combined_max_abs_difference": 7.152557373046875e-07,
+      "phases": {
+        "pilot": 0,
+        "production": 2
+      }
+    },
+    {
+      "case": "light_passes_denoise",
+      "mode": "samples",
+      "samples": 24,
+      "source": "balanced",
+      "png_max_code_difference": 0.0,
+      "png_rms_code_difference": 0.0,
+      "linear_max_abs_difference": 1.0728836059570312e-06,
+      "combined_max_abs_difference": 5.960464477539062e-07,
+      "phases": {
+        "pilot": 0,
+        "production": 2
+      }
+    },
+    {
+      "case": "light_passes_zero",
+      "mode": "samples",
+      "samples": 24,
+      "source": "balanced",
+      "png_max_code_difference": 0.0,
+      "png_rms_code_difference": 0.0,
+      "linear_max_abs_difference": 3.5762786865234375e-07,
+      "combined_max_abs_difference": 3.5762786865234375e-07,
+      "phases": {
+        "pilot": 0,
+        "production": 2
+      }
+    },
+    {
+      "case": "light_passes_black",
+      "mode": "samples",
+      "samples": 24,
+      "source": "balanced",
+      "png_max_code_difference": 0.0,
+      "png_rms_code_difference": 0.0,
+      "linear_max_abs_difference": 2.384185791015625e-07,
+      "combined_max_abs_difference": 2.384185791015625e-07,
+      "phases": {
+        "pilot": 0,
+        "production": 2
+      }
+    },
+    {
+      "case": "layer_dot",
+      "mode": "samples",
+      "samples": 24,
+      "source": "balanced",
+      "png_max_code_difference": 1.0,
+      "png_rms_code_difference": 0.006987712429686843,
+      "linear_max_abs_difference": 1.9073486328125e-06,
+      "combined_max_abs_difference": 7.152557373046875e-07,
+      "phases": {
+        "pilot": 0,
+        "production": 2
+      }
+    },
+    {
+      "case": "multilayer_compositor",
+      "mode": "whole",
+      "samples": 24,
+      "source": "native",
+      "final_exr": {
+        "linear_max_abs_difference": 0.0,
+        "combined_max_abs_difference": 0.0,
+        "linear_channels": 23
+      },
+      "final_exr_encoding": {
+        "compression": "Compression.ZIP_COMPRESSION",
+        "channel_types": [
+          "float32"
+        ]
+      }
+    },
+    {
+      "case": "denoised_multilayer",
+      "mode": "whole",
+      "samples": 24,
+      "source": "native",
+      "final_exr": {
+        "linear_max_abs_difference": 0.0,
+        "combined_max_abs_difference": 0.0,
+        "linear_channels": 23
+      },
+      "final_exr_encoding": {
+        "compression": "Compression.ZIP_COMPRESSION",
+        "channel_types": [
+          "float32"
+        ]
+      }
+    },
+    {
+      "case": "panoramic",
+      "mode": "samples",
+      "samples": 24,
+      "source": "balanced",
+      "png_max_code_difference": 0.0,
+      "png_rms_code_difference": 0.0,
+      "linear_max_abs_difference": 3.5762786865234375e-07,
+      "combined_max_abs_difference": 3.5762786865234375e-07,
+      "phases": {
+        "pilot": 0,
+        "production": 2
+      }
+    },
+    {
+      "case": "orthographic",
+      "mode": "samples",
+      "samples": 24,
+      "source": "balanced",
+      "png_max_code_difference": 0.0,
+      "png_rms_code_difference": 0.0,
+      "linear_max_abs_difference": 7.152557373046875e-07,
+      "combined_max_abs_difference": 7.152557373046875e-07,
+      "phases": {
+        "pilot": 0,
+        "production": 2
+      }
+    },
+    {
+      "case": "packed_texture",
+      "mode": "samples",
+      "samples": 24,
+      "source": "balanced",
+      "png_max_code_difference": 1.0,
+      "png_rms_code_difference": 0.006987712429686843,
+      "linear_max_abs_difference": 4.76837158203125e-07,
+      "combined_max_abs_difference": 4.76837158203125e-07,
+      "phases": {
+        "pilot": 0,
+        "production": 2
+      }
+    },
+    {
+      "case": "light_groups",
+      "mode": "samples",
+      "samples": 24,
+      "source": "balanced",
+      "png_max_code_difference": 1.0,
+      "png_rms_code_difference": 0.006987712429686843,
+      "linear_max_abs_difference": 7.152557373046875e-07,
+      "combined_max_abs_difference": 7.152557373046875e-07,
+      "phases": {
+        "pilot": 0,
+        "production": 2
+      }
+    },
+    {
+      "case": "multilayer_half",
+      "mode": "whole",
+      "samples": 24,
+      "source": "native",
+      "final_exr": {
+        "linear_max_abs_difference": 0.0,
+        "combined_max_abs_difference": 0.0,
+        "linear_channels": 15
+      },
+      "final_exr_encoding": {
+        "compression": "Compression.PIZ_COMPRESSION",
+        "channel_types": [
+          "float16",
+          "float32"
+        ]
+      }
+    },
+    {
+      "case": "cold",
+      "mode": "samples",
+      "samples": 128,
+      "source": "calibration",
+      "png_max_code_difference": 1.0,
+      "png_rms_code_difference": 0.004784159653873394,
+      "linear_max_abs_difference": 2.384185791015625e-06,
+      "combined_max_abs_difference": 2.384185791015625e-06,
+      "phases": {
+        "pilot": 2,
+        "production": 2
+      }
+    },
+    {
+      "case": "warm",
+      "mode": "samples",
+      "samples": 128,
+      "source": "history",
+      "png_max_code_difference": 1.0,
+      "png_rms_code_difference": 0.00390625,
+      "linear_max_abs_difference": 2.384185791015625e-06,
+      "combined_max_abs_difference": 2.384185791015625e-06,
+      "phases": {
+        "pilot": 0,
+        "production": 2
+      }
+    },
+    {
+      "case": "warm_delayed",
+      "mode": "samples",
+      "samples": 128,
+      "source": "history",
+      "png_max_code_difference": 1.0,
+      "png_rms_code_difference": 0.00390625,
+      "linear_max_abs_difference": 2.384185791015625e-06,
+      "combined_max_abs_difference": 2.384185791015625e-06,
+      "phases": {
+        "pilot": 0,
+        "production": 2
+      }
+    },
+    {
+      "case": "profile_change",
+      "mode": "samples",
+      "samples": 128,
+      "source": "calibration",
+      "png_max_code_difference": 1.0,
+      "png_rms_code_difference": 0.00390625,
+      "linear_max_abs_difference": 2.384185791015625e-06,
+      "combined_max_abs_difference": 2.384185791015625e-06,
+      "phases": {
+        "pilot": 1,
+        "production": 2
+      }
+    },
+    {
+      "case": "cut",
+      "mode": "samples",
+      "samples": 128,
+      "source": "calibration",
+      "png_max_code_difference": 1.0,
+      "png_rms_code_difference": 0.001594719884624465,
+      "linear_max_abs_difference": 1.9073486328125e-06,
+      "combined_max_abs_difference": 1.9073486328125e-06,
+      "phases": {
+        "pilot": 2,
+        "production": 2
+      }
+    },
+    {
+      "case": "native_animation",
+      "mode": "whole",
+      "samples": 24,
+      "source": null,
+      "png_max_code_difference": 0.0,
+      "png_rms_code_difference": 0.0
+    }
+  ],
+  "native": [
+    {
+      "case": "png",
+      "comparisons": [
+        {
+          "format": "PNG",
+          "width": 48,
+          "height": 32,
+          "bit_depth": 8,
+          "pixels_exact": true
+        }
+      ],
+      "side_comparisons": [],
+      "status": "passed"
+    },
+    {
+      "case": "png16",
+      "comparisons": [
+        {
+          "format": "PNG",
+          "width": 48,
+          "height": 32,
+          "bit_depth": 16,
+          "pixels_exact": true
+        }
+      ],
+      "side_comparisons": [],
+      "status": "passed"
+    },
+    {
+      "case": "jpeg",
+      "comparisons": [
+        {
+          "format": "JPEG",
+          "width": 48,
+          "height": 32,
+          "pixels_exact": true
+        }
+      ],
+      "side_comparisons": [],
+      "status": "passed"
+    },
+    {
+      "case": "exr_half_piz",
+      "comparisons": [
+        {
+          "format": "EXR",
+          "compression": "Compression.PIZ_COMPRESSION",
+          "channel_types": [
+            "float16"
+          ],
+          "channels": 4,
+          "pixels_exact": true
+        }
+      ],
+      "side_comparisons": [],
+      "status": "passed"
+    },
+    {
+      "case": "multilayer_half_piz",
+      "comparisons": [
+        {
+          "format": "EXR",
+          "compression": "Compression.PIZ_COMPRESSION",
+          "channel_types": [
+            "float16",
+            "float32"
+          ],
+          "channels": 15,
+          "pixels_exact": true
+        }
+      ],
+      "side_comparisons": [],
+      "status": "passed"
+    },
+    {
+      "case": "stereo",
+      "comparisons": [
+        {
+          "format": "PNG",
+          "width": 48,
+          "height": 32,
+          "bit_depth": 8,
+          "pixels_exact": true
+        },
+        {
+          "format": "PNG",
+          "width": 48,
+          "height": 32,
+          "bit_depth": 8,
+          "pixels_exact": true
+        }
+      ],
+      "side_comparisons": [],
+      "status": "passed"
+    },
+    {
+      "case": "cropped_border",
+      "comparisons": [
+        {
+          "format": "PNG",
+          "width": 24,
+          "height": 16,
+          "bit_depth": 8,
+          "pixels_exact": true
+        }
+      ],
+      "side_comparisons": [],
+      "status": "passed"
+    },
+    {
+      "case": "compositor_file_output",
+      "comparisons": [
+        {
+          "format": "PNG",
+          "width": 48,
+          "height": 32,
+          "bit_depth": 8,
+          "pixels_exact": true
+        }
+      ],
+      "side_comparisons": [
+        {
+          "format": "PNG",
+          "width": 48,
+          "height": 32,
+          "bit_depth": 8,
+          "pixels_exact": true
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "case": "two_frame_sequence",
+      "comparisons": [
+        {
+          "format": "PNG",
+          "width": 48,
+          "height": 32,
+          "bit_depth": 8,
+          "pixels_exact": true
+        },
+        {
+          "format": "PNG",
+          "width": 48,
+          "height": 32,
+          "bit_depth": 8,
+          "pixels_exact": true
+        }
+      ],
+      "side_comparisons": [],
+      "status": "passed"
+    },
+    {
+      "case": "stereo_save_retry",
+      "comparisons": [
+        {
+          "format": "PNG",
+          "width": 48,
+          "height": 32,
+          "bit_depth": 8,
+          "pixels_exact": true
+        },
+        {
+          "format": "PNG",
+          "width": 48,
+          "height": 32,
+          "bit_depth": 8,
+          "pixels_exact": true
+        }
+      ],
+      "side_comparisons": [],
+      "status": "passed"
+    },
+    {
+      "case": "cropped_border_save_retry",
+      "comparisons": [
+        {
+          "format": "PNG",
+          "width": 24,
+          "height": 16,
+          "bit_depth": 8,
+          "pixels_exact": true
+        }
+      ],
+      "side_comparisons": [],
+      "status": "passed"
+    },
+    {
+      "case": "stereo_multiview_exr",
+      "comparisons": [
+        {
+          "format": "EXR",
+          "compression": "Compression.ZIP_COMPRESSION",
+          "channel_types": [
+            "float32"
+          ],
+          "channels": 30,
+          "pixels_exact": true
+        }
+      ],
+      "side_comparisons": [],
+      "status": "passed"
+    },
+    {
+      "case": "viewer_only",
+      "comparisons": [
+        {
+          "format": "PNG",
+          "width": 48,
+          "height": 32,
+          "bit_depth": 8,
+          "pixels_exact": true
+        }
+      ],
+      "side_comparisons": [],
+      "status": "passed"
+    }
+  ],
+  "light_pass_proof": [
+    {
+      "case": "diffuse",
+      "passes": [
+        {
+          "pass": "DiffDir",
+          "naive_max_abs": 0.27774107456207275,
+          "corrected_max_abs": 1.6689300537109375e-06
+        },
+        {
+          "pass": "DiffInd",
+          "naive_max_abs": 0.0909860054962337,
+          "corrected_max_abs": 2.384185791015625e-07
+        },
+        {
+          "pass": "GlossDir",
+          "naive_max_abs": 0.2788438694551587,
+          "corrected_max_abs": 7.62939453125e-06
+        },
+        {
+          "pass": "GlossInd",
+          "naive_max_abs": 0.03948062181007117,
+          "corrected_max_abs": 4.76837158203125e-07
+        },
+        {
+          "pass": "TransDir",
+          "naive_max_abs": 0.0,
+          "corrected_max_abs": 0.0
+        },
+        {
+          "pass": "TransInd",
+          "naive_max_abs": 0.0,
+          "corrected_max_abs": 0.0
+        }
+      ]
+    },
+    {
+      "case": "glass",
+      "passes": [
+        {
+          "pass": "DiffDir",
+          "naive_max_abs": 0.5314727779477835,
+          "corrected_max_abs": 9.5367431640625e-07
+        },
+        {
+          "pass": "DiffInd",
+          "naive_max_abs": 0.8430377542972565,
+          "corrected_max_abs": 4.76837158203125e-07
+        },
+        {
+          "pass": "GlossDir",
+          "naive_max_abs": 0.2788438694551587,
+          "corrected_max_abs": 7.62939453125e-06
+        },
+        {
+          "pass": "GlossInd",
+          "naive_max_abs": 0.05566187662770972,
+          "corrected_max_abs": 4.76837158203125e-07
+        },
+        {
+          "pass": "TransDir",
+          "naive_max_abs": 1.0084015693578863e-06,
+          "corrected_max_abs": 9.030492122974465e-07
+        },
+        {
+          "pass": "TransInd",
+          "naive_max_abs": 1.4548863284289837,
+          "corrected_max_abs": 4.76837158203125e-07
+        }
+      ]
+    },
+    {
+      "case": "metallic",
+      "passes": [
+        {
+          "pass": "DiffDir",
+          "naive_max_abs": 0.7464569732546806,
+          "corrected_max_abs": 1.430511474609375e-06
+        },
+        {
+          "pass": "DiffInd",
+          "naive_max_abs": 0.18071155343204737,
+          "corrected_max_abs": 2.384185791015625e-07
+        },
+        {
+          "pass": "GlossDir",
+          "naive_max_abs": 0.2788438694551587,
+          "corrected_max_abs": 5.7220458984375e-06
+        },
+        {
+          "pass": "GlossInd",
+          "naive_max_abs": 0.036217939923517406,
+          "corrected_max_abs": 1.430511474609375e-06
+        },
+        {
+          "pass": "TransDir",
+          "naive_max_abs": 0.0,
+          "corrected_max_abs": 0.0
+        },
+        {
+          "pass": "TransInd",
+          "naive_max_abs": 0.0,
+          "corrected_max_abs": 0.0
+        }
+      ]
+    },
+    {
+      "case": "volume",
+      "passes": [
+        {
+          "pass": "DiffDir",
+          "naive_max_abs": 0.24854179937392473,
+          "corrected_max_abs": 9.5367431640625e-07
+        },
+        {
+          "pass": "DiffInd",
+          "naive_max_abs": 0.10255868127569556,
+          "corrected_max_abs": 2.384185791015625e-07
+        },
+        {
+          "pass": "GlossDir",
+          "naive_max_abs": 0.629234179854393,
+          "corrected_max_abs": 4.76837158203125e-06
+        },
+        {
+          "pass": "GlossInd",
+          "naive_max_abs": 0.08201622939668596,
+          "corrected_max_abs": 4.76837158203125e-07
+        },
+        {
+          "pass": "TransDir",
+          "naive_max_abs": 0.0,
+          "corrected_max_abs": 0.0
+        },
+        {
+          "pass": "TransInd",
+          "naive_max_abs": 0.0,
+          "corrected_max_abs": 0.0
+        }
+      ]
+    },
+    {
+      "case": "transparent",
+      "passes": [
+        {
+          "pass": "DiffDir",
+          "naive_max_abs": 0.27774110063910484,
+          "corrected_max_abs": 1.9073486328125e-06
+        },
+        {
+          "pass": "DiffInd",
+          "naive_max_abs": 0.09098596638068557,
+          "corrected_max_abs": 2.384185791015625e-07
+        },
+        {
+          "pass": "GlossDir",
+          "naive_max_abs": 0.2788438694551587,
+          "corrected_max_abs": 3.814697265625e-06
+        },
+        {
+          "pass": "GlossInd",
+          "naive_max_abs": 0.03948062181007117,
+          "corrected_max_abs": 4.76837158203125e-07
+        },
+        {
+          "pass": "TransDir",
+          "naive_max_abs": 0.0,
+          "corrected_max_abs": 0.0
+        },
+        {
+          "pass": "TransInd",
+          "naive_max_abs": 0.0,
+          "corrected_max_abs": 0.0
+        }
+      ]
+    },
+    {
+      "case": "dof",
+      "passes": [
+        {
+          "pass": "DiffDir",
+          "naive_max_abs": 0.277517456561327,
+          "corrected_max_abs": 1.430511474609375e-06
+        },
+        {
+          "pass": "DiffInd",
+          "naive_max_abs": 0.09094705060124397,
+          "corrected_max_abs": 2.682209014892578e-07
+        },
+        {
+          "pass": "GlossDir",
+          "naive_max_abs": 0.2500694477930665,
+          "corrected_max_abs": 5.7220458984375e-06
+        },
+        {
+          "pass": "GlossInd",
+          "naive_max_abs": 0.04455293374485336,
+          "corrected_max_abs": 4.172325134277344e-07
+        },
+        {
+          "pass": "TransDir",
+          "naive_max_abs": 0.0,
+          "corrected_max_abs": 0.0
+        },
+        {
+          "pass": "TransInd",
+          "naive_max_abs": 0.0,
+          "corrected_max_abs": 0.0
+        }
+      ]
+    },
+    {
+      "case": "motion_blur",
+      "passes": [
+        {
+          "pass": "DiffDir",
+          "naive_max_abs": 0.24854179937392473,
+          "corrected_max_abs": 1.6689300537109375e-06
+        },
+        {
+          "pass": "DiffInd",
+          "naive_max_abs": 0.06177273322828114,
+          "corrected_max_abs": 2.980232238769531e-07
+        },
+        {
+          "pass": "GlossDir",
+          "naive_max_abs": 0.2788438694551587,
+          "corrected_max_abs": 3.814697265625e-06
+        },
+        {
+          "pass": "GlossInd",
+          "naive_max_abs": 0.06258590519428253,
+          "corrected_max_abs": 5.960464477539062e-07
+        },
+        {
+          "pass": "TransDir",
+          "naive_max_abs": 0.0,
+          "corrected_max_abs": 0.0
+        },
+        {
+          "pass": "TransInd",
+          "naive_max_abs": 0.0,
+          "corrected_max_abs": 0.0
+        }
+      ]
+    },
+    {
+      "case": "zero_channels",
+      "passes": [
+        {
+          "pass": "DiffDir",
+          "naive_max_abs": 0.10590657517059299,
+          "corrected_max_abs": 1.1920928955078125e-06
+        },
+        {
+          "pass": "DiffInd",
+          "naive_max_abs": 0.007775056175887585,
+          "corrected_max_abs": 2.384185791015625e-07
+        },
+        {
+          "pass": "GlossDir",
+          "naive_max_abs": 0.2022618195042014,
+          "corrected_max_abs": 5.7220458984375e-06
+        },
+        {
+          "pass": "GlossInd",
+          "naive_max_abs": 0.018405259761493653,
+          "corrected_max_abs": 2.384185791015625e-07
+        },
+        {
+          "pass": "TransDir",
+          "naive_max_abs": 0.0,
+          "corrected_max_abs": 0.0
+        },
+        {
+          "pass": "TransInd",
+          "naive_max_abs": 0.0,
+          "corrected_max_abs": 0.0
+        }
+      ]
+    },
+    {
+      "case": "black",
+      "passes": [
+        {
+          "pass": "DiffDir",
+          "naive_max_abs": 0.0,
+          "corrected_max_abs": 0.0
+        },
+        {
+          "pass": "DiffInd",
+          "naive_max_abs": 0.0,
+          "corrected_max_abs": 0.0
+        },
+        {
+          "pass": "GlossDir",
+          "naive_max_abs": 0.1714691868983209,
+          "corrected_max_abs": 5.7220458984375e-06
+        },
+        {
+          "pass": "GlossInd",
+          "naive_max_abs": 0.0016657993546687067,
+          "corrected_max_abs": 1.4901161193847656e-07
+        },
+        {
+          "pass": "TransDir",
+          "naive_max_abs": 0.0,
+          "corrected_max_abs": 0.0
+        },
+        {
+          "pass": "TransInd",
+          "naive_max_abs": 0.0,
+          "corrected_max_abs": 0.0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,926 @@
+[
+  {
+    "case": "diffuse",
+    "mode": "samples",
+    "samples": 24,
+    "frame": 1,
+    "source": "balanced",
+    "output_directory": "job_diffuse_efb89fc9",
+    "png_max_code_difference": 0.0,
+    "png_rms_code_difference": 0.0,
+    "linear_max_abs_difference": 7.152557373046875e-07,
+    "combined_max_abs_difference": 7.152557373046875e-07,
+    "linear_channels": 4,
+    "parts": 2,
+    "calibration": null,
+    "phases": {
+      "pilot": 0,
+      "production": 2
+    },
+    "merge": {
+      "corrected_passes": [],
+      "ignored_output_channels": [
+        "Main.Denoising Albedo.B",
+        "Main.Denoising Albedo.G",
+        "Main.Denoising Albedo.R",
+        "Main.Denoising Depth.Z",
+        "Main.Denoising Normal.X",
+        "Main.Denoising Normal.Y",
+        "Main.Denoising Normal.Z",
+        "Main.Depth.Z",
+        "Main.Normal.X",
+        "Main.Normal.Y",
+        "Main.Normal.Z"
+      ],
+      "method": "native-weighted",
+      "output_scope": "compositor",
+      "removed_auxiliary_channels": [],
+      "validated_output_channels": [
+        "Main.Combined.A",
+        "Main.Combined.B",
+        "Main.Combined.G",
+        "Main.Combined.R"
+      ]
+    }
+  },
+  {
+    "case": "glass",
+    "mode": "samples",
+    "samples": 24,
+    "frame": 1,
+    "source": "balanced",
+    "output_directory": "job_glass_54bb84f6",
+    "png_max_code_difference": 0.0,
+    "png_rms_code_difference": 0.0,
+    "linear_max_abs_difference": 4.76837158203125e-07,
+    "combined_max_abs_difference": 4.76837158203125e-07,
+    "linear_channels": 10,
+    "parts": 2,
+    "calibration": null,
+    "phases": {
+      "pilot": 0,
+      "production": 2
+    },
+    "merge": {
+      "corrected_passes": [],
+      "ignored_output_channels": [
+        "Main.Denoising Depth.Z",
+        "Main.Depth.Z",
+        "Main.Normal.X",
+        "Main.Normal.Y",
+        "Main.Normal.Z"
+      ],
+      "method": "native-weighted",
+      "output_scope": "compositor",
+      "removed_auxiliary_channels": [],
+      "validated_output_channels": [
+        "Main.Combined.A",
+        "Main.Combined.B",
+        "Main.Combined.G",
+        "Main.Combined.R",
+        "Main.Denoising Albedo.B",
+        "Main.Denoising Albedo.G",
+        "Main.Denoising Albedo.R",
+        "Main.Denoising Normal.X",
+        "Main.Denoising Normal.Y",
+        "Main.Denoising Normal.Z"
+      ]
+    }
+  },
+  {
+    "case": "volume",
+    "mode": "samples",
+    "samples": 24,
+    "frame": 1,
+    "source": "balanced",
+    "output_directory": "job_volume_b065c1c2",
+    "png_max_code_difference": 0.0,
+    "png_rms_code_difference": 0.0,
+    "linear_max_abs_difference": 4.76837158203125e-07,
+    "combined_max_abs_difference": 4.76837158203125e-07,
+    "linear_channels": 4,
+    "parts": 2,
+    "calibration": null,
+    "phases": {
+      "pilot": 0,
+      "production": 2
+    },
+    "merge": {
+      "corrected_passes": [],
+      "ignored_output_channels": [
+        "Main.Denoising Albedo.B",
+        "Main.Denoising Albedo.G",
+        "Main.Denoising Albedo.R",
+        "Main.Denoising Depth.Z",
+        "Main.Denoising Normal.X",
+        "Main.Denoising Normal.Y",
+        "Main.Denoising Normal.Z",
+        "Main.Depth.Z",
+        "Main.Normal.X",
+        "Main.Normal.Y",
+        "Main.Normal.Z",
+        "Main.VolumeDir.B",
+        "Main.VolumeDir.G",
+        "Main.VolumeDir.R",
+        "Main.VolumeInd.B",
+        "Main.VolumeInd.G",
+        "Main.VolumeInd.R"
+      ],
+      "method": "native-weighted",
+      "output_scope": "compositor",
+      "removed_auxiliary_channels": [],
+      "validated_output_channels": [
+        "Main.Combined.A",
+        "Main.Combined.B",
+        "Main.Combined.G",
+        "Main.Combined.R"
+      ]
+    }
+  },
+  {
+    "case": "transparent",
+    "mode": "samples",
+    "samples": 24,
+    "frame": 1,
+    "source": "balanced",
+    "output_directory": "job_transparent_a851a198",
+    "png_max_code_difference": 0.0,
+    "png_rms_code_difference": 0.0,
+    "linear_max_abs_difference": 8.344650268554688e-07,
+    "combined_max_abs_difference": 8.344650268554688e-07,
+    "linear_channels": 4,
+    "parts": 2,
+    "calibration": null,
+    "phases": {
+      "pilot": 0,
+      "production": 2
+    },
+    "merge": {
+      "corrected_passes": [],
+      "ignored_output_channels": [
+        "Main.Denoising Albedo.B",
+        "Main.Denoising Albedo.G",
+        "Main.Denoising Albedo.R",
+        "Main.Denoising Depth.Z",
+        "Main.Denoising Normal.X",
+        "Main.Denoising Normal.Y",
+        "Main.Denoising Normal.Z",
+        "Main.Depth.Z",
+        "Main.Normal.X",
+        "Main.Normal.Y",
+        "Main.Normal.Z"
+      ],
+      "method": "native-weighted",
+      "output_scope": "compositor",
+      "removed_auxiliary_channels": [],
+      "validated_output_channels": [
+        "Main.Combined.A",
+        "Main.Combined.B",
+        "Main.Combined.G",
+        "Main.Combined.R"
+      ]
+    }
+  },
+  {
+    "case": "multiple_layers",
+    "mode": "samples",
+    "samples": 24,
+    "frame": 1,
+    "source": "balanced",
+    "output_directory": "job_multiple_layers_bfb13306",
+    "png_max_code_difference": 0.0,
+    "png_rms_code_difference": 0.0,
+    "linear_max_abs_difference": 8.344650268554688e-07,
+    "combined_max_abs_difference": 8.344650268554688e-07,
+    "linear_channels": 8,
+    "parts": 2,
+    "calibration": null,
+    "phases": {
+      "pilot": 0,
+      "production": 2
+    },
+    "merge": {
+      "corrected_passes": [],
+      "ignored_output_channels": [
+        "Main.Denoising Albedo.B",
+        "Main.Denoising Albedo.G",
+        "Main.Denoising Albedo.R",
+        "Main.Denoising Depth.Z",
+        "Main.Denoising Normal.X",
+        "Main.Denoising Normal.Y",
+        "Main.Denoising Normal.Z",
+        "Main.Depth.Z",
+        "Main.Normal.X",
+        "Main.Normal.Y",
+        "Main.Normal.Z"
+      ],
+      "method": "native-weighted",
+      "output_scope": "compositor",
+      "removed_auxiliary_channels": [],
+      "validated_output_channels": [
+        "Main.Combined.A",
+        "Main.Combined.B",
+        "Main.Combined.G",
+        "Main.Combined.R",
+        "Second.Combined.A",
+        "Second.Combined.B",
+        "Second.Combined.G",
+        "Second.Combined.R"
+      ]
+    }
+  },
+  {
+    "case": "custom_aov",
+    "mode": "samples",
+    "samples": 24,
+    "frame": 1,
+    "source": "balanced",
+    "output_directory": "job_custom_aov_c16ec421",
+    "png_max_code_difference": 0.0,
+    "png_rms_code_difference": 0.0,
+    "linear_max_abs_difference": 8.344650268554688e-07,
+    "combined_max_abs_difference": 8.344650268554688e-07,
+    "linear_channels": 4,
+    "parts": 2,
+    "calibration": null,
+    "phases": {
+      "pilot": 0,
+      "production": 2
+    },
+    "merge": {
+      "corrected_passes": [],
+      "ignored_output_channels": [
+        "Main.Custom.A",
+        "Main.Custom.B",
+        "Main.Custom.G",
+        "Main.Custom.R",
+        "Main.Denoising Albedo.B",
+        "Main.Denoising Albedo.G",
+        "Main.Denoising Albedo.R",
+        "Main.Denoising Depth.Z",
+        "Main.Denoising Normal.X",
+        "Main.Denoising Normal.Y",
+        "Main.Denoising Normal.Z",
+        "Main.Depth.Z",
+        "Main.Normal.X",
+        "Main.Normal.Y",
+        "Main.Normal.Z"
+      ],
+      "method": "native-weighted",
+      "output_scope": "compositor",
+      "removed_auxiliary_channels": [],
+      "validated_output_channels": [
+        "Main.Combined.A",
+        "Main.Combined.B",
+        "Main.Combined.G",
+        "Main.Combined.R"
+      ]
+    }
+  },
+  {
+    "case": "light_passes",
+    "mode": "samples",
+    "samples": 24,
+    "frame": 1,
+    "source": "balanced",
+    "output_directory": "job_light_passes_7470e780",
+    "png_max_code_difference": 0.0,
+    "png_rms_code_difference": 0.0,
+    "linear_max_abs_difference": 1.430511474609375e-06,
+    "combined_max_abs_difference": 7.152557373046875e-07,
+    "linear_channels": 7,
+    "parts": 2,
+    "calibration": null,
+    "phases": {
+      "pilot": 0,
+      "production": 2
+    },
+    "merge": {
+      "corrected_passes": [
+        "DiffDir"
+      ],
+      "ignored_output_channels": [
+        "Main.Denoising Albedo.B",
+        "Main.Denoising Albedo.G",
+        "Main.Denoising Albedo.R",
+        "Main.Denoising Depth.Z",
+        "Main.Denoising Normal.X",
+        "Main.Denoising Normal.Y",
+        "Main.Denoising Normal.Z",
+        "Main.Depth.Z",
+        "Main.DiffInd.B",
+        "Main.DiffInd.G",
+        "Main.DiffInd.R",
+        "Main.GlossCol.B",
+        "Main.GlossCol.G",
+        "Main.GlossCol.R",
+        "Main.GlossDir.B",
+        "Main.GlossDir.G",
+        "Main.GlossDir.R",
+        "Main.GlossInd.B",
+        "Main.GlossInd.G",
+        "Main.GlossInd.R",
+        "Main.Normal.X",
+        "Main.Normal.Y",
+        "Main.Normal.Z",
+        "Main.TransCol.B",
+        "Main.TransCol.G",
+        "Main.TransCol.R",
+        "Main.TransDir.B",
+        "Main.TransDir.G",
+        "Main.TransDir.R",
+        "Main.TransInd.B",
+        "Main.TransInd.G",
+        "Main.TransInd.R"
+      ],
+      "method": "color-reconstructed-light-passes",
+      "output_scope": "compositor",
+      "removed_auxiliary_channels": [
+        "Main.DiffCol.B",
+        "Main.DiffCol.G",
+        "Main.DiffCol.R"
+      ],
+      "validated_output_channels": [
+        "Main.Combined.A",
+        "Main.Combined.B",
+        "Main.Combined.G",
+        "Main.Combined.R",
+        "Main.DiffDir.B",
+        "Main.DiffDir.G",
+        "Main.DiffDir.R"
+      ]
+    }
+  },
+  {
+    "case": "light_passes_exr",
+    "mode": "samples",
+    "samples": 24,
+    "frame": 1,
+    "source": "balanced",
+    "output_directory": "job_light_passes_exr_8d7734f7",
+    "final_exr": {
+      "linear_max_abs_difference": 2.288818359375e-05,
+      "combined_max_abs_difference": 7.152557373046875e-07,
+      "linear_channels": 55
+    },
+    "final_exr_encoding": {
+      "compression": "Compression.ZIP_COMPRESSION",
+      "channel_types": [
+        "float32"
+      ]
+    },
+    "linear_max_abs_difference": 2.288818359375e-05,
+    "combined_max_abs_difference": 7.152557373046875e-07,
+    "linear_channels": 55,
+    "parts": 2,
+    "calibration": null,
+    "phases": {
+      "pilot": 0,
+      "production": 2
+    },
+    "merge": {
+      "corrected_passes": [
+        "DiffDir",
+        "DiffInd",
+        "GlossDir",
+        "GlossInd",
+        "TransDir",
+        "TransInd"
+      ],
+      "ignored_output_channels": [],
+      "method": "color-reconstructed-light-passes",
+      "output_scope": "multilayer",
+      "removed_auxiliary_channels": [
+        "Main.DiffCol.B",
+        "Main.DiffCol.G",
+        "Main.DiffCol.R",
+        "Main.GlossCol.B",
+        "Main.GlossCol.G",
+        "Main.GlossCol.R",
+        "Main.TransCol.B",
+        "Main.TransCol.G",
+        "Main.TransCol.R",
+        "Second.DiffCol.B",
+        "Second.DiffCol.G",
+        "Second.DiffCol.R",
+        "Second.GlossCol.B",
+        "Second.GlossCol.G",
+        "Second.GlossCol.R",
+        "Second.TransCol.B",
+        "Second.TransCol.G",
+        "Second.TransCol.R"
+      ],
+      "validated_output_channels": [
+        "Main.Combined.A",
+        "Main.Combined.B",
+        "Main.Combined.G",
+        "Main.Combined.R",
+        "Main.Denoising Albedo.B",
+        "Main.Denoising Albedo.G",
+        "Main.Denoising Albedo.R",
+        "Main.Denoising Normal.X",
+        "Main.Denoising Normal.Y",
+        "Main.Denoising Normal.Z",
+        "Main.DiffDir.B",
+        "Main.DiffDir.G",
+        "Main.DiffDir.R",
+        "Main.DiffInd.B",
+        "Main.DiffInd.G",
+        "Main.DiffInd.R",
+        "Main.GlossDir.B",
+        "Main.GlossDir.G",
+        "Main.GlossDir.R",
+        "Main.GlossInd.B",
+        "Main.GlossInd.G",
+        "Main.GlossInd.R",
+        "Main.TransDir.B",
+        "Main.TransDir.G",
+        "Main.TransDir.R",
+        "Main.TransInd.B",
+        "Main.TransInd.G",
+        "Main.TransInd.R",
+        "Second.Combined.A",
+        "Second.Combined.B",
+        "Second.Combined.G",
+        "Second.Combined.R",
+        "Second.DiffDir.B",
+        "Second.DiffDir.G",
+        "Second.DiffDir.R",
+        "Second.DiffInd.B",
+        "Second.DiffInd.G",
+        "Second.DiffInd.R",
+        "Second.GlossDir.B",
+        "Second.GlossDir.G",
+        "Second.GlossDir.R",
+        "Second.GlossInd.B",
+        "Second.GlossInd.G",
+        "Second.GlossInd.R",
+        "Second.TransDir.B",
+        "Second.TransDir.G",
+        "Second.TransDir.R",
+        "Second.TransInd.B",
+        "Second.TransInd.G",
+        "Second.TransInd.R"
+      ]
+    }
+  },
+  {
+    "case": "light_passes_denoise",
+    "mode": "samples",
+    "samples": 24,
+    "frame": 1,
+    "source": "balanced",
+    "output_directory": "job_light_passes_denoise_95286624",
+    "png_max_code_difference": 0.0,
+    "png_rms_code_difference": 0.0,
+    "linear_max_abs_difference": 1.0728836059570312e-06,
+    "combined_max_abs_difference": 4.76837158203125e-07,
+    "linear_channels": 13,
+    "parts": 2,
+    "calibration": null,
+    "phases": {
+      "pilot": 0,
+      "production": 2
+    },
+    "merge": {
+      "corrected_passes": [
+        "DiffDir"
+      ],
+      "ignored_output_channels": [
+        "Main.Denoising Depth.Z",
+        "Main.Depth.Z",
+        "Main.DiffInd.B",
+        "Main.DiffInd.G",
+        "Main.DiffInd.R",
+        "Main.GlossCol.B",
+        "Main.GlossCol.G",
+        "Main.GlossCol.R",
+        "Main.GlossDir.B",
+        "Main.GlossDir.G",
+        "Main.GlossDir.R",
+        "Main.GlossInd.B",
+        "Main.GlossInd.G",
+        "Main.GlossInd.R",
+        "Main.Normal.X",
+        "Main.Normal.Y",
+        "Main.Normal.Z",
+        "Main.TransCol.B",
+        "Main.TransCol.G",
+        "Main.TransCol.R",
+        "Main.TransDir.B",
+        "Main.TransDir.G",
+        "Main.TransDir.R",
+        "Main.TransInd.B",
+        "Main.TransInd.G",
+        "Main.TransInd.R"
+      ],
+      "method": "color-reconstructed-light-passes",
+      "output_scope": "compositor",
+      "removed_auxiliary_channels": [
+        "Main.DiffCol.B",
+        "Main.DiffCol.G",
+        "Main.DiffCol.R"
+      ],
+      "validated_output_channels": [
+        "Main.Combined.A",
+        "Main.Combined.B",
+        "Main.Combined.G",
+        "Main.Combined.R",
+        "Main.Denoising Albedo.B",
+        "Main.Denoising Albedo.G",
+        "Main.Denoising Albedo.R",
+        "Main.Denoising Normal.X",
+        "Main.Denoising Normal.Y",
+        "Main.Denoising Normal.Z",
+        "Main.DiffDir.B",
+        "Main.DiffDir.G",
+        "Main.DiffDir.R"
+      ]
+    }
+  },
+  {
+    "case": "layer_dot",
+    "mode": "samples",
+    "samples": 24,
+    "frame": 1,
+    "source": "balanced",
+    "output_directory": "job_layer_dot_30b2365b",
+    "png_max_code_difference": 0.0,
+    "png_rms_code_difference": 0.0,
+    "linear_max_abs_difference": 1.430511474609375e-06,
+    "combined_max_abs_difference": 8.344650268554688e-07,
+    "linear_channels": 7,
+    "parts": 2,
+    "calibration": null,
+    "phases": {
+      "pilot": 0,
+      "production": 2
+    },
+    "merge": {
+      "corrected_passes": [
+        "DiffDir"
+      ],
+      "ignored_output_channels": [
+        "Main.With.Dot.Denoising Albedo.B",
+        "Main.With.Dot.Denoising Albedo.G",
+        "Main.With.Dot.Denoising Albedo.R",
+        "Main.With.Dot.Denoising Depth.Z",
+        "Main.With.Dot.Denoising Normal.X",
+        "Main.With.Dot.Denoising Normal.Y",
+        "Main.With.Dot.Denoising Normal.Z",
+        "Main.With.Dot.Depth.Z",
+        "Main.With.Dot.DiffInd.B",
+        "Main.With.Dot.DiffInd.G",
+        "Main.With.Dot.DiffInd.R",
+        "Main.With.Dot.GlossCol.B",
+        "Main.With.Dot.GlossCol.G",
+        "Main.With.Dot.GlossCol.R",
+        "Main.With.Dot.GlossDir.B",
+        "Main.With.Dot.GlossDir.G",
+        "Main.With.Dot.GlossDir.R",
+        "Main.With.Dot.GlossInd.B",
+        "Main.With.Dot.GlossInd.G",
+        "Main.With.Dot.GlossInd.R",
+        "Main.With.Dot.Normal.X",
+        "Main.With.Dot.Normal.Y",
+        "Main.With.Dot.Normal.Z",
+        "Main.With.Dot.TransCol.B",
+        "Main.With.Dot.TransCol.G",
+        "Main.With.Dot.TransCol.R",
+        "Main.With.Dot.TransDir.B",
+        "Main.With.Dot.TransDir.G",
+        "Main.With.Dot.TransDir.R",
+        "Main.With.Dot.TransInd.B",
+        "Main.With.Dot.TransInd.G",
+        "Main.With.Dot.TransInd.R"
+      ],
+      "method": "color-reconstructed-light-passes",
+      "output_scope": "compositor",
+      "removed_auxiliary_channels": [
+        "Main.With.Dot.DiffCol.B",
+        "Main.With.Dot.DiffCol.G",
+        "Main.With.Dot.DiffCol.R"
+      ],
+      "validated_output_channels": [
+        "Main.With.Dot.Combined.A",
+        "Main.With.Dot.Combined.B",
+        "Main.With.Dot.Combined.G",
+        "Main.With.Dot.Combined.R",
+        "Main.With.Dot.DiffDir.B",
+        "Main.With.Dot.DiffDir.G",
+        "Main.With.Dot.DiffDir.R"
+      ]
+    }
+  },
+  {
+    "case": "packed_texture",
+    "mode": "samples",
+    "samples": 24,
+    "frame": 1,
+    "source": "balanced",
+    "output_directory": "job_packed_texture_d06b28ef",
+    "png_max_code_difference": 0.0,
+    "png_rms_code_difference": 0.0,
+    "linear_max_abs_difference": 4.76837158203125e-07,
+    "combined_max_abs_difference": 4.76837158203125e-07,
+    "linear_channels": 4,
+    "parts": 2,
+    "calibration": null,
+    "phases": {
+      "pilot": 0,
+      "production": 2
+    },
+    "merge": {
+      "corrected_passes": [],
+      "ignored_output_channels": [
+        "Main.Denoising Albedo.B",
+        "Main.Denoising Albedo.G",
+        "Main.Denoising Albedo.R",
+        "Main.Denoising Depth.Z",
+        "Main.Denoising Normal.X",
+        "Main.Denoising Normal.Y",
+        "Main.Denoising Normal.Z",
+        "Main.Depth.Z",
+        "Main.Normal.X",
+        "Main.Normal.Y",
+        "Main.Normal.Z"
+      ],
+      "method": "native-weighted",
+      "output_scope": "compositor",
+      "removed_auxiliary_channels": [],
+      "validated_output_channels": [
+        "Main.Combined.A",
+        "Main.Combined.B",
+        "Main.Combined.G",
+        "Main.Combined.R"
+      ]
+    }
+  },
+  {
+    "case": "unsafe_adaptive",
+    "mode": "whole",
+    "samples": 24,
+    "frame": 1,
+    "source": "native",
+    "output_directory": "job_unsafe_adaptive_9a094e52",
+    "png_max_code_difference": 0.0,
+    "png_rms_code_difference": 0.0
+  },
+  {
+    "case": "native_animation",
+    "mode": "whole",
+    "samples": 24,
+    "frame": 2,
+    "source": null,
+    "output_directory": "job_native_animation_19ab7797",
+    "png_max_code_difference": 0.0,
+    "png_rms_code_difference": 0.0
+  },
+  {
+    "case": "cold",
+    "mode": "samples",
+    "samples": 128,
+    "frame": 1,
+    "source": "calibration",
+    "output_directory": "job_cold_cb6de101",
+    "png_max_code_difference": 1.0,
+    "png_rms_code_difference": 0.004219232225525951,
+    "linear_max_abs_difference": 2.6226043701171875e-06,
+    "combined_max_abs_difference": 2.6226043701171875e-06,
+    "linear_channels": 4,
+    "parts": 4,
+    "calibration": {
+      "node_ids": [
+        "test-node-a",
+        "test-node-b"
+      ],
+      "reserved": 32,
+      "reused_samples": true,
+      "samples_per_node": 16,
+      "timing_source": "cycles-exr"
+    },
+    "phases": {
+      "pilot": 2,
+      "production": 2
+    },
+    "merge": {
+      "corrected_passes": [],
+      "ignored_output_channels": [
+        "Main.Denoising Albedo.B",
+        "Main.Denoising Albedo.G",
+        "Main.Denoising Albedo.R",
+        "Main.Denoising Depth.Z",
+        "Main.Denoising Normal.X",
+        "Main.Denoising Normal.Y",
+        "Main.Denoising Normal.Z",
+        "Main.Depth.Z",
+        "Main.Normal.X",
+        "Main.Normal.Y",
+        "Main.Normal.Z"
+      ],
+      "method": "native-weighted",
+      "output_scope": "compositor",
+      "removed_auxiliary_channels": [],
+      "validated_output_channels": [
+        "Main.Combined.A",
+        "Main.Combined.B",
+        "Main.Combined.G",
+        "Main.Combined.R"
+      ]
+    }
+  },
+  {
+    "case": "warm",
+    "mode": "samples",
+    "samples": 128,
+    "frame": 1,
+    "source": "history",
+    "output_directory": "job_warm_1c5362be",
+    "png_max_code_difference": 1.0,
+    "png_rms_code_difference": 0.004510548978043951,
+    "linear_max_abs_difference": 2.384185791015625e-06,
+    "combined_max_abs_difference": 2.384185791015625e-06,
+    "linear_channels": 4,
+    "parts": 2,
+    "calibration": null,
+    "phases": {
+      "pilot": 0,
+      "production": 2
+    },
+    "merge": {
+      "corrected_passes": [],
+      "ignored_output_channels": [
+        "Main.Denoising Albedo.B",
+        "Main.Denoising Albedo.G",
+        "Main.Denoising Albedo.R",
+        "Main.Denoising Depth.Z",
+        "Main.Denoising Normal.X",
+        "Main.Denoising Normal.Y",
+        "Main.Denoising Normal.Z",
+        "Main.Depth.Z",
+        "Main.Normal.X",
+        "Main.Normal.Y",
+        "Main.Normal.Z"
+      ],
+      "method": "native-weighted",
+      "output_scope": "compositor",
+      "removed_auxiliary_channels": [],
+      "validated_output_channels": [
+        "Main.Combined.A",
+        "Main.Combined.B",
+        "Main.Combined.G",
+        "Main.Combined.R"
+      ]
+    }
+  },
+  {
+    "case": "warm_delayed",
+    "mode": "samples",
+    "samples": 128,
+    "frame": 1,
+    "source": "history",
+    "output_directory": "job_warm_delayed_9270fafc",
+    "png_max_code_difference": 1.0,
+    "png_rms_code_difference": 0.004510548978043951,
+    "linear_max_abs_difference": 2.384185791015625e-06,
+    "combined_max_abs_difference": 2.384185791015625e-06,
+    "linear_channels": 4,
+    "parts": 2,
+    "calibration": null,
+    "phases": {
+      "pilot": 0,
+      "production": 2
+    },
+    "merge": {
+      "corrected_passes": [],
+      "ignored_output_channels": [
+        "Main.Denoising Albedo.B",
+        "Main.Denoising Albedo.G",
+        "Main.Denoising Albedo.R",
+        "Main.Denoising Depth.Z",
+        "Main.Denoising Normal.X",
+        "Main.Denoising Normal.Y",
+        "Main.Denoising Normal.Z",
+        "Main.Depth.Z",
+        "Main.Normal.X",
+        "Main.Normal.Y",
+        "Main.Normal.Z"
+      ],
+      "method": "native-weighted",
+      "output_scope": "compositor",
+      "removed_auxiliary_channels": [],
+      "validated_output_channels": [
+        "Main.Combined.A",
+        "Main.Combined.B",
+        "Main.Combined.G",
+        "Main.Combined.R"
+      ]
+    },
+    "second_node_start_delay_seconds": 13
+  },
+  {
+    "case": "profile_change",
+    "mode": "samples",
+    "samples": 128,
+    "frame": 1,
+    "source": "calibration",
+    "output_directory": "job_profile_change_ac569041",
+    "png_max_code_difference": 1.0,
+    "png_rms_code_difference": 0.005042947065374241,
+    "linear_max_abs_difference": 2.86102294921875e-06,
+    "combined_max_abs_difference": 2.86102294921875e-06,
+    "linear_channels": 4,
+    "parts": 3,
+    "calibration": {
+      "node_ids": [
+        "test-node-b"
+      ],
+      "reserved": 16,
+      "reused_samples": true,
+      "samples_per_node": 16,
+      "timing_source": "cycles-exr"
+    },
+    "phases": {
+      "pilot": 1,
+      "production": 2
+    },
+    "merge": {
+      "corrected_passes": [],
+      "ignored_output_channels": [
+        "Main.Denoising Albedo.B",
+        "Main.Denoising Albedo.G",
+        "Main.Denoising Albedo.R",
+        "Main.Denoising Depth.Z",
+        "Main.Denoising Normal.X",
+        "Main.Denoising Normal.Y",
+        "Main.Denoising Normal.Z",
+        "Main.Depth.Z",
+        "Main.Normal.X",
+        "Main.Normal.Y",
+        "Main.Normal.Z"
+      ],
+      "method": "native-weighted",
+      "output_scope": "compositor",
+      "removed_auxiliary_channels": [],
+      "validated_output_channels": [
+        "Main.Combined.A",
+        "Main.Combined.B",
+        "Main.Combined.G",
+        "Main.Combined.R"
+      ]
+    }
+  },
+  {
+    "case": "cut",
+    "mode": "samples",
+    "samples": 128,
+    "frame": 1,
+    "source": "calibration",
+    "output_directory": "job_cut_26f670fe",
+    "png_max_code_difference": 1.0,
+    "png_rms_code_difference": 0.001594719884624465,
+    "linear_max_abs_difference": 1.430511474609375e-06,
+    "combined_max_abs_difference": 1.430511474609375e-06,
+    "linear_channels": 4,
+    "parts": 4,
+    "calibration": {
+      "node_ids": [
+        "test-node-a",
+        "test-node-b"
+      ],
+      "reserved": 32,
+      "reused_samples": true,
+      "samples_per_node": 16,
+      "timing_source": "cycles-exr"
+    },
+    "phases": {
+      "pilot": 2,
+      "production": 2
+    },
+    "merge": {
+      "corrected_passes": [],
+      "ignored_output_channels": [
+        "Main.Denoising Albedo.B",
+        "Main.Denoising Albedo.G",
+        "Main.Denoising Albedo.R",
+        "Main.Denoising Depth.Z",
+        "Main.Denoising Normal.X",
+        "Main.Denoising Normal.Y",
+        "Main.Denoising Normal.Z",
+        "Main.Depth.Z",
+        "Main.Normal.X",
+        "Main.Normal.Y",
+        "Main.Normal.Z"
+      ],
+      "method": "native-weighted",
+      "output_scope": "compositor",
+      "removed_auxiliary_channels": [],
+      "validated_output_channels": [
+        "Main.Combined.A",
+        "Main.Combined.B",
+        "Main.Combined.G",
+        "Main.Combined.R"
+      ]
+    }
+  }
+]

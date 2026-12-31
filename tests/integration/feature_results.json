@@ -1,0 +1,54 @@
+{
+  "small_material_animation": {
+    "changed": false,
+    "reason": "compatible available scene features",
+    "distance": 0.0
+  },
+  "large_material_change": {
+    "changed": true,
+    "reason": "material_parameters changed substantially",
+    "distance": 1.0
+  },
+  "small_light_animation": {
+    "changed": false,
+    "reason": "compatible available scene features",
+    "distance": 0.0
+  },
+  "large_light_change": {
+    "changed": true,
+    "reason": "light_parameters changed substantially",
+    "distance": 1.0
+  },
+  "large_geometry_scale": {
+    "changed": true,
+    "reason": "geometry_summary changed substantially",
+    "distance": 1.0
+  },
+  "small_camera_animation": {
+    "changed": false,
+    "reason": "compatible available scene features",
+    "distance": 0.0
+  },
+  "large_camera_cut": {
+    "changed": true,
+    "reason": "camera position changed substantially",
+    "distance": 10.005
+  },
+  "dof_enabled": {
+    "changed": true,
+    "reason": "camera_dof changed substantially",
+    "distance": 1.0
+  },
+  "large_dof_change": {
+    "changed": true,
+    "reason": "camera_dof changed substantially",
+    "distance": 1.0
+  },
+  "bounded_features": {
+    "context_bytes": 20476,
+    "all_numeric_parameters": 5382,
+    "stored_entries": 508,
+    "validated_observation_bytes": 19821
+  },
+  "cooperative_eligible": true
+}

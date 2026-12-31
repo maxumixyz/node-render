@@ -1,0 +1,28 @@
+{
+  "version": "0.4.2",
+  "reader": "OpenEXR3.3.2 Python extension",
+  "fixture": "synthetic44channel Cycles EXR with injected auxiliary NaN",
+  "source_sha256": "68eb590bd125c4e23a986a58845ba6eb3f7ed705deba1c066cb883b44c7350da",
+  "channels": 0,
+  "nan_counts": {
+    "Main.DiffDir.B": 7,
+    "Main.DiffDir.G": 7,
+    "Main.DiffDir.R": 7,
+    "Main.DiffInd.B": 7,
+    "Main.DiffInd.G": 7,
+    "Main.DiffInd.R": 7,
+    "Main.GlossDir.B": 7,
+    "Main.GlossDir.G": 7,
+    "Main.GlossDir.R": 7,
+    "Main.GlossInd.B": 7,
+    "Main.GlossInd.G": 7,
+    "Main.GlossInd.R": 7
+  },
+  "combined_finite": {
+    "Main.Combined.A": true,
+    "Main.Combined.B": true,
+    "Main.Combined.G": true,
+    "Main.Combined.R": true
+  },
+  "status": "passed"
+}

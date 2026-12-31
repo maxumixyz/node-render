@@ -1,0 +1,36 @@
+{
+  "version": "0.4.2",
+  "accepted_package": {
+    "file": "node_render-0.4.2.zip",
+    "sha256": "1073741df2bc85d2e778d87bffc457b17fde6d7bc2e2b1f571deab2201e289ca",
+    "bytes": 108743
+  },
+  "python_tests": {
+    "passed": 120,
+    "log_sha256": "7161a5195fdffac9d87b68a49c4d7517c20689c8a422108cd0617b5f19e9e388"
+  },
+  "javascript_test_groups": {
+    "passed": 15,
+    "log_sha256": "7d8dd4714b944618fe83de97c542bebc78e38440c355e1bc7554f1467e8b4ac9"
+  },
+  "blender": "4.4.3",
+  "build": "802179c51ccc",
+  "platform": "Linux CPU",
+  "targeted_cases": 20,
+  "workflow_cases": 13,
+  "installation": "passed exact ZIP with official Flamenco3.9.3 add-on and HTTP fixture",
+  "independent_reader": "OpenEXR3.3.2 passed44channel fixture checks",
+  "reliability": "passed injected processfailure, reassignment, checkpoint reuse, invalidsource rejection and output regeneration",
+  "evidence": [
+    "integration/merge_output_contract_042_results.json",
+    "integration/workflow_042_results.json",
+    "integration/installation_042_results.json",
+    "integration/independent_exr_042_results.json",
+    "integration/reliability_042_results.json"
+  ],
+  "limitations": [
+    "No real Windows or NVIDIA/Intel GPU execution in this environment.",
+    "No new live Manager or physical SMB/NFS tests for this repair.",
+    "No claim that the backend cause of original auxiliary NaNs is identified."
+  ]
+}

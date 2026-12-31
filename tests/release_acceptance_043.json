@@ -1,0 +1,74 @@
+{
+  "version": "0.4.3",
+  "status": "passed",
+  "date": "2026-12-06",
+  "timezone": "America/Vancouver",
+  "installer": {
+    "file": "node_render-0.4.3.zip",
+    "bytes": 122726,
+    "sha256": "c8b518cb326043a0959a3419c15f1cc8d70ac5e9c72a07161da3196df5a8c16e"
+  },
+  "runtime": {
+    "blender": "4.4.3",
+    "build": "802179c51ccc",
+    "platform": "Linux x86_64",
+    "device": "CPU",
+    "official_flamenco_addon": "3.9.3",
+    "manager_api": "local HTTP fixture; no new live Manager scheduling test"
+  },
+  "portable_tests": {
+    "python_unittest": 180,
+    "javascript_compiler_groups": 15,
+    "skipped": 0,
+    "independent_exr_test_library": "OpenEXR 3.3.2"
+  },
+  "exact_installer_gates": {
+    "output_contract_cases": 20,
+    "local_io_fault_cases": 7,
+    "native_output_cases": 13,
+    "workflow_cases": 18,
+    "cooperative_workflow_cases": 16,
+    "native_workflow_cases": 2,
+    "installation": "passed",
+    "runtime_deployment_files_verified": 12,
+    "reliability": "passed"
+  },
+  "evidence": {
+    "merge_output_contract_043_results.json": "integration/merge_output_contract_043_results.json",
+    "local_io_043_results.json": "integration/local_io_043_results.json",
+    "native_outputs_043_results.json": "integration/native_outputs_043_results.json",
+    "workflow_043_results.json": "integration/workflow_043_results.json",
+    "reliability_043_results.json": "integration/reliability_043_results.json",
+    "installation_043_results.json": "integration/installation_043_results.json",
+    "deployment_043_results.json": "integration/deployment_043_results.json"
+  },
+  "installed_code_sha256": {
+    "blender_manifest.toml": "3e6cb906e3647d24d7d8d7a4361a4e20caa5d751d537fd3b604318598992cbec",
+    "ui.py": "88697c3e5275761b2e2e324ecc3464e8f4bfba611c49ae86f7336438d73f855c",
+    "runtime/worker.py": "c1d043ceb4f1cea3152eda55e9a1e7903f455f79936d41b04675a14277a6255d",
+    "runtime/storage.py": "8e35e02d0a1d5d86dc0f8441aa28929fe41038a690f8e523969de0ef87580061",
+    "runtime/state.py": "604f6441caddf17111f33a56aeb05024e344d5443b06f276eb65edae34c970fb",
+    "runtime/sequence.py": "d7f54a7f5a2613d6886ff265c7b57cfbd62849794adf8e1c1127e67b240a4da2",
+    "runtime/reporting.py": "e10cfac280849b01ee4b8e974555f7b5bb016402d3fb0c0f247054b03ebf4fc6",
+    "runtime/postprocess.py": "37cb96d9438719950b72b7ece0d4404b15479f0bc8dc145011e3083934f8a742",
+    "runtime/image_io.py": "45cf58b0900233e558602085ac4a7e20370a84a21b050f344a7ac8fa5a9ea340",
+    "runtime/exr_zip.py": "39de734528f132631138705f92c2fe31a5fc9c3bf9bc9f7a3017ee4d53ac6b2e",
+    "runtime/exr_container.py": "40f2413d865bb5476a5bad66f6d2c6b06ee5c00d35c7fef51d1432a41227857a",
+    "runtime/exr.py": "55405883f6aa81a788b27696d7817354fcfd7113682ae5b7b57110165a5ddc63",
+    "runtime/core/learning.py": "5cb7bb603a621aec8f4367a15c9fe662d90bc0d587581a2da9da3d8796d5e8cc",
+    "runtime/compat.py": "0267783a3f8713aac73501dfff10d828666c721a6e5448b2a5d4ee5f84cba8e7",
+    "resources/node_render.js": "9c3ad7331fc92eab07f5dff104686b1d2a952b217a1102d166770a7f635486eb",
+    "flamenco.py": "22459cc9055057378c38b26fe5b245a0f0122d4ce9e5ea99fac72c629b969ba1",
+    "core/learning.py": "5cb7bb603a621aec8f4367a15c9fe662d90bc0d587581a2da9da3d8796d5e8cc",
+    "compat.py": "0267783a3f8713aac73501dfff10d828666c721a6e5448b2a5d4ee5f84cba8e7",
+    "__init__.py": "1fcc954c32c5eacfc743314c9d2c31ad84f322b71ce1720fba9e4abac0de4b57"
+  },
+  "limits": [
+    "No physical Windows/macOS, GPU or SMB/NFS run in this release environment.",
+    "Fault injection validates software behavior, not every storage server or power-loss condition.",
+    "Small generated fixtures do not establish all production-scene compatibility.",
+    "User-authored compositor File Output destinations remain native and outside primary artifact publication.",
+    "Native PIZ/DWA EXR validation checks complete container structure; does not independently decode every payload.",
+    "No universal speedup claim."
+  ]
+}

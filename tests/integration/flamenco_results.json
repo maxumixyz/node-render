@@ -1,0 +1,170 @@
+{
+  "schema": 2,
+  "version": "0.4.0",
+  "status": "passed",
+  "manager_version": "3.9.2",
+  "manager_source_commit": "e79b7e7e7984273430c76707868625047776381d",
+  "manager_source_modified": false,
+  "blender_version": "4.4.3",
+  "blender_build": "802179c51ccc",
+  "os": "Linux x86_64",
+  "render_device": "CPU",
+  "physical_hosts": 1,
+  "logical_workers": 2,
+  "test_configuration_isolated": true,
+  "phases": [
+    {
+      "name": "still-and-cache",
+      "runtime_package": "0.4.0-9ce1ae8705e052b2",
+      "runtime_source_sha256": {
+        "compat.py": "7cc1ecc8de6d0c4bd3a6076ad75e15ce62a78e212dd3973d64b97d5b58c78334",
+        "core/learning.py": "5cb7bb603a621aec8f4367a15c9fe662d90bc0d587581a2da9da3d8796d5e8cc",
+        "exr.py": "f0d5e85a9fb11a2bb36fda048452be62d31d78e3a388e19e8b680e65969a0653",
+        "exr_zip.py": "85f7151f13d01986318c9a48e0d39b45dbbbaab0ca2b566b062c55c9dc4982fc",
+        "postprocess.py": "aebc0ae4cddc08f05430d310089a55653e91368815b105e84d901cf21117a828",
+        "reporting.py": "b0bd75ac718c60b5bbfd211c6f1704dc3ee7ceeaa178ec97e415c99b530bf5b2",
+        "sequence.py": "53188eb75ce18504ffb614c6ca0407788362e001d575dc37c2b4a84ca019ca34",
+        "state.py": "604f6441caddf17111f33a56aeb05024e344d5443b06f276eb65edae34c970fb",
+        "worker.py": "8609a7e218aee90c9cd7c710f1e4751ae35cc876f28f0b82efe8c7f375f6c58a"
+      },
+      "compiler_sha256": "6940e562946bf0c59fe4c631ca9bdddd33694b5970f482a0e7a12ec6fdd0f8d8",
+      "addon_zip_sha256": "b600bfbb8def8f73826035d9bb7fb44a06a3cfcecca7af75fc8fd16ae90e9fca",
+      "status": "passed",
+      "cases": [
+        {
+          "name": "cold",
+          "status": "passed",
+          "tasks": 3,
+          "png_outputs": 1,
+          "resolution": [
+            384,
+            256
+          ],
+          "completed_receipt": true,
+          "completed_report": true,
+          "original_file_preserved": true,
+          "submission": "Installed Node Render operator and official Flamenco BAT; source project outside shared storage; relative texture copied",
+          "spaced_paths_verified": true,
+          "plan_source": "calibration",
+          "requested_samples": 256,
+          "contributed_samples": 256,
+          "workers_used": 2,
+          "calibration_samples_per_node": 16,
+          "calibration_contributes_to_final": true
+        },
+        {
+          "name": "warm",
+          "status": "passed",
+          "tasks": 3,
+          "png_outputs": 1,
+          "resolution": [
+            384,
+            256
+          ],
+          "completed_receipt": true,
+          "completed_report": true,
+          "original_file_preserved": true,
+          "submission": "Installed Node Render operator and official Flamenco BAT; source project outside shared storage; relative texture copied",
+          "spaced_paths_verified": true,
+          "plan_source": "history",
+          "requested_samples": 256,
+          "contributed_samples": 256,
+          "workers_used": 2,
+          "calibration_skipped": true,
+          "ui_and_runtime_allocation_match": true,
+          "allocation_samples": [
+            125,
+            131
+          ],
+          "displayed_estimates": [
+            "Estimate ~49%",
+            "Estimate ~51%"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "concurrent-animation",
+      "runtime_package": "0.4.0-afa8b2919aaab8ea",
+      "runtime_source_sha256": {
+        "compat.py": "7cc1ecc8de6d0c4bd3a6076ad75e15ce62a78e212dd3973d64b97d5b58c78334",
+        "core/learning.py": "5cb7bb603a621aec8f4367a15c9fe662d90bc0d587581a2da9da3d8796d5e8cc",
+        "exr.py": "f0d5e85a9fb11a2bb36fda048452be62d31d78e3a388e19e8b680e65969a0653",
+        "exr_zip.py": "85f7151f13d01986318c9a48e0d39b45dbbbaab0ca2b566b062c55c9dc4982fc",
+        "postprocess.py": "aebc0ae4cddc08f05430d310089a55653e91368815b105e84d901cf21117a828",
+        "reporting.py": "b78bd162a651cc6b7b3a1593fefddb8aff69784d588c535be3ade4aa8e0a0b1b",
+        "sequence.py": "4b6d48b9403ffb1abf2c826585f594f8a83475cb8fe0474e0289e82d9b0476a1",
+        "state.py": "604f6441caddf17111f33a56aeb05024e344d5443b06f276eb65edae34c970fb",
+        "worker.py": "8609a7e218aee90c9cd7c710f1e4751ae35cc876f28f0b82efe8c7f375f6c58a"
+      },
+      "compiler_sha256": "6940e562946bf0c59fe4c631ca9bdddd33694b5970f482a0e7a12ec6fdd0f8d8",
+      "addon_zip_sha256": "626497fe3eb03f2449fdd3ebee38497e82228f4c0749d147932e5ef37cfe14bb",
+      "status": "passed",
+      "cases": [
+        {
+          "name": "animation-heavy",
+          "status": "passed",
+          "tasks": 3,
+          "png_outputs": 8,
+          "resolution": [
+            384,
+            256
+          ],
+          "completed_receipt": true,
+          "completed_report": true,
+          "original_file_preserved": true,
+          "submission": "Installed Node Render operator and official Flamenco BAT; source project outside shared storage; relative texture copied",
+          "spaced_paths_verified": true,
+          "samples_per_frame": 512,
+          "requested_frames": 8,
+          "completed_frames": 8,
+          "worker_frame_counts": {
+            "Fixture computer 2": 4,
+            "Fixture computer 1": 4
+          },
+          "simultaneous_real_worker_claims": true,
+          "actual_profile_in_receipts": true,
+          "enabled_profiles": [
+            {
+              "computer": "Fixture computer 2",
+              "backend": "CPU",
+              "devices": [
+                "CPU"
+              ],
+              "threads": 2
+            },
+            {
+              "computer": "Fixture computer 1",
+              "backend": "CPU",
+              "devices": [
+                "CPU"
+              ],
+              "threads": 2
+            }
+          ]
+        }
+      ],
+      "post_test_source_delta": {
+        "file": "runtime/sequence.py",
+        "tested_sha256": "4b6d48b9403ffb1abf2c826585f594f8a83475cb8fe0474e0289e82d9b0476a1",
+        "release_sha256": "45149feafc444a065ee8da64e65ee7d7b2aea29394c170dcc0aba65ec190c01d",
+        "change": "Default report version when cfg.version is absent changed from 0.3.1 to 0.4.0",
+        "effect_on_tested_jobs": "None: the real Manager supplied cfg.version=0.4.0 to every task; this fallback branch was not used"
+      }
+    }
+  ],
+  "test_harness_concession": {
+    "loopback_only_executor": true,
+    "multi_computer_loopback_guard_stubbed_in_fixture": true,
+    "production_guard_unchanged_and_separately_tested": true,
+    "all_other_discovery_tag_submission_pack_compile_dispatch_render_steps_real": true
+  },
+  "limitations": [
+    "No Flamenco 3.9.3 binary runtime test; tested unchanged pinned 3.9.2 source",
+    "Manager API binaries had no web UI assets; web UI was not tested",
+    "Two logical Workers on one Linux host; no physical-network speed comparison",
+    "No Windows/macOS execution or GPU benchmark",
+    "No fresh 0.4.0 kill/requeue integration test; current state and retry mechanisms are covered by focused unit tests"
+  ],
+  "cleanup": "All isolated Manager and Worker processes stopped after each validation run."
+}

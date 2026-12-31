@@ -1,0 +1,43 @@
+{
+  "source": "cycles-exr",
+  "available": true,
+  "usable_for_rates": true,
+  "reason": null,
+  "quantization_seconds": 0.01,
+  "aggregate_quantization_seconds": 0.02,
+  "layers": {
+    "Main": {
+      "render_seconds": 2.9,
+      "total_seconds": 2.9,
+      "synchronization_seconds": 0.0,
+      "raw": {
+        "render_time": "00:02.90",
+        "synchronization_time": "00:00.00",
+        "total_time": "00:02.90"
+      }
+    },
+    "Second": {
+      "render_seconds": 3.08,
+      "total_seconds": 3.08,
+      "synchronization_seconds": 0.0,
+      "raw": {
+        "render_time": "00:03.08",
+        "synchronization_time": "00:00.00",
+        "total_time": "00:03.08"
+      }
+    }
+  },
+  "render_seconds": 5.98,
+  "total_seconds": 5.98,
+  "synchronization_seconds": 0.0,
+  "blender": "4.4.3",
+  "global_samples": 64,
+  "subset_samples": 32,
+  "enabled_layers": 2,
+  "resolution": [
+    512,
+    320
+  ],
+  "render_call_seconds": 6.000474424999993,
+  "save_seconds": 0.033343589000196516
+}

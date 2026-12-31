@@ -1,0 +1,31 @@
+{
+  "failed_attempt_reassigned": true,
+  "committed_task_idempotent": true,
+  "merge_idempotent": true,
+  "damaged_published_output_rebuilt": true,
+  "png_max_code_difference": 0.0,
+  "png_rms_code_difference": 0.0,
+  "corrupted_input_rejected_before_publish": true,
+  "pilot_checkpoint": {
+    "bytes_reused": true,
+    "producer_attribution_preserved": true,
+    "reassigned_production_only": true,
+    "sample_coverage": 128,
+    "png_max_code_difference": 1.0,
+    "png_rms_code_difference": 0.004510548978043951,
+    "linear_max_abs_difference": 2.1457672119140625e-06,
+    "combined_max_abs_difference": 2.1457672119140625e-06,
+    "linear_channels": 4
+  },
+  "version": "0.4.2",
+  "blender": "4.4.3",
+  "build": "802179c51ccc",
+  "platform": "Linux CPU",
+  "scope": "logical workers, controlled process failures; no physical hardware or shared-network failures",
+  "runtime_sha256": {
+    "worker.py": "fbf92e7712d62e3e3e11db6b154fd4bc54c2f90fcb5716ae99aafc49f95ebb70",
+    "exr.py": "55405883f6aa81a788b27696d7817354fcfd7113682ae5b7b57110165a5ddc63",
+    "exr_zip.py": "06044ca2812269ae20c73fe7c3b2d2aa2eac6c3b4bc8107a1c2e270f59766f32",
+    "postprocess.py": "aebc0ae4cddc08f05430d310089a55653e91368815b105e84d901cf21117a828"
+  }
+}

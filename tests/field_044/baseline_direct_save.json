@@ -1,0 +1,43 @@
+[
+  {
+    "endpoint": "share host",
+    "windows_build": 26300,
+    "legacy_header_accepted": true,
+    "direct_save_bytes": 107952800,
+    "ordinary_copy_verified": true,
+    "ordinary_copy_bytes": 107952800,
+    "same_bytes_reused": false,
+    "conflict_preserved": true,
+    "channels": 44,
+    "all_channel_samples_equal": true,
+    "dimensions": [
+      2048,
+      858
+    ],
+    "decoded": true,
+    "ordinary_decoded_channels": 44,
+    "ordinary_dimensions": [
+      2048,
+      858
+    ],
+    "ordinary_combined_finite": true
+  },
+  {
+    "endpoint": "remote laptop",
+    "windows_build": 26300,
+    "legacy_header_accepted": true,
+    "direct_save_bytes": 4096,
+    "ordinary_copy_verified": true,
+    "ordinary_copy_bytes": 108078989,
+    "same_bytes_reused": true,
+    "conflict_preserved": true,
+    "decoded": false,
+    "decoder_exception": "ValueError",
+    "ordinary_decoded_channels": 44,
+    "ordinary_dimensions": [
+      2048,
+      858
+    ],
+    "ordinary_combined_finite": true
+  }
+]

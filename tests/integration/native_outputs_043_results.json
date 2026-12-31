@@ -1,0 +1,807 @@
+[
+  {
+    "case": "png",
+    "version": "0.4.3",
+    "blender": "4.4.3",
+    "build": "802179c51ccc",
+    "settings": {
+      "file_format": "PNG",
+      "color_mode": "RGBA",
+      "color_depth": "8",
+      "exr_codec": "ZIP",
+      "quality": 90,
+      "compression": 15,
+      "views_format": "INDIVIDUAL",
+      "use_border": false,
+      "use_crop_to_border": false,
+      "border_min_x": 0.0,
+      "border_max_x": 1.0,
+      "border_min_y": 0.0,
+      "border_max_y": 1.0,
+      "use_multiview": false,
+      "use_compositing": false,
+      "samples": 8,
+      "seed": 913,
+      "use_adaptive_sampling": false,
+      "use_denoising": false
+    },
+    "eligibility": {
+      "supported": true,
+      "reasons": [],
+      "codes": []
+    },
+    "pairs": [
+      {
+        "reference": "/workspace/scratch/44ac9c681f80/validation/native-043-package/png-2204c0a3/reference_000001/final.png",
+        "actual": "/workspace/scratch/44ac9c681f80/validation/native-043-package/png-2204c0a3/shared result with spaces/frames/frame_000001.png",
+        "suffix": ".png",
+        "frame": 1
+      }
+    ],
+    "side_pairs": [],
+    "completed_retry_without_render": true,
+    "native_render_calls": 1,
+    "comparisons": [
+      {
+        "format": "PNG",
+        "width": 48,
+        "height": 32,
+        "bit_depth": 8,
+        "pixels_exact": true
+      }
+    ],
+    "side_comparisons": [],
+    "seconds": 0.9810002730000633,
+    "status": "passed"
+  },
+  {
+    "case": "png16",
+    "version": "0.4.3",
+    "blender": "4.4.3",
+    "build": "802179c51ccc",
+    "settings": {
+      "file_format": "PNG",
+      "color_mode": "RGBA",
+      "color_depth": "16",
+      "exr_codec": "ZIP",
+      "quality": 90,
+      "compression": 15,
+      "views_format": "INDIVIDUAL",
+      "use_border": false,
+      "use_crop_to_border": false,
+      "border_min_x": 0.0,
+      "border_max_x": 1.0,
+      "border_min_y": 0.0,
+      "border_max_y": 1.0,
+      "use_multiview": false,
+      "use_compositing": false,
+      "samples": 8,
+      "seed": 913,
+      "use_adaptive_sampling": false,
+      "use_denoising": false
+    },
+    "eligibility": {
+      "supported": true,
+      "reasons": [],
+      "codes": []
+    },
+    "pairs": [
+      {
+        "reference": "/workspace/scratch/44ac9c681f80/validation/native-043-package/png16-75441bad/reference_000001/final.png",
+        "actual": "/workspace/scratch/44ac9c681f80/validation/native-043-package/png16-75441bad/shared result with spaces/frames/frame_000001.png",
+        "suffix": ".png",
+        "frame": 1
+      }
+    ],
+    "side_pairs": [],
+    "completed_retry_without_render": true,
+    "native_render_calls": 1,
+    "comparisons": [
+      {
+        "format": "PNG",
+        "width": 48,
+        "height": 32,
+        "bit_depth": 16,
+        "pixels_exact": true
+      }
+    ],
+    "side_comparisons": [],
+    "seconds": 0.7690762990005169,
+    "status": "passed"
+  },
+  {
+    "case": "jpeg",
+    "version": "0.4.3",
+    "blender": "4.4.3",
+    "build": "802179c51ccc",
+    "settings": {
+      "file_format": "JPEG",
+      "color_mode": "RGB",
+      "color_depth": "8",
+      "exr_codec": "ZIP",
+      "quality": 91,
+      "compression": 15,
+      "views_format": "INDIVIDUAL",
+      "use_border": false,
+      "use_crop_to_border": false,
+      "border_min_x": 0.0,
+      "border_max_x": 1.0,
+      "border_min_y": 0.0,
+      "border_max_y": 1.0,
+      "use_multiview": false,
+      "use_compositing": false,
+      "samples": 8,
+      "seed": 913,
+      "use_adaptive_sampling": false,
+      "use_denoising": false
+    },
+    "eligibility": {
+      "supported": true,
+      "reasons": [],
+      "codes": []
+    },
+    "pairs": [
+      {
+        "reference": "/workspace/scratch/44ac9c681f80/validation/native-043-package/jpeg-6aaf2f19/reference_000001/final.jpg",
+        "actual": "/workspace/scratch/44ac9c681f80/validation/native-043-package/jpeg-6aaf2f19/shared result with spaces/frames/frame_000001.jpg",
+        "suffix": ".jpg",
+        "frame": 1
+      }
+    ],
+    "side_pairs": [],
+    "completed_retry_without_render": true,
+    "native_render_calls": 1,
+    "comparisons": [
+      {
+        "format": "JPEG",
+        "width": 48,
+        "height": 32,
+        "pixels_exact": true
+      }
+    ],
+    "side_comparisons": [],
+    "seconds": 0.6966165020003245,
+    "status": "passed"
+  },
+  {
+    "case": "exr_half_piz",
+    "version": "0.4.3",
+    "blender": "4.4.3",
+    "build": "802179c51ccc",
+    "settings": {
+      "file_format": "OPEN_EXR",
+      "color_mode": "RGBA",
+      "color_depth": "16",
+      "exr_codec": "PIZ",
+      "quality": 90,
+      "compression": 15,
+      "views_format": "INDIVIDUAL",
+      "use_border": false,
+      "use_crop_to_border": false,
+      "border_min_x": 0.0,
+      "border_max_x": 1.0,
+      "border_min_y": 0.0,
+      "border_max_y": 1.0,
+      "use_multiview": false,
+      "use_compositing": false,
+      "samples": 8,
+      "seed": 913,
+      "use_adaptive_sampling": false,
+      "use_denoising": false
+    },
+    "eligibility": {
+      "supported": true,
+      "reasons": [],
+      "codes": []
+    },
+    "pairs": [
+      {
+        "reference": "/workspace/scratch/44ac9c681f80/validation/native-043-package/exr_half_piz-ce89b4e0/reference_000001/final.exr",
+        "actual": "/workspace/scratch/44ac9c681f80/validation/native-043-package/exr_half_piz-ce89b4e0/shared result with spaces/frames/frame_000001.exr",
+        "suffix": ".exr",
+        "frame": 1
+      }
+    ],
+    "side_pairs": [],
+    "completed_retry_without_render": true,
+    "native_render_calls": 1,
+    "comparisons": [
+      {
+        "format": "EXR",
+        "compression": "Compression.PIZ_COMPRESSION",
+        "channel_types": [
+          "float16"
+        ],
+        "channels": 4,
+        "pixels_exact": true
+      }
+    ],
+    "side_comparisons": [],
+    "seconds": 0.7234000640000886,
+    "status": "passed"
+  },
+  {
+    "case": "multilayer_half_piz",
+    "version": "0.4.3",
+    "blender": "4.4.3",
+    "build": "802179c51ccc",
+    "settings": {
+      "file_format": "OPEN_EXR_MULTILAYER",
+      "color_mode": "RGBA",
+      "color_depth": "16",
+      "exr_codec": "PIZ",
+      "quality": 90,
+      "compression": 15,
+      "views_format": "INDIVIDUAL",
+      "use_border": false,
+      "use_crop_to_border": false,
+      "border_min_x": 0.0,
+      "border_max_x": 1.0,
+      "border_min_y": 0.0,
+      "border_max_y": 1.0,
+      "use_multiview": false,
+      "use_compositing": false,
+      "samples": 8,
+      "seed": 913,
+      "use_adaptive_sampling": false,
+      "use_denoising": false
+    },
+    "eligibility": {
+      "supported": false,
+      "reasons": [
+        "This multilayer EXR encoding uses whole-frame rendering to preserve its requested precision and compression."
+      ],
+      "codes": [
+        "multilayer_encoding"
+      ]
+    },
+    "pairs": [
+      {
+        "reference": "/workspace/scratch/44ac9c681f80/validation/native-043-package/multilayer_half_piz-5a490f5f/reference_000001/final.exr",
+        "actual": "/workspace/scratch/44ac9c681f80/validation/native-043-package/multilayer_half_piz-5a490f5f/shared result with spaces/frames/frame_000001.exr",
+        "suffix": ".exr",
+        "frame": 1
+      }
+    ],
+    "side_pairs": [],
+    "completed_retry_without_render": true,
+    "native_render_calls": 1,
+    "comparisons": [
+      {
+        "format": "EXR",
+        "compression": "Compression.PIZ_COMPRESSION",
+        "channel_types": [
+          "float16",
+          "float32"
+        ],
+        "channels": 15,
+        "pixels_exact": true
+      }
+    ],
+    "side_comparisons": [],
+    "seconds": 0.5676220029999968,
+    "status": "passed"
+  },
+  {
+    "case": "stereo",
+    "version": "0.4.3",
+    "blender": "4.4.3",
+    "build": "802179c51ccc",
+    "settings": {
+      "file_format": "PNG",
+      "color_mode": "RGBA",
+      "color_depth": "8",
+      "exr_codec": "ZIP",
+      "quality": 90,
+      "compression": 15,
+      "views_format": "INDIVIDUAL",
+      "use_border": false,
+      "use_crop_to_border": false,
+      "border_min_x": 0.0,
+      "border_max_x": 1.0,
+      "border_min_y": 0.0,
+      "border_max_y": 1.0,
+      "use_multiview": true,
+      "use_compositing": false,
+      "samples": 8,
+      "seed": 913,
+      "use_adaptive_sampling": false,
+      "use_denoising": false
+    },
+    "eligibility": {
+      "supported": false,
+      "reasons": [
+        "Stereo and multiview output use whole-frame rendering."
+      ],
+      "codes": [
+        "multiview"
+      ]
+    },
+    "pairs": [
+      {
+        "reference": "/workspace/scratch/44ac9c681f80/validation/native-043-package/stereo-efc156ed/reference_000001/final_L.png",
+        "actual": "/workspace/scratch/44ac9c681f80/validation/native-043-package/stereo-efc156ed/shared result with spaces/frames/frame_000001_L.png",
+        "suffix": "_L.png",
+        "frame": 1
+      },
+      {
+        "reference": "/workspace/scratch/44ac9c681f80/validation/native-043-package/stereo-efc156ed/reference_000001/final_R.png",
+        "actual": "/workspace/scratch/44ac9c681f80/validation/native-043-package/stereo-efc156ed/shared result with spaces/frames/frame_000001_R.png",
+        "suffix": "_R.png",
+        "frame": 1
+      }
+    ],
+    "side_pairs": [],
+    "completed_retry_without_render": true,
+    "native_render_calls": 1,
+    "comparisons": [
+      {
+        "format": "PNG",
+        "width": 48,
+        "height": 32,
+        "bit_depth": 8,
+        "pixels_exact": true
+      },
+      {
+        "format": "PNG",
+        "width": 48,
+        "height": 32,
+        "bit_depth": 8,
+        "pixels_exact": true
+      }
+    ],
+    "side_comparisons": [],
+    "seconds": 0.866842254000403,
+    "status": "passed"
+  },
+  {
+    "case": "cropped_border",
+    "version": "0.4.3",
+    "blender": "4.4.3",
+    "build": "802179c51ccc",
+    "settings": {
+      "file_format": "PNG",
+      "color_mode": "RGBA",
+      "color_depth": "8",
+      "exr_codec": "ZIP",
+      "quality": 90,
+      "compression": 15,
+      "views_format": "INDIVIDUAL",
+      "use_border": true,
+      "use_crop_to_border": true,
+      "border_min_x": 0.25,
+      "border_max_x": 0.75,
+      "border_min_y": 0.25,
+      "border_max_y": 0.75,
+      "use_multiview": false,
+      "use_compositing": false,
+      "samples": 8,
+      "seed": 913,
+      "use_adaptive_sampling": false,
+      "use_denoising": false
+    },
+    "eligibility": {
+      "supported": false,
+      "reasons": [
+        "Render regions retain their original behavior through whole-frame rendering."
+      ],
+      "codes": [
+        "render_border"
+      ]
+    },
+    "pairs": [
+      {
+        "reference": "/workspace/scratch/44ac9c681f80/validation/native-043-package/cropped_border-59cce00f/reference_000001/final.png",
+        "actual": "/workspace/scratch/44ac9c681f80/validation/native-043-package/cropped_border-59cce00f/shared result with spaces/frames/frame_000001.png",
+        "suffix": ".png",
+        "frame": 1
+      }
+    ],
+    "side_pairs": [],
+    "completed_retry_without_render": true,
+    "native_render_calls": 1,
+    "comparisons": [
+      {
+        "format": "PNG",
+        "width": 24,
+        "height": 16,
+        "bit_depth": 8,
+        "pixels_exact": true
+      }
+    ],
+    "side_comparisons": [],
+    "seconds": 0.6681872400004067,
+    "status": "passed"
+  },
+  {
+    "case": "compositor_file_output",
+    "version": "0.4.3",
+    "blender": "4.4.3",
+    "build": "802179c51ccc",
+    "settings": {
+      "file_format": "PNG",
+      "color_mode": "RGBA",
+      "color_depth": "8",
+      "exr_codec": "ZIP",
+      "quality": 90,
+      "compression": 15,
+      "views_format": "INDIVIDUAL",
+      "use_border": false,
+      "use_crop_to_border": false,
+      "border_min_x": 0.0,
+      "border_max_x": 1.0,
+      "border_min_y": 0.0,
+      "border_max_y": 1.0,
+      "use_multiview": false,
+      "use_compositing": true,
+      "samples": 8,
+      "seed": 913,
+      "use_adaptive_sampling": false,
+      "use_denoising": false
+    },
+    "eligibility": {
+      "supported": false,
+      "reasons": [
+        "Compositor File Output nodes use whole-frame rendering to preserve their outputs."
+      ],
+      "codes": [
+        "compositor_file_output"
+      ]
+    },
+    "pairs": [
+      {
+        "reference": "/workspace/scratch/44ac9c681f80/validation/native-043-package/compositor_file_output-70c0622c/reference_000001/final.png",
+        "actual": "/workspace/scratch/44ac9c681f80/validation/native-043-package/compositor_file_output-70c0622c/shared result with spaces/frames/frame_000001.png",
+        "suffix": ".png",
+        "frame": 1
+      }
+    ],
+    "side_pairs": [
+      {
+        "reference": "/workspace/scratch/44ac9c681f80/validation/native-043-package/compositor_file_output-70c0622c/reference side outputs/color_0001.png",
+        "actual": "/workspace/scratch/44ac9c681f80/validation/native-043-package/compositor_file_output-70c0622c/side outputs/color_0001.png"
+      }
+    ],
+    "completed_retry_without_render": true,
+    "native_render_calls": 1,
+    "comparisons": [
+      {
+        "format": "PNG",
+        "width": 48,
+        "height": 32,
+        "bit_depth": 8,
+        "pixels_exact": true
+      }
+    ],
+    "side_comparisons": [
+      {
+        "format": "PNG",
+        "width": 48,
+        "height": 32,
+        "bit_depth": 8,
+        "pixels_exact": true
+      }
+    ],
+    "seconds": 0.7166564439994545,
+    "status": "passed"
+  },
+  {
+    "case": "two_frame_sequence",
+    "version": "0.4.3",
+    "blender": "4.4.3",
+    "build": "802179c51ccc",
+    "settings": {
+      "file_format": "PNG",
+      "color_mode": "RGBA",
+      "color_depth": "8",
+      "exr_codec": "ZIP",
+      "quality": 90,
+      "compression": 15,
+      "views_format": "INDIVIDUAL",
+      "use_border": false,
+      "use_crop_to_border": false,
+      "border_min_x": 0.0,
+      "border_max_x": 1.0,
+      "border_min_y": 0.0,
+      "border_max_y": 1.0,
+      "use_multiview": false,
+      "use_compositing": false,
+      "samples": 8,
+      "seed": 913,
+      "use_adaptive_sampling": false,
+      "use_denoising": false
+    },
+    "eligibility": {
+      "supported": true,
+      "reasons": [],
+      "codes": []
+    },
+    "pairs": [
+      {
+        "reference": "/workspace/scratch/44ac9c681f80/validation/native-043-package/two_frame_sequence-0842c199/reference_000001/final.png",
+        "actual": "/workspace/scratch/44ac9c681f80/validation/native-043-package/two_frame_sequence-0842c199/shared result with spaces/frames/frame_000001.png",
+        "suffix": ".png",
+        "frame": 1
+      },
+      {
+        "reference": "/workspace/scratch/44ac9c681f80/validation/native-043-package/two_frame_sequence-0842c199/reference_000002/final.png",
+        "actual": "/workspace/scratch/44ac9c681f80/validation/native-043-package/two_frame_sequence-0842c199/shared result with spaces/frames/frame_000002.png",
+        "suffix": ".png",
+        "frame": 2
+      }
+    ],
+    "side_pairs": [],
+    "completed_retry_without_render": true,
+    "native_render_calls": 2,
+    "comparisons": [
+      {
+        "format": "PNG",
+        "width": 48,
+        "height": 32,
+        "bit_depth": 8,
+        "pixels_exact": true
+      },
+      {
+        "format": "PNG",
+        "width": 48,
+        "height": 32,
+        "bit_depth": 8,
+        "pixels_exact": true
+      }
+    ],
+    "side_comparisons": [],
+    "seconds": 0.9212181189996045,
+    "status": "passed"
+  },
+  {
+    "case": "stereo_save_retry",
+    "version": "0.4.3",
+    "blender": "4.4.3",
+    "build": "802179c51ccc",
+    "settings": {
+      "file_format": "PNG",
+      "color_mode": "RGBA",
+      "color_depth": "8",
+      "exr_codec": "ZIP",
+      "quality": 90,
+      "compression": 15,
+      "views_format": "INDIVIDUAL",
+      "use_border": false,
+      "use_crop_to_border": false,
+      "border_min_x": 0.0,
+      "border_max_x": 1.0,
+      "border_min_y": 0.0,
+      "border_max_y": 1.0,
+      "use_multiview": true,
+      "use_compositing": false,
+      "samples": 8,
+      "seed": 913,
+      "use_adaptive_sampling": false,
+      "use_denoising": false
+    },
+    "eligibility": {
+      "supported": false,
+      "reasons": [
+        "Stereo and multiview output use whole-frame rendering."
+      ],
+      "codes": [
+        "multiview"
+      ]
+    },
+    "pairs": [
+      {
+        "reference": "/workspace/scratch/44ac9c681f80/validation/native-043-package/stereo_save_retry-d92fc841/reference_000001/final_L.png",
+        "actual": "/workspace/scratch/44ac9c681f80/validation/native-043-package/stereo_save_retry-d92fc841/shared result with spaces/frames/frame_000001_L.png",
+        "suffix": "_L.png",
+        "frame": 1
+      },
+      {
+        "reference": "/workspace/scratch/44ac9c681f80/validation/native-043-package/stereo_save_retry-d92fc841/reference_000001/final_R.png",
+        "actual": "/workspace/scratch/44ac9c681f80/validation/native-043-package/stereo_save_retry-d92fc841/shared result with spaces/frames/frame_000001_R.png",
+        "suffix": "_R.png",
+        "frame": 1
+      }
+    ],
+    "side_pairs": [],
+    "completed_retry_without_render": true,
+    "native_render_calls": 2,
+    "comparisons": [
+      {
+        "format": "PNG",
+        "width": 48,
+        "height": 32,
+        "bit_depth": 8,
+        "pixels_exact": true
+      },
+      {
+        "format": "PNG",
+        "width": 48,
+        "height": 32,
+        "bit_depth": 8,
+        "pixels_exact": true
+      }
+    ],
+    "side_comparisons": [],
+    "seconds": 0.8175115290005124,
+    "status": "passed"
+  },
+  {
+    "case": "cropped_border_save_retry",
+    "version": "0.4.3",
+    "blender": "4.4.3",
+    "build": "802179c51ccc",
+    "settings": {
+      "file_format": "PNG",
+      "color_mode": "RGBA",
+      "color_depth": "8",
+      "exr_codec": "ZIP",
+      "quality": 90,
+      "compression": 15,
+      "views_format": "INDIVIDUAL",
+      "use_border": true,
+      "use_crop_to_border": true,
+      "border_min_x": 0.25,
+      "border_max_x": 0.75,
+      "border_min_y": 0.25,
+      "border_max_y": 0.75,
+      "use_multiview": false,
+      "use_compositing": false,
+      "samples": 8,
+      "seed": 913,
+      "use_adaptive_sampling": false,
+      "use_denoising": false
+    },
+    "eligibility": {
+      "supported": false,
+      "reasons": [
+        "Render regions retain their original behavior through whole-frame rendering."
+      ],
+      "codes": [
+        "render_border"
+      ]
+    },
+    "pairs": [
+      {
+        "reference": "/workspace/scratch/44ac9c681f80/validation/native-043-package/cropped_border_save_retry-741c4208/reference_000001/final.png",
+        "actual": "/workspace/scratch/44ac9c681f80/validation/native-043-package/cropped_border_save_retry-741c4208/shared result with spaces/frames/frame_000001.png",
+        "suffix": ".png",
+        "frame": 1
+      }
+    ],
+    "side_pairs": [],
+    "completed_retry_without_render": true,
+    "native_render_calls": 1,
+    "comparisons": [
+      {
+        "format": "PNG",
+        "width": 24,
+        "height": 16,
+        "bit_depth": 8,
+        "pixels_exact": true
+      }
+    ],
+    "side_comparisons": [],
+    "seconds": 0.666407247999814,
+    "status": "passed"
+  },
+  {
+    "case": "stereo_multiview_exr",
+    "version": "0.4.3",
+    "blender": "4.4.3",
+    "build": "802179c51ccc",
+    "settings": {
+      "file_format": "OPEN_EXR_MULTILAYER",
+      "color_mode": "RGBA",
+      "color_depth": "32",
+      "exr_codec": "ZIP",
+      "quality": 90,
+      "compression": 15,
+      "views_format": "MULTIVIEW",
+      "use_border": false,
+      "use_crop_to_border": false,
+      "border_min_x": 0.0,
+      "border_max_x": 1.0,
+      "border_min_y": 0.0,
+      "border_max_y": 1.0,
+      "use_multiview": true,
+      "use_compositing": false,
+      "samples": 8,
+      "seed": 913,
+      "use_adaptive_sampling": false,
+      "use_denoising": false
+    },
+    "eligibility": {
+      "supported": false,
+      "reasons": [
+        "Stereo and multiview output use whole-frame rendering."
+      ],
+      "codes": [
+        "multiview"
+      ]
+    },
+    "pairs": [
+      {
+        "reference": "/workspace/scratch/44ac9c681f80/validation/native-043-package/stereo_multiview_exr-760ae773/reference_000001/final.exr",
+        "actual": "/workspace/scratch/44ac9c681f80/validation/native-043-package/stereo_multiview_exr-760ae773/shared result with spaces/frames/frame_000001.exr",
+        "suffix": ".exr",
+        "frame": 1
+      }
+    ],
+    "side_pairs": [],
+    "completed_retry_without_render": true,
+    "native_render_calls": 1,
+    "comparisons": [
+      {
+        "format": "EXR",
+        "compression": "Compression.ZIP_COMPRESSION",
+        "channel_types": [
+          "float32"
+        ],
+        "channels": 30,
+        "pixels_exact": true
+      }
+    ],
+    "side_comparisons": [],
+    "seconds": 0.7694417979992068,
+    "status": "passed"
+  },
+  {
+    "case": "viewer_only",
+    "version": "0.4.3",
+    "blender": "4.4.3",
+    "build": "802179c51ccc",
+    "settings": {
+      "file_format": "PNG",
+      "color_mode": "RGBA",
+      "color_depth": "8",
+      "exr_codec": "ZIP",
+      "quality": 90,
+      "compression": 15,
+      "views_format": "INDIVIDUAL",
+      "use_border": false,
+      "use_crop_to_border": false,
+      "border_min_x": 0.0,
+      "border_max_x": 1.0,
+      "border_min_y": 0.0,
+      "border_max_y": 1.0,
+      "use_multiview": false,
+      "use_compositing": true,
+      "samples": 8,
+      "seed": 913,
+      "use_adaptive_sampling": false,
+      "use_denoising": false
+    },
+    "eligibility": {
+      "supported": false,
+      "reasons": [
+        "The compositor has no active connected Composite output; whole-frame rendering preserves its native result."
+      ],
+      "codes": [
+        "compositor_output"
+      ]
+    },
+    "pairs": [
+      {
+        "reference": "/workspace/scratch/44ac9c681f80/validation/native-043-package/viewer_only-93f96bcc/reference_000001/final.png",
+        "actual": "/workspace/scratch/44ac9c681f80/validation/native-043-package/viewer_only-93f96bcc/shared result with spaces/frames/frame_000001.png",
+        "suffix": ".png",
+        "frame": 1
+      }
+    ],
+    "side_pairs": [],
+    "completed_retry_without_render": true,
+    "native_render_calls": 1,
+    "comparisons": [
+      {
+        "format": "PNG",
+        "width": 48,
+        "height": 32,
+        "bit_depth": 8,
+        "pixels_exact": true
+      }
+    ],
+    "side_comparisons": [],
+    "seconds": 0.870139286000267,
+    "status": "passed"
+  }
+]

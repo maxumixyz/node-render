@@ -1,0 +1,14 @@
+{
+  "Monster": {
+    "original_bytes": 78093208,
+    "original_sha256": "9463082f8d365ad8ae19c1ba86429deb3b532c5a2d0db0b9492c3c759f64d28d",
+    "snapshot_bytes": 76245929,
+    "snapshot_sha256": "b80ee04d34588d8e8011c269960d835866e80d57340703c86fa2d993d952284d"
+  },
+  "Barcelona": {
+    "original_bytes": 8485449,
+    "original_sha256": "92162db8cabcd03641c53df95554b604b494ba74a76a099c7e06637e9379120a",
+    "snapshot_bytes": 6415225,
+    "snapshot_sha256": "d7abe4abc6f80d12337faf25f8a8a9e14c15e87a247c8052450db07aabe65688"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "monster": {
+    "original": {
+      "measurements": [
+        {
+          "locale": "zh_HANS",
+          "material_key": "61f07b36419b32c71e11a438b2d10ec54a1344635e84bde8482fbd9cf18b8b46",
+          "render_key": "926c4ecee2a0a5b7c3bcd1b71b1fca6f582e3e01046423d5de30533e972c7bad",
+          "blender_build": "802179c51ccc"
+        },
+        {
+          "locale": "en_US",
+          "material_key": "c58fcae0e7487b8a05dba97891238391e84eb939b8d1947fa38de1566eedbee3",
+          "render_key": "27a9662a387415a712f36812ffa7a13b65f6fcd5ac8634d50dde8e8a07d32741",
+          "blender_build": "802179c51ccc"
+        }
+      ],
+      "same_render_key": false
+    },
+    "snapshot": {
+      "measurements": [
+        {
+          "locale": "zh_HANS",
+          "material_key": "61f07b36419b32c71e11a438b2d10ec54a1344635e84bde8482fbd9cf18b8b46",
+          "render_key": "926c4ecee2a0a5b7c3bcd1b71b1fca6f582e3e01046423d5de30533e972c7bad",
+          "blender_build": "802179c51ccc"
+        },
+        {
+          "locale": "en_US",
+          "material_key": "61f07b36419b32c71e11a438b2d10ec54a1344635e84bde8482fbd9cf18b8b46",
+          "render_key": "926c4ecee2a0a5b7c3bcd1b71b1fca6f582e3e01046423d5de30533e972c7bad",
+          "blender_build": "802179c51ccc"
+        }
+      ],
+      "same_render_key": true
+    }
+  },
+  "barcelona": {
+    "original": {
+      "measurements": [
+        {
+          "locale": "zh_HANS",
+          "material_key": "59972e293cae4d6bd8f97fb8935ea536c15817501083c1beacb3d4805213f2dd",
+          "render_key": "d6b2a4dc2701c06b5c6c9cbca996137b3b69eaf9284e1e8bbb071532078f9a11",
+          "blender_build": "802179c51ccc"
+        },
+        {
+          "locale": "en_US",
+          "material_key": "1ddd70c15dcac75468087141b840f34449d76260c373b1636a9bf48cf6af99de",
+          "render_key": "ffdb1ac9d5849e6ba1daea3833c75d27f68ef6561c42c81e404d954b8b30d0bc",
+          "blender_build": "802179c51ccc"
+        }
+      ],
+      "same_render_key": false
+    },
+    "snapshot": {
+      "measurements": [
+        {
+          "locale": "zh_HANS",
+          "material_key": "59972e293cae4d6bd8f97fb8935ea536c15817501083c1beacb3d4805213f2dd",
+          "render_key": "d6b2a4dc2701c06b5c6c9cbca996137b3b69eaf9284e1e8bbb071532078f9a11",
+          "blender_build": "802179c51ccc"
+        },
+        {
+          "locale": "en_US",
+          "material_key": "59972e293cae4d6bd8f97fb8935ea536c15817501083c1beacb3d4805213f2dd",
+          "render_key": "d6b2a4dc2701c06b5c6c9cbca996137b3b69eaf9284e1e8bbb071532078f9a11",
+          "blender_build": "802179c51ccc"
+        }
+      ],
+      "same_render_key": true
+    }
+  }
+}

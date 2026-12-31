@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "addon_version": "0.4.3",
+  "installed_package_sha256": "c8b518cb326043a0959a3419c15f1cc8d70ac5e9c72a07161da3196df5a8c16e",
+  "runtime_files_verified": 12,
+  "new_modules_verified": [
+    "image_io.py",
+    "storage.py",
+    "exr_container.py"
+  ],
+  "all_runtime_sha256": {
+    "compat.py": "0267783a3f8713aac73501dfff10d828666c721a6e5448b2a5d4ee5f84cba8e7",
+    "exr.py": "55405883f6aa81a788b27696d7817354fcfd7113682ae5b7b57110165a5ddc63",
+    "exr_container.py": "40f2413d865bb5476a5bad66f6d2c6b06ee5c00d35c7fef51d1432a41227857a",
+    "exr_zip.py": "39de734528f132631138705f92c2fe31a5fc9c3bf9bc9f7a3017ee4d53ac6b2e",
+    "image_io.py": "45cf58b0900233e558602085ac4a7e20370a84a21b050f344a7ac8fa5a9ea340",
+    "postprocess.py": "37cb96d9438719950b72b7ece0d4404b15479f0bc8dc145011e3083934f8a742",
+    "reporting.py": "e10cfac280849b01ee4b8e974555f7b5bb016402d3fb0c0f247054b03ebf4fc6",
+    "sequence.py": "d7f54a7f5a2613d6886ff265c7b57cfbd62849794adf8e1c1127e67b240a4da2",
+    "state.py": "604f6441caddf17111f33a56aeb05024e344d5443b06f276eb65edae34c970fb",
+    "storage.py": "8e35e02d0a1d5d86dc0f8441aa28929fe41038a690f8e523969de0ef87580061",
+    "worker.py": "c1d043ceb4f1cea3152eda55e9a1e7903f455f79936d41b04675a14277a6255d",
+    "core/learning.py": "5cb7bb603a621aec8f4367a15c9fe662d90bc0d587581a2da9da3d8796d5e8cc"
+  },
+  "idempotent": true,
+  "scope": "Local Linux verified deployment using exact installer bytes; no SMB/macOS/Windows claim"
+}

@@ -1,0 +1,160 @@
+{
+  "field_controls": [
+    {
+      "endpoint": "share host",
+      "cases": [
+        {
+          "case": "0.4.3-503",
+          "ok": true,
+          "seconds": 0.0,
+          "value": {
+            "sha256": "138a8d493cfc68d6255bf6db4ebe0adf7af3536abcc0a530de77fae0b0e222f3",
+            "bytes": 503,
+            "attempts": 1,
+            "reused": false,
+            "seconds": 0.0
+          }
+        },
+        {
+          "case": "chunk-65536-503",
+          "ok": true,
+          "seconds": 0.0,
+          "value": {
+            "size": 503,
+            "retained": false
+          }
+        },
+        {
+          "case": "0.4.3-167772160",
+          "ok": true,
+          "seconds": 1.4540000000015425,
+          "value": {
+            "sha256": "ef6f802c7c0098e3354a74e5cd9d79b9e8fb22d6ee80e3a6dea4e89876ce7ca0",
+            "bytes": 167772160,
+            "attempts": 1,
+            "reused": false,
+            "seconds": 1.4540000000015425
+          }
+        },
+        {
+          "case": "chunk-65536-167772160",
+          "ok": true,
+          "seconds": 1.5780000000013388,
+          "value": {
+            "size": 167772160,
+            "retained": false
+          }
+        },
+        {
+          "case": "chunk-1048576-167772160",
+          "ok": true,
+          "seconds": 1.5779999999977008,
+          "value": {
+            "size": 167772160,
+            "retained": false
+          }
+        }
+      ]
+    },
+    {
+      "endpoint": "remote laptop",
+      "cases": [
+        {
+          "case": "0.4.3-503",
+          "ok": true,
+          "seconds": 0.046999999991385266,
+          "value": {
+            "sha256": "86a908e4016b39355341052e6f65fc1034ae9cb2bdb18b5e3c01634c50a0bfe9",
+            "bytes": 503,
+            "attempts": 1,
+            "reused": false,
+            "seconds": 0.031000000017229468
+          }
+        },
+        {
+          "case": "chunk-65536-503",
+          "ok": true,
+          "seconds": 0.031000000017229468,
+          "value": {
+            "size": 503,
+            "retained": false
+          }
+        },
+        {
+          "case": "original-exception",
+          "operation": "written = writer.write(block)",
+          "function": "_copy_verified",
+          "errno": 22,
+          "winerror": null,
+          "offset": 0
+        },
+        {
+          "case": "0.4.3-165237682",
+          "ok": false
+        },
+        {
+          "case": "chunk-65536-165237682",
+          "ok": true,
+          "seconds": 5.030999999988126,
+          "value": {
+            "size": 165237682,
+            "retained": true
+          }
+        },
+        {
+          "case": "chunk-1048576-165237682",
+          "ok": true,
+          "seconds": 3.437000000005355,
+          "value": {
+            "size": 165237682,
+            "retained": true
+          }
+        }
+      ]
+    }
+  ],
+  "standalone": {
+    "mapped": [
+      {
+        "bytes": 503,
+        "sha256": "9f19aa76bdb35a5b1ca4c989c5fe33b854fe97853be9119600fcd779eb541d50",
+        "publish_seconds": 0.014999999999417923,
+        "readback_seconds": 0.01600000000325963,
+        "reused": true
+      },
+      {
+        "bytes": 167772167,
+        "sha256": "36630dc0605cf9fcebf1e5b8a14e97aa86a4a52df8d594ffc4aa68d807620fa3",
+        "publish_seconds": 0.2819999999992433,
+        "readback_seconds": 0.31199999999807915,
+        "reused": true
+      },
+      {
+        "passed": true,
+        "seconds": 0.9220000000022992,
+        "free_bytes": 97658109952
+      }
+    ],
+    "unc": [
+      {
+        "bytes": 503,
+        "sha256": "de373b7779e9500a476191227a65a0bd3442569365c42fab0f9cb64c9f0e0ece",
+        "publish_seconds": 0.0,
+        "readback_seconds": 0.0,
+        "reused": true
+      },
+      {
+        "bytes": 167772167,
+        "sha256": "eda94142f83e431c8361522375ad0a16367868cdd05921c8f1d829f60451ccda",
+        "publish_seconds": 0.2820000000028813,
+        "readback_seconds": 0.2969999999986612,
+        "reused": true
+      },
+      {
+        "passed": true,
+        "seconds": 0.9219999999986612,
+        "free_bytes": 97658109952
+      }
+    ]
+  }
+}

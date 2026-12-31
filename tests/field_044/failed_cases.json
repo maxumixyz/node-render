@@ -1,0 +1,26 @@
+[
+  {
+    "case": "native-2",
+    "manager_status": "failed",
+    "native_error": "oneAPI memory operation error",
+    "result_unknown": true,
+    "last_logged_sample": 325,
+    "exit_3221226505": true,
+    "manual_and_automatic_panel_refresh_verified": true
+  },
+  {
+    "case": "Monster-gpu",
+    "manager_status": "failed",
+    "render_key_disagreement": true
+  },
+  {
+    "case": "Monster-mixed",
+    "manager_status": "failed",
+    "render_key_disagreement": true
+  },
+  {
+    "case": "Barcelona",
+    "manager_status": "failed",
+    "render_key_disagreement": true
+  }
+]
