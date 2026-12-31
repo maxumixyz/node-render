@@ -287,8 +287,12 @@ def publish_file(source, destination, expected_sha256=None, attempts=3, replace_
             except OSError:
                 pass
             if attempt < attempts:
-                print("NODE RENDER TRANSFER: attempt " + str(attempt) + " failed; retrying " +
-                      str(destination) + ": " + errors[-1], flush=True)
+                message = f"NODE RENDER TRANSFER: attempt {attempt} failed; retrying {destination}: {errors[-1]}"
+                try:
+                    print(message, flush=True)
+                except UnicodeEncodeError:
+                    # A redirected Windows console can use a narrower encoding than the filesystem.
+                    print(message.encode("ascii", "backslashreplace").decode("ascii"), flush=True)
                 time.sleep(min(0.25 * (2 ** (attempt - 1)), 2.0))
         finally:
             _remove_temporary(temporary)

@@ -166,7 +166,8 @@ class ReportCompletionReviewTests(unittest.TestCase):
             self.assertEqual(sum(part["length"] for part in contributors["node-b"]["parts"]), 750)
             self.assertEqual(contributors["node-a"]["profile"], original_profile)
             self.assertEqual(contributors["node-b"]["profile"], recovery_profile)
-            table = (root / "report.html").read_text().split("<tbody>", 1)[1].split("</tbody>", 1)[0]
+            report = (root / "report.html").read_text(encoding="utf-8")
+            table = report.split("<tbody>", 1)[1].split("</tbody>", 1)[0]
             self.assertIn("Original computer", table)
             self.assertIn("Recovery computer", table)
             self.assertIn("50 (6.2%)", table)

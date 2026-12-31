@@ -1,6 +1,7 @@
 from pathlib import Path
 import ctypes
 import hashlib
+import io
 import json
 import os
 import sys
@@ -81,6 +82,21 @@ class StorageTests(unittest.TestCase):
 
         with mock.patch.object(storage, "digest_file", side_effect=digest):
             result = self.publish()
+        self.assertEqual(result["attempts"], 2)
+        self.assertEqual(self.destination.read_bytes(), self.payload)
+        self.assert_no_transfer_files()
+
+    def test_retry_survives_unicode_path_on_legacy_windows_console(self):
+        with io.TextIOWrapper(io.BytesIO(), encoding="cp1252", errors="strict") as log:
+            with mock.patch.object(sys, "stdout", log), mock.patch.object(
+                storage, "_copy_verified", side_effect=[OSError("connection lost"), mock.DEFAULT],
+                wraps=storage._copy_verified
+            ):
+                result = self.publish()
+            log.seek(0)
+            message = log.read()
+        self.assertIn("connection lost", message)
+        self.assertIn(r"\u6d4b\u8bd5", message)
         self.assertEqual(result["attempts"], 2)
         self.assertEqual(self.destination.read_bytes(), self.payload)
         self.assert_no_transfer_files()
