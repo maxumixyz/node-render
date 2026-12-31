@@ -1,6 +1,10 @@
 # Compatibility
 
-## Validation scope for 0.4.4
+## 0.4.5 logging update
+
+Worker logs escape characters that a limited console cannot encode. Render paths, filenames and metadata retain their original text. The 0.4.5 update requires the matching Manager script. New jobs use the updated runtime. Previously submitted jobs retain their original runtime.
+
+## Physical farm tests with 0.4.4
 
 Windows Blender 4.4.3 (802179c51ccc) and Flamenco 3.9.3 are the field reference. The release bundle contains the per-case results in `docs/VALIDATION_0.4.4.zh-CN.md`. Linux CPU results supplied with earlier releases are historical. Other Blender versions, macOS, HIP, Metal and other storage servers require independent validation.
 

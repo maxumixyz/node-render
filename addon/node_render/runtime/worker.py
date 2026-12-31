@@ -23,6 +23,7 @@ from core.learning import (append_observation, build_plan, decide_plan, history_
                            load_observations, model_from_observation, with_regime)
 from compat import inspect_scene, scene_context
 import exr
+from nr_log import log
 import exr_zip
 import image_io
 import storage
@@ -32,7 +33,7 @@ from state import (atomic_json, checkpoint_ticket, claim_slot, commit_ticket, co
                    shared_lock, transaction)
 from reporting import refresh_job_report, write_report, write_submission
 
-VERSION = "0.4.4"
+VERSION = "0.4.5"
 
 
 def assigned_worker(manager_url, task_id):
@@ -91,8 +92,8 @@ def _remember_profile(cfg, context, profile, identity):
     atomic_json(path, {"schema": 2, "node_id": identity["id"], "node_name": identity["name"],
                       "profile": profile, "profile_key": context["profile_key"], "context": context,
                       "observed_at": time.time(), "job_id": cfg["job_id"], "version": VERSION})
-    print("NODE RENDER DEVICES:", profile["backend"],
-          ", ".join(device["name"] for device in profile["devices"]), flush=True)
+    log("NODE RENDER DEVICES:", profile["backend"],
+          ", ".join(device["name"] for device in profile["devices"]))
 
 
 def _render_key(scene, context):
@@ -115,7 +116,7 @@ def _learn(directory, observation):
     try:
         append_observation(directory, observation)
     except (OSError, ValueError) as error:
-        print("NODE RENDER: image saved; timing history could not be updated:", error, flush=True)
+        log("NODE RENDER: image saved; timing history could not be updated:", error)
 
 
 def _observation(context, cfg, identity, phase, samples, seconds, event, overhead=None):
@@ -181,7 +182,7 @@ def _clear_local_result(scope):
                 else:
                     path.unlink(missing_ok=True)
     except (OSError, storage.StorageError) as error:
-        print("NODE RENDER: published result is safe; local cache cleanup will wait: " + str(error), flush=True)
+        log("NODE RENDER: published result is safe; local cache cleanup will wait: " + str(error))
 
 
 def _cached_record(directory, scope, names):
@@ -201,7 +202,7 @@ def _cached_record(directory, scope, names):
                 raise ValueError("Local result failed its content hash check")
         return value
     except (OSError, ValueError, KeyError, TypeError) as error:
-        print("NODE RENDER: incomplete local cache will be replaced: " + str(error), flush=True)
+        log("NODE RENDER: incomplete local cache will be replaced: " + str(error))
         manifest.unlink(missing_ok=True)
         return None
 
@@ -256,7 +257,7 @@ def _subset(scene, root, attempt, name, offset, length, total, dimensions, requi
             record = {"scope": scope, "part": part}
             atomic_json(local / "result.json", record)
         else:
-            print("NODE RENDER: reusing locally validated samples; retrying transfer only", offset, length, flush=True)
+            log("NODE RENDER: reusing locally validated samples; retrying transfer only", offset, length)
         part = dict(record["part"])
         transfer = storage.publish_file(output, destination, part["sha256"])
         part.update(file=destination.relative_to(root).as_posix(), transfer_seconds=transfer["seconds"],
@@ -337,10 +338,10 @@ def _register_plan(directory, scene, cfg, context, history, slot, task_id, token
                 elif plan.get("allocation") is not None:
                     plan["allocation"] = _expand_allocation(plan["allocation"], cfg, active_slots)
                 state["plan"] = plan
-                print("NODE RENDER PLAN:", json.dumps(plan, ensure_ascii=False), flush=True)
+                log("NODE RENDER PLAN:", json.dumps(plan, ensure_ascii=False))
                 return plan
         if time.monotonic() >= next_notice:
-            print("NODE RENDER: waiting for selected computers to verify their saved configuration", flush=True)
+            log("NODE RENDER: waiting for selected computers to verify their saved configuration")
             next_notice = time.monotonic() + 10
         time.sleep(0.1)
 
@@ -394,10 +395,10 @@ def _calibrated_allocation(directory, cfg, slot, token, task_id, measured, ident
                 if len(measurements) < len(required_slots):
                     plan.setdefault("reasons", []).append({"code": "calibration_timeout",
                         "message": "Calibration deadline reached; missing rates remain provisional and retries keep their exact intervals."})
-                print("NODE RENDER ALLOCATION:", json.dumps(plan["allocation"]), flush=True)
+                log("NODE RENDER ALLOCATION:", json.dumps(plan["allocation"]))
                 return plan
         if time.monotonic() >= next_notice:
-            print("NODE RENDER: waiting for reusable pilot samples from other computers", flush=True)
+            log("NODE RENDER: waiting for reusable pilot samples from other computers")
             next_notice = time.monotonic() + 10
         time.sleep(0.2)
 
@@ -450,8 +451,8 @@ def _whole_frame(scene, root, attempt, cache_scope=None):
                     save_attempts = 1
                 except (OSError, ValueError, RuntimeError) as error:
                     if render.use_multiview:
-                        print("NODE RENDER SAVE: retrying the native multiview render after a local save failure: " +
-                              str(error), flush=True)
+                        log("NODE RENDER SAVE: retrying the native multiview render after a local save failure: " +
+                              str(error))
                         retry_start = time.monotonic()
                         if "FINISHED" not in bpy.ops.render.render(write_still=True):
                             raise RuntimeError("Complete-frame retry was cancelled")
@@ -474,7 +475,7 @@ def _whole_frame(scene, root, attempt, cache_scope=None):
             finally:
                 render.filepath = original_path
         else:
-            print("NODE RENDER: reusing locally validated complete frame; retrying transfer only", flush=True)
+            log("NODE RENDER: reusing locally validated complete frame; retrying transfer only")
         files, transfer_seconds = [], 0.0
         for item in record["whole"]["files"]:
             source = local / item["local_name"]
@@ -501,7 +502,7 @@ def _part(scene, cfg, root, directory, attempt, checkpoints, task_id, token,
         metadata = exr.inspect(root / saved["file"], length, dimensions=dimensions)
         if requirements is not None:
             exr.validate_output_pixels(root / saved["file"], requirements, metadata)
-        print("NODE RENDER: reused completed", name, "samples", offset, length, flush=True)
+        log("NODE RENDER: reused completed", name, "samples", offset, length)
         return saved
     producer = {"history_context": context, "producer_id": identity["id"], "producer_name": identity["name"],
                 "phase": name, "call_state": call_state}
@@ -563,7 +564,7 @@ def render_samples(scene, cfg, root, history_dir, identity, task_id):
         verify_receipt(root, ticket["receipt"])
         for part in ticket["receipt"].get("parts", []):
             _learn_part(history_dir, cfg, part)
-        print("NODE RENDER: reused committed task", task_id, flush=True)
+        log("NODE RENDER: reused committed task", task_id)
         return
     slot, token = ticket["slot"], ticket["token"]
     plan = _register_plan(directory, scene, cfg, context, history, slot, task_id, token, initial["render_key"])
@@ -634,7 +635,7 @@ def render_samples(scene, cfg, root, history_dir, identity, task_id):
     receipt["completed_at"] = time.time()
     commit_ticket(directory, task_id, token, receipt)
     _learn_part(history_dir, cfg, production)
-    print("NODE RENDER: committed", identity["name"], allocation, flush=True)
+    log("NODE RENDER: committed", identity["name"], allocation)
 
 
 def verify_receipt(root, receipt):
@@ -728,7 +729,7 @@ def _merge_locally(scene, cfg, root, identity, task_id, state, receipts, parts):
                       "fetch_seconds": fetch_seconds}
             atomic_json(local / "result.json", record)
         else:
-            print("NODE RENDER: reusing locally validated final image; retrying publication only", flush=True)
+            log("NODE RENDER: reusing locally validated final image; retrying publication only")
         return local, record, scope
 
 
@@ -747,7 +748,7 @@ def merge_frame(scene, cfg, root, identity, task_id):
                 existing = read_json(completion)
                 if _published_valid(root, existing):
                     refresh_job_report(root, cfg)
-                    print("NODE RENDER: reused completed frame", cfg["frame"], flush=True)
+                    log("NODE RENDER: reused completed frame", cfg["frame"])
                     return
             except (OSError, ValueError, KeyError, TypeError):
                 pass
@@ -787,7 +788,7 @@ def merge_frame(scene, cfg, root, identity, task_id):
         refresh_job_report(root, cfg)
         if local_scope is not None:
             _clear_local_result(local_scope)
-        print("NODE RENDER COMPLETE:", published, flush=True)
+        log("NODE RENDER COMPLETE:", published)
 
 
 def _frame_guard(cfg, root):
@@ -855,7 +856,7 @@ def render_frame(scene, cfg, root, history_dir, identity, task_id):
     if _whole_timing_is_exact(scene) and output.get("render_attempts", 1) == 1:
         _learn(history_dir, _observation(context, cfg, identity, "production",
             scene.cycles.samples, output["seconds"], f'{cfg["job_id"]}:{cfg["frame"]}:whole'))
-    print("NODE RENDER COMPLETE:", published, flush=True)
+    log("NODE RENDER COMPLETE:", published)
 
 
 def _preflight(scene, cfg, root, identity, task_id, phase):
@@ -888,11 +889,11 @@ def _preflight(scene, cfg, root, identity, task_id, phase):
     # native behavior, while making potential image differences visible.
     missing = sorted(set(missing))
     if missing:
-        print(f"NODE RENDER WARNING: {len(missing)} external asset path(s) not found on "
+        log(f"NODE RENDER WARNING: {len(missing)} external asset path(s) not found on "
               f"{identity['name']}; continuing with Blender's native behavior. "
-              "Check the final image for missing resources.", flush=True)
+              "Check the final image for missing resources.")
         for path in missing:
-            print("NODE RENDER WARNING: missing external asset: " + path, flush=True)
+            log("NODE RENDER WARNING: missing external asset: " + path)
     value = {"version": VERSION, "job_id": cfg["job_id"], "node_id": identity["id"],
              "node_name": identity["name"], "task_id": task_id, "phase": phase,
              "blend_loaded": bool(bpy.data.filepath), "runtime_readable": True,
@@ -935,7 +936,7 @@ def run(cfg, phase, task_id, identity=None, job_root=None):
         root = root.resolve()
     else:
         root = Path(bpy.path.abspath(scene.render.filepath)).parent.resolve()
-    print("NODE RENDER JOB ROOT:", root, flush=True)
+    log("NODE RENDER JOB ROOT:", root)
     root.mkdir(parents=True, exist_ok=True)
     history_dir = _metadata_root() / "history"
     history_dir.mkdir(parents=True, exist_ok=True)
@@ -961,7 +962,7 @@ def run(cfg, phase, task_id, identity=None, job_root=None):
             report.update(label=cfg.get("output_label", "Node Render"))
             write_report(root, report)
             write_submission(_metadata_root(), cfg, root, "completed")
-            print("NODE RENDER COMPLETE:", report["completed_frames"], "frames", root / "frames", flush=True)
+            log("NODE RENDER COMPLETE:", report["completed_frames"], "frames", root / "frames")
         else:
             raise ValueError("Unknown task phase")
         if phase in {"merge", "frame"}:

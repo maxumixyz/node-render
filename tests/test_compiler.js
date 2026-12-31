@@ -32,7 +32,7 @@ function compile(overrides = {}, count = 2, options = {}) {
   const job = {
     jobID: "fedcba98-7654-3210-fedc-ba9876543210",
     settings: {
-      runtime_version: "0.4.4", engine: "CYCLES", mode: "STILL", frames: "1", total_samples: 1000,
+      runtime_version: "0.4.5", engine: "CYCLES", mode: "STILL", frames: "1", total_samples: 1000,
       nodes_json: JSON.stringify(Array.from({length: count}, (_, index) => ({id: workerID(index), name: `Computer ${index + 1}`}))),
       manager_url: "http://127.0.0.1:8080/", runtime_path: "Z:/renders/.node-render/runtime/0.3.0/worker.py",
       submission_token: "11111111-2222-4333-8444-555555555555", output_label: "Example Scene", submitted_at: "20261205T060000Z",
@@ -79,7 +79,7 @@ check("1, 2, 3 and 32 computers use ordinary Blender tasks", () => {
       assert.equal(taskConfig(task).nodes.length, count);
       assert.equal(taskConfig(task).job_id, job.jobID);
       assert.ok(argument(task, "--python-expr").includes("runpy.run_path(runtime"));
-      assert.equal(taskConfig(task).version, "0.4.4");
+      assert.equal(taskConfig(task).version, "0.4.5");
       assert.equal(taskConfig(task).frame_count, 1);
     }
     if (count > 1) {
@@ -176,7 +176,7 @@ check("UUID shape and case duplicates cannot define duplicate machines", () => {
 
 check("invalid settings fail before commands are authored", () => {
   const cases = [
-    {runtime_version: "0.3.1"}, {runtime_version: "0.4.1"}, {engine: "BLENDER_EEVEE_NEXT"}, {mode: "UNKNOWN"}, {learning_mode: "INVALID"},
+    {runtime_version: "0.3.1"}, {runtime_version: "0.4.1"}, {runtime_version: "0.4.4"}, {engine: "BLENDER_EEVEE_NEXT"}, {mode: "UNKNOWN"}, {learning_mode: "INVALID"},
     {total_samples: 0}, {total_samples: 1.5}, {total_samples: 16777217},
     {format: "FFMPEG"}, {nodes_json: "[]"}, {nodes_json: "{}"}, {nodes_json: "not json"},
     {scene: ""}, {scene: "Scene\u0000evil"}, {runtime_path: "x\ny"}, {project_key: ""},
@@ -254,7 +254,7 @@ check("performance generations and frame counts reach every task unchanged", () 
 check("Manager component exposes the required typed version marker", () => {
   const {sandbox} = compile();
   const settings = copy(vm.runInContext("JOB_TYPE.settings", sandbox));
-  assert.equal(settings.find(item => item.key === "runtime_version").default, "0.4.4");
+  assert.equal(settings.find(item => item.key === "runtime_version").default, "0.4.5");
   assert.ok(settings.every(item => item.default !== undefined));
 });
 

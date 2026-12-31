@@ -9,7 +9,7 @@ const JOB_TYPE = {
   label: "Node Render",
   description: "Whole-computer Cycles rendering with learned sample sharing and automatic frame distribution.",
   settings: [
-    {key:"runtime_version",type:"string",required:true,visible:"hidden",editable:false,default:"0.4.4"},
+    {key:"runtime_version",type:"string",required:true,visible:"hidden",editable:false,default:"0.4.5"},
     {key:"mode",type:"string",required:true,visible:"web",eval:submitted("mode", "'STILL'")},
     {key:"frames",type:"string",required:true,visible:"web",eval:submitted("frames", "str(C.scene.frame_current)")},
     {key:"total_samples",type:"int32",required:true,visible:"web",eval:submitted("total_samples", "C.scene.cycles.samples")},
@@ -63,7 +63,10 @@ const RUNTIME_BOOTSTRAP = [
   "runtime = os.path.normpath(args[args.index('--runtime-path') + 1])",
   "if not os.path.isabs(runtime) or not os.path.isfile(runtime):",
   "    raise RuntimeError('Node Render shared runtime is inaccessible: ' + runtime)",
-  "print('NODE RENDER RUNTIME:', runtime, flush=True)",
+  "try:",
+  "    print('NODE RENDER RUNTIME: ' + runtime, flush=True)",
+  "except UnicodeEncodeError:",
+  "    print('NODE RENDER RUNTIME: ' + runtime.encode('ascii', 'backslashreplace').decode('ascii'), flush=True)",
   "runpy.run_path(runtime, run_name='__main__')"
 ].join("\n");
 
@@ -77,7 +80,7 @@ function safeLabel(value) {
 
 function compileJob(job) {
   const settings = job.settings;
-  if (settings.runtime_version !== "0.4.4") throw "Update the Node Render add-on and Manager component to the same version.";
+  if (settings.runtime_version !== "0.4.5") throw "Update the Node Render add-on and Manager component to the same version.";
   if (settings.engine !== "CYCLES") throw "Node Render currently supports Cycles.";
   if (!["STILL", "ANIMATION", "SAMPLES"].includes(settings.mode)) throw "Invalid render mode.";
   if (!["AUTO", "REFRESH"].includes(settings.learning_mode)) throw "Invalid learning mode.";
@@ -116,7 +119,7 @@ function compileJob(job) {
   settings.render_output_path = output + "/frames";
   const cooperative = nodes.length > 1 && settings.cooperative_allowed && settings.mode !== "ANIMATION";
   const config = {
-    version: "0.4.4", job_id: job.jobID, scene: settings.scene,
+    version: "0.4.5", job_id: job.jobID, scene: settings.scene,
     samples: settings.total_samples, nodes: nodes.map(node => ({id:node.id, name:String(node.name || node.id)})),
     manager_url: settings.manager_url, project_key: settings.project_key,
     learning_mode: settings.learning_mode, mode: settings.mode,

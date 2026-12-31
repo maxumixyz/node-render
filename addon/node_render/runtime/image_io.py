@@ -7,6 +7,7 @@ import time
 import zlib
 
 import exr
+from nr_log import log
 import exr_container
 import exr_zip
 
@@ -113,7 +114,7 @@ def save_result(scene, destination, validator=validate_image, attempts=2):
         except (OSError, ValueError, RuntimeError) as error:
             failures.append(str(error))
             if index + 1 < attempts:
-                print('NODE RENDER SAVE: local image validation failed; saving the existing render again: ' +
-                      str(error), flush=True)
+                log('NODE RENDER SAVE: local image validation failed; saving the existing render again: ' +
+                      str(error))
     raise RenderSaveError('Local render output could not be saved and validated after ' + str(attempts) +
                           ' attempts: ' + str(destination) + '. ' + '; '.join(failures))

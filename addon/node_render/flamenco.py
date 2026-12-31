@@ -20,7 +20,7 @@ from datetime import datetime, timezone
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path, PurePosixPath
 
-VERSION = "0.4.4"
+VERSION = "0.4.5"
 JOB_TYPE = "node-render"
 MAX_RESPONSE_BYTES = 4 * 1024 * 1024
 _snapshot_operator = None

@@ -21,7 +21,7 @@ from state import atomic_json, digest_file, read_json
 
 
 def configuration(frames=None, nodes=2):
-    return {"version": "0.4.4", "job_id": "animation-job", "scene": "Scene", "project_key": "project",
+    return {"version": "0.4.5", "job_id": "animation-job", "scene": "Scene", "project_key": "project",
             "nodes": [{"id": f"node-{index}", "name": f"Computer {index}"} for index in range(nodes)],
             "samples": 64, "frame_plan": {"frames": frames or [1, 2, 3, 4]}}
 

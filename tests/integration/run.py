@@ -80,7 +80,7 @@ def run_case(args, name, *, samples=24, parallel=True, history_root=None, camera
     config = {'job_id': job_id, 'scene': 'Node Render ' + fixture, 'samples': samples,
               'nodes': NODES, 'manager_url': 'http://127.0.0.1:8080', 'project_key': fixture,
               'learning_mode': 'AUTO', 'mode': 'STILL' if phase == 'samples' else 'ANIMATION', 'frame': frame,
-              'version': '0.4.4', 'readiness_timeout': 90 if parallel else .2}
+              'version': '0.4.5', 'readiness_timeout': 90 if parallel else .2}
     common = {'config': config, 'runtime': str(args.runtime), 'output': str(output),
               'history_root': str(history_root or directory / 'shared'), 'camera_cut': camera_cut,
               'profile_revision': profile_revision, 'resolution': [384, 256] if learning_case else None}

@@ -8,16 +8,16 @@ Each computer must be able to read the submitted scene/assets and read/write the
 
 ## Install or upgrade
 
-1. Wait for existing render jobs to finish before changing active farm configuration.
-2. In Blender **Preferences → Add-ons → Install from Disk**, choose `node_render-0.4.4.zip`, then enable Node Render. The large release ZIP contains source and documentation; install the smaller ZIP inside `install/`.
+1. Finish existing jobs first. Pending jobs and retries keep their original runtime. Submit a new job after the upgrade to use the logging fix.
+2. In Blender **Preferences → Add-ons → Install from Disk**, choose `node_render-0.4.5.zip`, then enable Node Render. The large release ZIP contains source and documentation; install the smaller ZIP inside `install/`.
 3. Keep the official Flamenco add-on enabled and configure a Manager hostname/address reachable from every Worker. In a multi-computer farm, `localhost` on a Worker points to itself.
 4. On the Manager computer, open **Render Properties → Node Render → Advanced → Install Manager Component**, and choose the folder containing `flamenco-manager` or `flamenco-manager.exe`. The installer adds/updates its own script and backs up a different previous copy.
-5. Click **Computers → Refresh** to load the updated job compiler. Flamenco 3.7 and later reload scripts on demand; restart Manager only if it still reports the old component. The extension, compiler and Worker runtime must all identify 0.4.4. Node Render checks this before dispatch.
-6. Click **Computers → Refresh**. Select the awake computers to use.
+5. Click **Computers → Refresh** to load the updated job compiler. Flamenco 3.7 and later reload scripts on demand; restart Manager only if it still reports the old component. The extension, compiler and Worker runtime must all identify 0.4.5. Node Render checks this before dispatch.
+6. Select the awake computers to use.
 7. Set **Shared Output Default**. It can be initialized from Manager storage. The value is stored in Blender Preferences; save preferences if automatic saving is disabled. New projects inherit it. **Override for This Project** provides a separate explicit root.
 8. Use **Check Setup**, then **Submit Render**.
 
-Existing users keep their configured shared output folder and project locations. For example, `Z:/NodeRender/` and `Z:/Project/` work when that drive maps to the shared storage on every computer; paths and machine identities are not hard-coded. This update does not require Reset Performance, new Worker configuration or device changes. See [the 0.4.4 upgrade guide](UPGRADE_0.4.4.zh-CN.md).
+Existing users keep their configured shared output folder and project locations. For example, `Z:/NodeRender/` and `Z:/Project/` work when that drive maps to the shared storage on every computer; paths and machine identities are not hard-coded. This update does not require Reset Performance, new Worker configuration or device changes. See [the 0.4.5 upgrade guide](UPGRADE_0.4.5.zh-CN.md).
 
 If Manager lives on another machine whose executable folder is not available through the file browser, copy the included `scripts/node_render.js` there using the file manager, then refresh. If the old job type remains visible, restart Manager. Node Render does not remotely administer the machine.
 

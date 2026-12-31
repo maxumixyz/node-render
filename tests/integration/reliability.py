@@ -21,7 +21,7 @@ def run(args):
     output = directory / 'output'
     cfg = {'job_id': str(uuid.uuid4()), 'scene': 'Node Render diffuse', 'samples': 24,
            'nodes': NODES, 'manager_url': 'http://127.0.0.1:8080', 'project_key': 'reliability',
-           'learning_mode': 'AUTO', 'mode': 'STILL', 'frame': 1, 'version': '0.4.4', 'readiness_timeout': .2}
+           'learning_mode': 'AUTO', 'mode': 'STILL', 'frame': 1, 'version': '0.4.5', 'readiness_timeout': .2}
     common = {'config': cfg, 'runtime': str(args.runtime.resolve()), 'output': str(output),
               'history_root': str(directory / 'shared')}
     crashed = dict(common, phase='crash', task_id='slot-0', identity=NODES[0])
@@ -84,7 +84,7 @@ def checkpoint_case(args, blend):
     output = directory / 'output'
     cfg = {'job_id': str(uuid.uuid4()), 'scene': 'Node Render diffuse', 'samples': 128,
            'nodes': NODES, 'manager_url': 'http://127.0.0.1:8080', 'project_key': 'checkpoint',
-           'learning_mode': 'AUTO', 'mode': 'STILL', 'frame': 1, 'version': '0.4.4', 'readiness_timeout': .2}
+           'learning_mode': 'AUTO', 'mode': 'STILL', 'frame': 1, 'version': '0.4.5', 'readiness_timeout': .2}
     common = {'config': cfg, 'runtime': str(args.runtime.resolve()), 'output': str(output),
               'history_root': str(directory / 'shared'), 'resolution': [192, 128]}
     cfg['readiness_timeout'] = 90

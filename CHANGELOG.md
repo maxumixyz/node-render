@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.5 — Public beta
+
+- Keep file transfers, save retries and Worker startup running when a Windows console cannot display a path or machine name. Preserve original paths in file operations and UTF-8 logs.
+- Exercise the actual Manager bootstrap and transfer retries with a strict CP1252 stream. Read report fixtures as UTF-8 on Windows.
+- Update the Blender extension and Manager script together. Submit new jobs to use the new runtime. Jobs already submitted keep their original runtime.
+- Run required macOS checks on Intel hosts during the Apple Silicon capacity shortage. The manual workflow also offers Apple Silicon.
+
 ## 0.4.4 — Public beta
 
 - Publish large files to Windows shares with checked 64 KiB writes, read-back verification and more specific error reporting.

@@ -1,6 +1,6 @@
 schema_version = "1.0.0"
 id = "node_render"
-version = "0.4.4"
+version = "0.4.5"
 name = "Node Render"
 tagline = "Render stills and animations with learning across computers"
 maintainer = "Maxümi"

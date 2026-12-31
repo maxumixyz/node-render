@@ -4,7 +4,9 @@
 
 Select up to 32 computers from your Flamenco farm. Node Render measures how fast each one renders your Cycles scene and gives faster machines more work. That helps computers with different GPUs finish closer together and spend less time waiting.
 
-[Download 0.4.4 · Public Beta](https://github.com/maxumixyz/node-render/releases/download/v0.4.4/node_render-0.4.4.zip) · [Installation](docs/INSTALLATION.md) · [简体中文](README.zh-CN.md) · [Contribute](CONTRIBUTING.md)
+[Download 0.4.5 · Public Beta](https://github.com/maxumixyz/node-render/releases/download/v0.4.5/node_render-0.4.5.zip) · [Installation](docs/INSTALLATION.md) · [简体中文](README.zh-CN.md) · [Contribute](CONTRIBUTING.md)
+
+**Upgrading from 0.4.4?** Update the add-on and [Manager component](docs/INSTALLATION.md#install-or-upgrade) together. Submit a new job to pick up the Windows logging fix.
 
 ## Why the split matters
 
@@ -30,13 +32,13 @@ Each computer must fit the full scene in memory. Settings such as adaptive sampl
 Node Render runs on an **existing [Flamenco](https://flamenco.blender.org/) farm**. You need the official Flamenco add-on, a Manager, a Worker on each machine, and storage they can all access.
 
 1. Confirm a standard Flamenco job works. Use matching Blender builds on the Workers and enable **Allow Online Access** on the submitting computer.
-2. In Blender, choose **Install from Disk**, select `node_render-0.4.4.zip` and enable Node Render.
+2. In Blender, choose **Install from Disk**, select `node_render-0.4.5.zip` and enable Node Render.
 3. Open **Render Properties → Node Render → Advanced → Install Manager Component**. Select the folder containing the Manager executable. Refresh the computer list.
 4. Select the computers, set the shared output folder and choose **Current Frame** or **Animation**. Run **Check Setup**, then **Submit Render**.
 
 ## When does a second computer help?
 
-We tested two physical computers on Windows 11 with Blender 4.4.3 and Flamenco 3.9.3, using an RTX 3070 Ti Laptop GPU (OptiX) and an Intel Arc A750 (oneAPI). Each time below covers one run from the first active task to job completion. [Automated tests](tests/test_compiler.js) check job creation for up to 32 computers. Larger physical farms still need field testing.
+With 0.4.4 we tested two physical computers on Windows 11 with Blender 4.4.3 and Flamenco 3.9.3, using an RTX 3070 Ti Laptop GPU (OptiX) and an Intel Arc A750 (oneAPI). Each time below covers one run from the first active task to job completion. [Automated tests](tests/test_compiler.js) check job creation for up to 32 computers. Larger physical farms still need field testing.
 
 | Scene | Laptop only | Two computers | Time saved |
 | --- | ---: | ---: | ---: |

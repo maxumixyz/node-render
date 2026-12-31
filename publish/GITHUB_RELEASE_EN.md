@@ -1,23 +1,19 @@
-# Node Render 0.4.4 · Public Beta
+# Node Render 0.4.5 · Public Beta
 
-**Reduce idle time across your Blender render farm with automatic load balancing.** Node Render uses measured Cycles render speeds to give faster computers more samples. For animations, each available Worker picks up the next frame.
+**Automatic load balancing for Cycles on Flamenco, with a Windows fix for paths and computer names that contain non-ASCII characters.** A console encoding error could interrupt a file transfer retry or prevent a Worker from starting. The Worker now escapes text when a console cannot display it. File paths and data stay unchanged.
 
-In one 800-sample Barbershop test on two computers, the scheduler used previous timings to assign 594 samples to the laptop and 206 to the desktop. Job time fell from 212.99 s with an equal split to 147.77 s with automatic allocation, a **30.6% reduction**.
+[Download the Blender installer](https://github.com/maxumixyz/node-render/releases/download/v0.4.5/node_render-0.4.5.zip) · [Setup guide](https://github.com/maxumixyz/node-render/blob/v0.4.5/docs/INSTALLATION.md) · [中文升级说明](https://github.com/maxumixyz/node-render/blob/v0.4.5/docs/UPGRADE_0.4.5.zh-CN.md)
 
-**Install [node_render-0.4.4.zip](https://github.com/maxumixyz/node-render/releases/download/v0.4.4/node_render-0.4.4.zip)** with Blender's **Install from Disk**. You need a working Flamenco farm and shared storage. Install or update the included Manager component under **Render Properties → Node Render → Advanced**, then refresh the computer list.
+## Upgrade
 
-[Setup guide](https://github.com/maxumixyz/node-render/blob/v0.4.4/docs/INSTALLATION.md) · [中文说明](https://github.com/maxumixyz/node-render/blob/v0.4.4/README.zh-CN.md)
+1. Let active jobs finish. Install `node_render-0.4.5.zip` with Blender’s **Install from Disk** on each submitting computer.
+2. Under **Render Properties → Node Render → Advanced**, choose **Install Manager Component** and select the Manager folder. Refresh computers and run **Check Setup**.
+3. Submit a new job to use 0.4.5. Previously submitted jobs retain their original runtime, even on retry. Existing Workers and performance history can stay in place.
 
-## What changed
+## Validation and limits
 
-- Windows Workers write large files in 64 KiB blocks and verify the copy before publishing it. Failed transfers report the operation and byte offset.
-- Short animations now follow the same whole-frame queue as longer jobs. **Share Each Frame** remains optional.
-- The panel can show a failed Flamenco job even if Blender exits before writing its final status.
+The regression tests cover the Manager bootstrap, file retries on a narrow Windows console and UTF-8 output. Local Blender 4.4.3 checks on Windows include sample sharing and an animation frame in a directory with Chinese characters.
 
-## Tested configuration
+[Physical two-computer benchmarks and known limits](https://github.com/maxumixyz/node-render/tree/v0.4.5#when-does-a-second-computer-help) come from 0.4.4. We have not repeated the physical farm tests with 0.4.5. The intermittent Intel oneAPI error remains open. Cross-platform core tests do not establish Blender or GPU compatibility.
 
-We tested two Windows 11 computers running Blender 4.4.3 and Flamenco 3.9.3, with a GeForce RTX 3070 Ti Laptop GPU and an Intel Arc A750. The add-on accepts up to 32 computers per job. We tested larger groups in the job compiler only.
-
-Two machines finished Monster faster and Barbershop slower than the laptop alone. A solo Arc render failed once with a oneAPI error and succeeded on retry. Other operating systems and GPU combinations need field testing.
-
-See the [comparison and known limits](https://github.com/maxumixyz/node-render/tree/v0.4.4#when-does-a-second-computer-help). The full release bundle contains source, documentation, tests and the installer. Use `SHA256SUMS.txt` to verify the two release ZIPs.
+The full release bundle includes source, tests, documentation and the installer. Use `SHA256SUMS.txt` to verify either ZIP.

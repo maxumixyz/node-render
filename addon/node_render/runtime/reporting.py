@@ -29,7 +29,7 @@ def write_submission(metadata_root, cfg, root, status, *, error=None):
     except (ValueError, TypeError, AttributeError) as exc:
         raise ValueError("Invalid submission token") from exc
     value = {
-        "schema": 2, "version": cfg.get("version", "0.4.4"),
+        "schema": 2, "version": cfg.get("version", "0.4.5"),
         "submission_token": token, "job_id": cfg["job_id"],
         "project_key": cfg["project_key"], "status": status,
         "relative_job_root": cfg.get("output_relative_root", ""),
@@ -160,7 +160,7 @@ def refresh_job_report(root, cfg):
     if len(reports) == 1:
         report = dict(reports[0], label=cfg.get("output_label", "Node Render"))
     else:
-        report = {"schema": 2, "version": cfg.get("version", "0.4.4"),
+        report = {"schema": 2, "version": cfg.get("version", "0.4.5"),
                   "job_id": cfg["job_id"], "label": cfg.get("output_label", "Node Render"),
                   "mode": "cooperative-animation", "status": "completed",
                   "completed_frames": len(reports), "frames": reports,

@@ -61,7 +61,7 @@ class AdapterTests(unittest.TestCase):
 
             @property
             def runtime_version(self):
-                return "0.4.4"
+                return "0.4.5"
 
             def is_property_readonly(self, name):
                 return name == "runtime_version"
@@ -74,7 +74,7 @@ class AdapterTests(unittest.TestCase):
         submit = Mock(return_value={"FINISHED"})
         bpy = types.SimpleNamespace(app=types.SimpleNamespace(background=True),
                                     ops=types.SimpleNamespace(node_render=types.SimpleNamespace(submit_snapshot=submit)))
-        values = {"job_name": "Pavilion: Night", "runtime_version": "0.4.4", "mode": "STILL"}
+        values = {"job_name": "Pavilion: Night", "runtime_version": "0.4.5", "mode": "STILL"}
         with patch.dict(adapter.sys.modules, {"bpy": bpy}), patch.object(adapter, "refresh_official"), \
                 patch.object(adapter, "_ensure_snapshot_operator"):
             adapter.configure_submission(context, values, "tag-id")
@@ -289,7 +289,7 @@ class AdapterTests(unittest.TestCase):
 
     def test_manager_component_version_and_missing_component_messages(self):
         client = adapter.ManagerClient("http://manager:8080")
-        with patch.object(client, "get", return_value={"name": "node-render", "settings": [{"key": "runtime_version", "default": "0.4.4"}]}):
+        with patch.object(client, "get", return_value={"name": "node-render", "settings": [{"key": "runtime_version", "default": "0.4.5"}]}):
             self.assertEqual("node-render", client.require_job_type()["name"])
         with patch.object(client, "get", return_value={"name": "node-render", "settings": [{"key": "runtime_version", "default": "0.4.1"}]}):
             with self.assertRaisesRegex(adapter.IntegrationError, "Update Manager Component"):

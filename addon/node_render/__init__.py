@@ -3,7 +3,7 @@
 bl_info = {
     "name": "Node Render",
     "author": "Maxümi",
-    "version": (0, 4, 4),
+    "version": (0, 4, 5),
     "blender": (4, 4, 0),
     "location": "Properties > Render > Node Render",
     "description": "Learning-based single-frame and animation rendering with Flamenco",

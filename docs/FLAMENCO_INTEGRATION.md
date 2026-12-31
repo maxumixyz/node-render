@@ -1,13 +1,13 @@
-# Flamenco integration — Node Render 0.4.4
+# Flamenco integration — Node Render 0.4.5
 
 Node Render adds a computer-selection panel, a versioned job type, and a shared rendering runtime to an existing Flamenco farm. Each computer remains one node. Flamenco's official Blender add-on handles asset packaging and submission; Manager and Workers handle Blender processes, task status, and retry policy.
 
 ## One-time setup and upgrades
 
 1. Configure Blender, Manager, Workers, and shared storage. Confirm that an ordinary **Simple Blender Render** job works. Each selected computer needs an awake Worker accepting the normal `blender` task type.
-2. Enable the official Blender add-on supplied by that Manager, then install and enable `node_render-0.4.4.zip`.
+2. Enable the official Blender add-on supplied by that Manager, then install and enable `node_render-0.4.5.zip`.
 3. Open **Render Properties → Node Render → Advanced → Install Manager Component**. Choose the Manager executable's folder or its `scripts` subfolder. The installer writes `scripts/node_render.js` and backs up a different existing copy.
-4. Refresh after updating the Manager component. Flamenco 3.7+ reloads scripts on demand; restart Manager only if an old component remains visible. **Refresh** or **Check Setup** verifies the `runtime_version` marker returned by the Manager's `node-render` job type. The extension, compiler, and runtime must all identify version `0.4.4`.
+4. Refresh after updating the Manager component. Flamenco 3.7+ reloads scripts on demand; restart Manager only if an old component remains visible. **Refresh** or **Check Setup** verifies the `runtime_version` marker returned by the Manager's `node-render` job type. The extension, compiler, and runtime must all identify version `0.4.5`.
 5. Refresh the computer list, select the computers to use, and confirm the shared output folder. Submit **Current Frame** or **Animation**. **View Jobs** opens Manager; **Open Output**, **Copy Path**, and **Open Report** refer to this submission's result.
 
 The shared output default is stored in Blender Preferences and can be initialized from Manager's shared-storage configuration. **Override for This Project** changes only the current project's output root. Use **Save Preferences** if automatic preference saving is disabled. The output must be writable by the submitter and every selected Worker; a local folder is not automatically shared.
@@ -35,7 +35,7 @@ Submission values are stored in `scene["node_render_submission"]`. The extension
 Runtime packages are immutable and addressed by their content digest:
 
 ```text
-<shared output>/.node-render/runtime/0.4.4-<content digest>/worker.py
+<shared output>/.node-render/runtime/0.4.5-<content digest>/worker.py
 ```
 
 All runtime dependencies are staged and read-back verified together. Matching deployments are reused. A changed or incomplete deployment is repaired into a separately verified sibling directory; old job-bound directories are not modified. A concurrent installation is accepted only if its marker and every expected file match. Existing jobs retain their own deployed version during an upgrade.

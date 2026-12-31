@@ -10,6 +10,7 @@ import tempfile
 import time
 import uuid
 
+from nr_log import log
 from state import digest_file, digest_json, filesystem_path, shared_lock
 
 
@@ -287,12 +288,7 @@ def publish_file(source, destination, expected_sha256=None, attempts=3, replace_
             except OSError:
                 pass
             if attempt < attempts:
-                message = f"NODE RENDER TRANSFER: attempt {attempt} failed; retrying {destination}: {errors[-1]}"
-                try:
-                    print(message, flush=True)
-                except UnicodeEncodeError:
-                    # A redirected Windows console can use a narrower encoding than the filesystem.
-                    print(message.encode("ascii", "backslashreplace").decode("ascii"), flush=True)
+                log(f"NODE RENDER TRANSFER: attempt {attempt} failed; retrying {destination}: {errors[-1]}")
                 time.sleep(min(0.25 * (2 ** (attempt - 1)), 2.0))
         finally:
             _remove_temporary(temporary)

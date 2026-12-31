@@ -73,7 +73,7 @@ def build(blender, destination):
         shutil.copyfile(ROOT / "LICENSE", package / "LICENSE")
         shutil.copyfile(ROOT / "NOTICE.md", package / "NOTICE.md")
         (package / "docs").mkdir(exist_ok=True)
-        for name in ("INSTALLATION.md", "COMPATIBILITY.md", "UPGRADE_0.4.4.zh-CN.md"):
+        for name in ("INSTALLATION.md", "COMPATIBILITY.md", "UPGRADE_0.4.5.zh-CN.md"):
             shutil.copyfile(ROOT / "docs" / name, package / "docs" / name)
         for file in files_under(package):
             os.utime(file, (1796342400, 1796342400))

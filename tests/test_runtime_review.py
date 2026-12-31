@@ -19,7 +19,7 @@ class CompletedFrameReviewTests(unittest.TestCase):
         self.temporary = tempfile.TemporaryDirectory()
         self.addCleanup(self.temporary.cleanup)
         self.root = Path(self.temporary.name)
-        self.cfg = {"version": "0.4.4", "job_id": "job-a", "project_key": "project",
+        self.cfg = {"version": "0.4.5", "job_id": "job-a", "project_key": "project",
                     "frame": 1, "samples": 128, "scene": "Scene"}
         self.identity = {"id": "node-a", "name": "Original computer"}
         self.scene = SimpleNamespace(frame_current=1, cycles=SimpleNamespace(samples=128))

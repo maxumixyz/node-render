@@ -247,7 +247,7 @@ def finish_sequence(cfg, root):
             if isinstance(elapsed, (int, float)) and elapsed >= 0:
                 node["render_seconds"] += elapsed
                 node["timed_frames"] += 1
-        report = {"schema": 1, "version": cfg.get("version", "0.4.4"), "job_id": cfg["job_id"],
+        report = {"schema": 1, "version": cfg.get("version", "0.4.5"), "job_id": cfg["job_id"],
                   "mode": "sequence", "status": "completed", "requested_frames": len(plan["frames"]),
                   "completed_frames": len(receipts), "frames": receipts, "nodes": list(nodes.values()),
                   "sessions": [{"task_id": task_id, "attempts": value["attempts"],

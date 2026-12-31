@@ -1,4 +1,4 @@
-# Node Render 0.4.4
+# Node Render 0.4.5
 
 Whole-computer still sharing and distributed animation for an existing Blender/Cycles + Flamenco farm.
 
@@ -6,4 +6,4 @@ Managed render files are saved and validated locally, then published through ver
 
 Install the Manager component from Node Render → Advanced, refresh computers, and submit. Existing device preferences and shared output defaults remain in use.
 
-[Installation](docs/INSTALLATION.md) · [Upgrade 中文](docs/UPGRADE_0.4.4.zh-CN.md) · [Compatibility](docs/COMPATIBILITY.md)
+[Installation](docs/INSTALLATION.md) · [Upgrade 中文](docs/UPGRADE_0.4.5.zh-CN.md) · [Compatibility](docs/COMPATIBILITY.md)

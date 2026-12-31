@@ -100,7 +100,7 @@ def main():
                        stdout=stream, stderr=subprocess.STDOUT, check=True, timeout=300)
     results = [compare(args.output / case) for case in CASES]
     assert max(row['naive_max_abs'] for item in results for row in item['passes']) > .01
-    report = {'version': '0.4.4', 'blender': '4.4.3', 'total_samples': 32,
+    report = {'version': '0.4.5', 'blender': '4.4.3', 'total_samples': 32,
               'intervals': [{'offset': 0, 'length': 7}, {'offset': 7, 'length': 25}],
               'same_global_sample_sequence': True, 'linear_atol': 5e-6,
               'linear_rtol': 5e-6, 'normalized_light_rtol': 2e-5, 'cases': results}
